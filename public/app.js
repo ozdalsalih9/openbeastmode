@@ -3,6 +3,33 @@ const content = document.querySelector("#content");
 const menu = document.querySelector(".menu");
 const links = document.querySelector("nav");
 
+const opening = document.querySelector(".opening");
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+const claw = '<span class="mark" aria-hidden="true"></span>';
+const waiting = (label) =>
+  `<span class="waiting" role="status">${claw}${label}</span>`;
+
+const artwork = [...document.querySelectorAll(".art, h1 img")];
+Promise.race([
+  Promise.allSettled([
+    ...artwork.map((image) => image.decode()),
+    ...opening
+      .getAnimations({ subtree: true })
+      .filter((effect) => effect.animationName === "fill")
+      .map((effect) => effect.finished),
+    document.fonts.ready,
+  ]),
+  wait(2400),
+]).then(() => opening.classList.add("ready"));
+
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && links.classList.contains("open")) {
+    toggleMenu(false);
+    menu.focus();
+  }
+});
+
 function toggleMenu(open) {
   links.classList.toggle("open", open);
   menu.setAttribute("aria-expanded", String(open));
@@ -10,6 +37,25 @@ function toggleMenu(open) {
 menu.onclick = () => toggleMenu(!links.classList.contains("open"));
 links.onclick = () => toggleMenu(false);
 document.querySelector("#close").onclick = () => dialog.close();
+
+// Keep the PDF library off the landing page's critical path.
+let pdfReady;
+function loadPdfLibrary() {
+  if (!pdfReady) {
+    pdfReady = new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = "pdf-lib.min.js";
+      script.onload = resolve;
+      script.onerror = () => {
+        pdfReady = undefined;
+        script.remove();
+        reject(new Error("PDF library could not load"));
+      };
+      document.head.append(script);
+    });
+  }
+  return pdfReady;
+}
 
 function choices(title, name, values) {
   return `<fieldset><legend>${title}</legend><div class="choices">
@@ -19,15 +65,16 @@ function choices(title, name, values) {
 
 function showBuilder(place) {
   content.innerHTML = `
-    <div class="eyebrow">${place} training</div>
-    <h2 id="title">Build your <span class="red">plan</span></h2>
+    <div class="mast" data-place="${place}">
+    <div class="eyebrow">${claw}${place} training</div>
+    <h2 id="title">Build your plan</h2></div>
     <form autocomplete="off">
       ${place === "Home" ? choices("Available equipment", "track", ["Bodyweight", "Dumbbells"]) : ""}
       <label id="goalLabel">What’s your main goal?
         <select name="goal" required>
           <option value="">Choose your goal</option>
-          <option value="muscle">Build muscle · hypertrophy</option>
-          <option value="strength">Get stronger · strength</option>
+          <option value="muscle">Build muscle</option>
+          <option value="strength">Get stronger</option>
           <option value="endurance">Improve muscular endurance</option>
         </select>
       </label>
@@ -38,8 +85,7 @@ function showBuilder(place) {
         <select name="unit" aria-label="Weight unit"><option>kg</option><option>lb</option></select>
         </div></div>
       </div>
-      <small id="ageHint">Ages 13–17 train with a qualified adult coach. Under 13? Ask a youth coach for a personal assessment.</small>
-      <label>Training history
+      <label id="history">Training history
         <select name="level" required>
           <option value="">Choose your experience</option>
           <option value="New">Beginner · less than 6 months</option>
@@ -48,9 +94,10 @@ function showBuilder(place) {
           <option value="Advanced">Advanced · 2+ years</option>
         </select>
       </label>
-      <label id="capacity">How many clean floor push-ups can you do in one set?
+      <small id="ageHint">Ages 13–17 need a qualified adult coach. Under 13? Ask a youth coach for a personal assessment.</small>
+      <label id="capacity">Clean floor push-ups in one set
         <input name="capacity" type="number" min="0" max="1000" inputmode="numeric" placeholder="Recent estimate, e.g. 30">
-        <small>Use a recent estimate. Enter 0 if unsure. No max test needed.</small>
+        <small>Unsure? Enter 0. No max test needed.</small>
       </label>
       <small id="load"></small>
       ${choices("Training days per week", "days", [2, 3, 4])}
@@ -86,6 +133,7 @@ function showBuilder(place) {
     const mass = fields.mass.valueAsNumber;
     const body =
       place === "Home" && fields.track.value === "Bodyweight" && !teen;
+    content.querySelector("#ageHint").hidden = !teen;
     fields.goal.disabled = teen;
     content.querySelector("#goalLabel").hidden = teen;
     fields.capacity.required = body;
@@ -125,7 +173,7 @@ function showBuilder(place) {
     heading.tabIndex = -1;
     heading.focus({ preventScroll: true });
   }
-  form.onsubmit = (event) => {
+  form.onsubmit = async (event) => {
     event.preventDefault();
     const profile = {
       age: fields.age.valueAsNumber,
@@ -139,21 +187,36 @@ function showBuilder(place) {
     };
     heading.textContent = "Your 4-week plan";
     form.hidden = true;
-    result.hidden = false;
     const plan = buildPlan(profile);
+    if (!reducedMotion.matches) {
+      const splash = document.createElement("div");
+      splash.className = "assembling";
+      splash.setAttribute("role", "status");
+      splash.innerHTML = claw + "Building your plan";
+      result.before(splash);
+      focusTop();
+      await wait(720);
+      splash.remove();
+      if (!dialog.open || !result.isConnected) return;
+    }
+    result.hidden = false;
     result.innerHTML = renderPlan(plan, profile);
     if (!plan.teen) setupCoach(result, plan);
     const download = result.querySelector("#print");
     download.onclick = async () => {
       download.disabled = true;
-      download.textContent = "Preparing…";
+      download.innerHTML = waiting("Saving");
+      result.querySelector("#pdfError").textContent = "";
+      const animation = wait(reducedMotion.matches ? 0 : 520);
       try {
+        await loadPdfLibrary();
         await downloadPlan(plan);
       } catch (error) {
         result.querySelector("#pdfError").textContent =
-          "Could not create PDF. Refresh and try again.";
+          "Could not create PDF. Check your connection and try again.";
         console.error(error);
       } finally {
+        await animation;
         download.textContent = "Download PDF";
         download.disabled = false;
       }
@@ -175,7 +238,7 @@ function renderPlan(plan, profile) {
   const sessions = workouts
     .map(
       ({ day, name, moves }) => `
-    <section class="session"><h3>${day} · ${name}</h3>
+    <section class="session"><h3>${name}<span>${day}</span></h3>
     ${moves
       .map(
         (move) => `<details>
@@ -187,8 +250,8 @@ function renderPlan(plan, profile) {
     .join("");
   const context =
     track === "Bodyweight"
-      ? `With ${profile.capacity || "no reported"} clean floor reps, start with the listed variation. If the lower end is too hard, use more hand elevation or reduce the side shift. If too easy, slow down or shift more weight to one side. For stronger pulling resistance, add dumbbells when available.`
-      : `Track total load divided by your body weight (${profile.mass} ${profile.unit}) for the same lift at the same reps. Use the same units and count both dumbbells. Choose your weight by effort.`;
+      ? `Push-up baseline · ${profile.capacity ? profile.capacity + (profile.capacity === 1 ? " clean rep" : " clean reps") : "No reps reported"}. Too tough? Raise your hands or reduce the side shift. Too easy? Slow down or shift more weight to one side.`
+      : `Choose weights by effort. To compare strength at the same reps, divide the total load in ${profile.unit} by your body weight (${profile.mass} ${profile.unit}). Count both dumbbells.`;
   return `<p>${goals[goal]} · ${track} · ${level} · ${workouts.length} days/week</p>
     <div class="row"><button id="edit" class="secondary">Edit plan</button><button id="print" class="cta">Download PDF</button></div>
     <small role="alert" id="pdfError"></small>
@@ -200,12 +263,12 @@ function renderPlan(plan, profile) {
     <p>Repeat weekly. Rest on unlisted days. Tap a movement for form cues.</p>
     ${sessions}
     <h3>Weekly progression</h3>
-    ${progress.map((text, i) => `<p><b>Week ${i + 1}</b> · ${text}</p>`).join("")}
+    ${progress.map((text, i) => `<p class="week"><b>Week ${i + 1}</b>${text}</p>`).join("")}
     ${
       teen
         ? ""
         : `<section class="coach">
-      <h3>AI coach · Pressing check-in</h3>
+      <h3>${claw} AI coach</h3>
       <p>How did your first chest exercise feel?</p>
       <select id="effort" aria-label="Pressing effort">
       <option value="easy">Too easy · 4+ reps left</option>
@@ -239,7 +302,7 @@ function setupCoach(result, plan) {
   effort.onchange = () => (answer.textContent = "");
   ask.onclick = async () => {
     ask.disabled = effort.disabled = true;
-    answer.textContent = "Qwen is reviewing your set. This may take a minute…";
+    answer.innerHTML = waiting("Reviewing your set…");
     try {
       const response = await fetch("/api/coach", {
         method: "POST",
