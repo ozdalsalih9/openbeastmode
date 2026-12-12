@@ -7,11 +7,19 @@ openbeastmode.com {
     encode zstd gzip
     header {
         -Server
-        Content-Security-Policy "default-src 'self'; connect-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+        Content-Security-Policy "default-src 'self'; connect-src 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
         X-Content-Type-Options nosniff
         Referrer-Policy no-referrer
         Permissions-Policy "camera=(), microphone=(), geolocation=()"
         Strict-Transport-Security "max-age=31536000"
+    }
+    handle /api/coach {
+        request_body {
+            max_size 256
+        }
+        reverse_proxy 127.0.0.1:9187 {
+            header_up X-Real-IP {remote_host}
+        }
     }
     file_server
 }

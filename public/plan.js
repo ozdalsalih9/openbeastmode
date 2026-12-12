@@ -132,75 +132,288 @@ const schedule = {
   4: ["Monday", "Tuesday", "Thursday", "Friday"],
 };
 
-function buildPlan(profile) {
-  const { age, level, track, push, days } = profile;
-  const teen = age < 18;
-  const starting = level === "New" || level === "Returning";
-  const technique = teen || starting;
-  const body = track === "Bodyweight";
-  const gym = track === "Gym";
-  const sessions = teen ? 2 : days;
-  const conservative = teen || age >= 65 || level === "Returning";
-  const sets = teen
-    ? 1
-    : starting || (conservative && level !== "Advanced")
-      ? 2
-      : 3;
-  const rest = conservative || level === "Advanced" ? 120 : 90;
-  const squat = gym
-    ? "leg"
-    : body || teen
-      ? technique
-        ? "chair"
-        : "squat"
-      : "goblet";
-  const row = gym ? "row" : body ? "towel" : "dbRow";
-  const pull = gym ? "pulldown" : body ? "prone" : "dbRow";
-  const press = gym ? (technique ? "chest" : "bench") : body ? push : "floor";
-  const hinge = body || technique ? "hinge" : "rdl";
-  const legs = gym ? "legCurl" : "ham";
-  const side = body ? "slide" : "lateral";
-  const curl = body ? "selfCurl" : "curl";
-  const secondSquat = technique ? "chair" : "split";
-  const full = [
-    [squat, press, row, hinge, "calf", "deadbug"],
-    [secondSquat, pull, push, legs, side, "bird"],
-    ["bridge", row, squat, press, curl, "deadbug"],
-  ];
-  const split = [
-    [press, row, side, gym ? "pulldown" : "prone", curl],
-    [squat, hinge, legs, "calf", "deadbug"],
-    [pull, push, side, curl, gym ? "triceps" : body ? "towel" : "prone"],
-    [secondSquat, "bridge", gym ? "ext" : "squat", "calf", "bird"],
-  ];
-  const workouts = schedule[sessions].map((day, index) => {
-    const upperLower = sessions === 4;
-    const name = upperLower
-      ? ["Upper A", "Lower A", "Upper B", "Lower B"][index]
-      : "Full body " + "ABC"[index];
-    const ids = (upperLower ? split : full)[index];
-    const moves = ids.map((id, order) => {
-      const [title, cue] = exercises[id];
-      const unilateral = [
-        "split",
-        "dbRow",
-        "bird",
-        "deadbug",
-        "towel",
+Object.assign(exercises, {
+  pause: [
+    "Paused push-up",
+    "Keep your body straight. Pause just above the floor for two seconds, then press without bouncing.",
+  ],
+  slow: [
+    "Tempo push-up",
+    "Lower for three seconds. Pause briefly near the floor, then press up. Stop when you lose trunk tension.",
+  ],
+  offset: [
+    "Assisted archer push-up",
+    "Start with hands slightly wider. Shift a little toward one hand, keeping the opposite arm soft. Alternate sides. Reduce the shift if needed.",
+  ],
+  pike: [
+    "Pike push-up",
+    "Raise your hips and bend your elbows, bringing your head toward the space between your hands. Keep your head off the floor. Use wall slides if needed.",
+  ],
+  splitSlow: [
+    "Tempo split squat",
+    "Use a staggered stance. Take three seconds to lower, pause, then rise. Use a fixed support for balance. Work both sides.",
+  ],
+  oneBridge: [
+    "Single-leg bridge",
+    "Lie on your back, one foot planted. Lift hips without rotating. Use both feet if your pelvis tilts. Repeat each side.",
+  ],
+  reverse: [
+    "Reverse lunge",
+    "Step back, lower slowly and push through the front foot. Use a support if needed. Alternate sides.",
+  ],
+  reach: [
+    "Prone pulldown",
+    "Lie face down. Reach overhead, then draw elbows toward your ribs. Keep your neck relaxed and your ribs down.",
+  ],
+  sidePlank: [
+    "Side plank",
+    "Stack your elbow under your shoulder. Keep your hips lifted. Bend your knees for support. Repeat both sides.",
+  ],
+  ohp: [
+    "Dumbbell shoulder press",
+    "Start with palms facing inward. Press overhead without arching your back. Use a comfortable range.",
+  ],
+  dbSplit: [
+    "Dumbbell split squat",
+    "Hold weights at your sides. Lower straight down in a staggered stance. Start unloaded for balance. Repeat each side.",
+  ],
+  dbBridge: [
+    "Dumbbell glute bridge",
+    "Lie on your back, knees bent. Secure a padded dumbbell across your hips with both hands. Lift your hips without arching.",
+  ],
+  dbCalf: [
+    "Dumbbell calf raise",
+    "Hold a fixed support and a dumbbell at your side. Rise onto your toes, pause and lower slowly.",
+  ],
+  inclineBench: [
+    "Incline dumbbell press",
+    "Set a low incline. Keep feet planted and shoulder blades supported. Lower with control, then press up.",
+  ],
+  squatMachine: [
+    "Hack squat",
+    "Set safety stops and keep your back supported. Bend your knees in line with your toes, then drive through the whole foot.",
+  ],
+  fly: [
+    "Cable chest fly",
+    "Keep your elbows slightly bent. Bring the handles together in front of your chest and open slowly to a comfortable stretch.",
+  ],
+  overhead: [
+    "Dumbbell triceps extension",
+    "Hold a light dumbbell securely in both hands. Bend the elbows slowly behind your head, then straighten them without arching.",
+  ],
+  reverseFly: [
+    "Bent-over reverse fly",
+    "Hinge at the hips with a neutral spine. Lift light dumbbells out to the sides without shrugging.",
+  ],
+  pausePress: [
+    "Paused floor press",
+    "Lower the dumbbells until your upper arms gently touch the floor. Pause for a second and press up with control.",
+  ],
+});
+
+const goals = {
+  muscle: "Build muscle",
+  strength: "Get stronger",
+  endurance: "Muscular endurance",
+  technique: "Supervised technique",
+};
+const unilateral = new Set([
+  "split",
+  "splitSlow",
+  "dbSplit",
+  "reverse",
+  "dbRow",
+  "bird",
+  "deadbug",
+  "towel",
+  "selfCurl",
+  "offset",
+  "oneBridge",
+  "sidePlank",
+]);
+const accessories = new Set([
+  "slide",
+  "prone",
+  "reach",
+  "towel",
+  "selfCurl",
+  "deadbug",
+  "bird",
+  "sidePlank",
+  "calf",
+  "dbCalf",
+  "lateral",
+  "curl",
+  "triceps",
+  "overhead",
+  "reverseFly",
+  "ext",
+  "legCurl",
+  "fly",
+  "hinge",
+  "ham",
+]);
+
+// Capacity refers to recent clean floor reps. Never require a max-effort test.
+function pushPrescription(capacity, goal) {
+  if (capacity < 3) return ["wall", "8–15"];
+  if (capacity < 8) return ["incline", "8–15"];
+  if (capacity < 12) return ["push", "4–" + (capacity - 2)];
+  if (goal === "endurance") {
+    const upper = Math.min(30, Math.floor(capacity * 0.8));
+    return ["push", Math.floor(upper * 0.75) + "–" + upper];
+  }
+  if (goal === "strength") {
+    if (capacity >= 25) return ["offset", "4–8"];
+    return ["pause", "5–8"];
+  }
+  if (capacity >= 35) return ["offset", "6–12"];
+  if (capacity >= 22) return ["slow", "10–18"];
+  if (capacity >= 16) return ["pause", "8–14"];
+  return ["push", "8–" + (capacity - 2)];
+}
+
+function templates(track, advanced, press) {
+  if (track === "Gym") {
+    const main = advanced ? "bench" : "chest";
+    const second = advanced ? "inclineBench" : "chest";
+    const knee = advanced ? "squatMachine" : "leg";
+    const hip = advanced ? "rdl" : "bridge";
+    return {
+      full: [
+        ["leg", main, "row", hip, "lateral", "curl"],
+        ["pulldown", knee, second, "legCurl", "triceps", "deadbug"],
+        [main, "row", "leg", hip, "calf", "lateral"],
+      ],
+      split: [
+        [main, "row", "ohp", "pulldown", "triceps", "curl", "fly"],
+        ["leg", "rdl", "ext", "legCurl", "calf", "deadbug"],
+        ["pulldown", second, "row", "fly", "lateral", "curl", "triceps"],
+        [knee, "dbBridge", "dbSplit", "legCurl", "dbCalf", "sidePlank"],
+      ],
+    };
+  }
+  if (track === "Dumbbells") {
+    const lunge = advanced ? "dbSplit" : "split";
+    const hip = advanced ? "rdl" : "hinge";
+    return {
+      full: [
+        ["goblet", "floor", "dbRow", hip, "lateral", "curl"],
+        [lunge, "dbRow", "pausePress", "dbBridge", "ohp", "deadbug"],
+        ["rdl", "floor", "dbRow", "goblet", "reverseFly", "overhead"],
+      ],
+      split: [
+        ["floor", "dbRow", "ohp", "reverseFly", "curl", "overhead"],
+        ["goblet", "rdl", "dbSplit", "dbCalf", "deadbug"],
+        ["dbRow", "pausePress", "lateral", "reverseFly", "overhead", "curl"],
+        ["dbSplit", "dbBridge", "goblet", "ham", "dbCalf", "sidePlank"],
+      ],
+    };
+  }
+  const knee = advanced ? "splitSlow" : "chair";
+  const hip = advanced ? "oneBridge" : "bridge";
+  const shoulder =
+    advanced && !["wall", "incline"].includes(press) ? "pike" : "slide";
+  return {
+    full: [
+      [knee, press, "towel", hip, "prone", "deadbug"],
+      [
+        press,
+        advanced ? "reverse" : "squat",
+        "reach",
+        "ham",
         "selfCurl",
-      ].includes(id);
-      const count =
-        level === "Advanced" && !conservative && order < 2 ? 4 : sets;
-      const reps = teen
-        ? "8–12"
-        : unilateral
-          ? "8–10"
-          : order >= 3 || starting
-            ? "10–15"
-            : "8–12";
-      return { title, cue, count, reps: reps + (unilateral ? " / side" : "") };
+        "bird",
+      ],
+      [hip, "towel", press, knee, shoulder, "calf"],
+    ],
+    split: [
+      [press, "towel", shoulder, "prone", "selfCurl"],
+      [knee, hip, "ham", "calf", "deadbug"],
+      ["towel", press, "reach", shoulder, "selfCurl"],
+      ["reverse", "oneBridge", "splitSlow", "calf", "sidePlank"],
+    ],
+  };
+}
+
+function buildPlan(profile) {
+  const { age, level, track, capacity } = profile;
+  const teen = age < 18;
+  const starting = ["New", "Returning"].includes(level);
+  const experienced = !teen && !starting;
+  const goal = teen ? "technique" : profile.goal;
+  const days = teen ? 2 : Math.min(profile.days, starting ? 3 : 4);
+  const [press, range] = teen
+    ? ["wall", "8–12"]
+    : pushPrescription(capacity, goal);
+  const routines = templates(track, experienced, press);
+  const conservative = age >= 65 || starting;
+  const workouts = schedule[days].map((day, index) => {
+    const name =
+      days === 4
+        ? ["Upper A", "Lower A", "Upper B", "Lower B"][index]
+        : "Full body " + "ABC"[index];
+    const ids = (days === 4 ? routines.split : routines.full)[index];
+    const moves = ids.map((id) => {
+      const [title, cue] = exercises[id];
+      const main = !accessories.has(id);
+      const heavy =
+        main && experienced && goal === "strength" && track !== "Bodyweight";
+      let count = conservative ? 2 : 3;
+      if (
+        level === "Advanced" &&
+        !conservative &&
+        main &&
+        goal === "muscle" &&
+        days !== 3
+      )
+        count = 4;
+      let reps = main ? "8–12" : "10–15";
+      let rest = main ? 120 : 75;
+      if (goal === "strength") {
+        reps = heavy ? "5–8" : main ? "8–10" : "10–12";
+        rest = main ? 180 : 90;
+      }
+      if (goal === "endurance") {
+        reps = starting ? "12–16" : "15–20";
+        rest = 75;
+      }
+      if (id === "deadbug" || id === "bird") reps = "6–10";
+      if (id === "sidePlank") reps = "15–30 s";
+      if (id === press) reps = range;
+      if (teen) {
+        count = 1;
+        reps = "8–12";
+        rest = 120;
+      }
+      if (conservative) rest = Math.max(120, rest);
+      return {
+        id,
+        title,
+        cue,
+        count,
+        reps: reps + (unilateral.has(id) ? " / side" : ""),
+        rest,
+      };
     });
     return { day, name, moves };
   });
-  return { workouts, rest, teen, conservative };
+  const progress = teen
+    ? [
+        "Practice unloaded movements with a qualified coach.",
+        "Repeat at an easy pace with your coach checking form.",
+        "Add one easy rep within the range if your coach agrees.",
+        "Review technique together. Avoid maximal efforts.",
+      ]
+    : [
+        "Use the low end of each range. Finish with three good reps left.",
+        "Add one clean rep per set if you still have two reps left.",
+        goal === "endurance"
+          ? "Build toward the top of the range without rushing reps."
+          : track === "Bodyweight"
+            ? "At the top twice? Use a harder variation and restart low."
+            : "At the top twice? Add the smallest load increment and restart low.",
+        "Compare your log. If tired, remove one set and rest an extra day.",
+      ];
+  return { workouts, teen, progress, goal, track, level, days };
 }

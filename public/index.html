@@ -19,9 +19,11 @@
       type="font/woff2"
       crossorigin
     />
-    <link rel="stylesheet" href="style.css" />
-    <script defer src="plan.js"></script>
-    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css?v=2" />
+    <script defer src="plan.js?v=2"></script>
+    <script defer src="pdf-lib.min.js"></script>
+    <script defer src="export.js"></script>
+    <script defer src="app.js?v=2"></script>
   </head>
   <body>
     <header>
@@ -99,8 +101,8 @@
             <img src="sliders-horizontal.svg" alt="" />
             <h3>Set your baseline</h3>
             <p>
-              Pick your training space. Enter your age, weight and recent
-              training history.
+              Choose muscle growth, strength or endurance. Tell us about your
+              training history and equipment.
             </p>
           </article>
           <article>
@@ -116,7 +118,8 @@
             <h3>Progress for four weeks</h3>
             <p>
               Open any exercise for technique cues. Follow the weekly targets
-              and print your plan or save it as a PDF.
+              and download a PDF training log. Adults can check in with our AI
+              coach.
             </p>
           </article>
         </div>
@@ -158,9 +161,10 @@
         <details>
           <summary>Where does my information go?</summary>
           <p>
-            Your answers and plan stay in this tab. Refreshing clears the plan.
-            There are no accounts, tracking cookies or analytics. Save a copy
-            using Print / PDF before leaving.
+            Your plan is built in this tab. Download your PDF before refreshing.
+            The optional AI check-in sends only your goal, pressing exercise and
+            effort to our own server for feedback. We use no tracking cookies or
+            accounts.
           </p>
         </details>
         <details>
@@ -176,7 +180,21 @@
               href="https://sportsmedicine.mayoclinic.org/news/weight-training-dos-and-donts-of-proper-technique/"
               >Mayo Clinic</a
             >. These organizations have not reviewed individual plans. Stop if
-            an exercise hurts.
+            an exercise hurts. We adapted movement patterns from the
+            <a
+              href="https://cdn.muscleandstrength.com/sites/default/files/workouts/dumbbellonly.pdf"
+              >three-day dumbbell</a
+            >
+            and
+            <a
+              href="https://cdn.muscleandstrength.com/sites/default/files/workouts/fatdestroyer_0.pdf"
+              >four-day upper/lower</a
+            >
+            templates at Muscle &amp; Strength. The
+            <a href="https://pubmed.ncbi.nlm.nih.gov/29466268/"
+              >push-up progression research</a
+            >
+            informs our approach. Rep thresholds are starting estimates.
           </p>
         </details>
       </section>

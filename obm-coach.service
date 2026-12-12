@@ -1,0 +1,21 @@
+[Unit]
+Description=Open Beast Mode training check-ins
+After=network.target ollama.service
+Wants=ollama.service
+
+[Service]
+ExecStart=/usr/bin/python3 -I /srv/obm-coach/coach.py
+DynamicUser=yes
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+MemoryMax=128M
+TasksMax=32
+IPAddressDeny=any
+IPAddressAllow=localhost
+
+[Install]
+WantedBy=multi-user.target

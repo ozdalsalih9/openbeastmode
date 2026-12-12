@@ -3,22 +3,6 @@ const content = document.querySelector("#content");
 const menu = document.querySelector(".menu");
 const links = document.querySelector("nav");
 
-// A modal in the browser's top layer can clip content across printed pages.
-window.addEventListener("beforeprint", () => {
-  if (!dialog.open || !content.querySelector("#result:not([hidden])")) return;
-  const copy = document.createElement("div");
-  copy.className = "print";
-  copy.innerHTML =
-    "<h2>Open Beast Mode · 4-week plan</h2>" +
-    content.querySelector("#result").innerHTML;
-  copy.querySelector(".row").remove();
-  copy.querySelectorAll("details").forEach((item) => (item.open = true));
-  document.body.append(copy);
-});
-window.addEventListener("afterprint", () =>
-  document.querySelector(".print")?.remove(),
-);
-
 function toggleMenu(open) {
   links.classList.toggle("open", open);
   menu.setAttribute("aria-expanded", String(open));
@@ -39,6 +23,14 @@ function showBuilder(place) {
     <h2 id="title">Build your <span class="red">plan</span></h2>
     <form autocomplete="off">
       ${place === "Home" ? choices("Available equipment", "track", ["Bodyweight", "Dumbbells"]) : ""}
+      <label id="goalLabel">What’s your main goal?
+        <select name="goal" required>
+          <option value="">Choose your goal</option>
+          <option value="muscle">Build muscle · hypertrophy</option>
+          <option value="strength">Get stronger · strength</option>
+          <option value="endurance">Improve muscular endurance</option>
+        </select>
+      </label>
       <div class="pair">
         <label>Age<input type="number" inputmode="numeric" name="age" min="13" max="120" placeholder="Years" required></label>
         <div><label for="mass">Body weight</label><div class="weight">
@@ -52,12 +44,13 @@ function showBuilder(place) {
           <option value="">Choose your experience</option>
           <option value="New">Beginner · less than 6 months</option>
           <option value="Returning">Returning after a long break</option>
-          <option value="Regular">Intermediate · 6 months to 2 years</option>
-          <option value="Advanced">Advanced · over 2 years</option>
+          <option value="Regular">Intermediate · 6 to 23 months</option>
+          <option value="Advanced">Advanced · 2+ years</option>
         </select>
       </label>
-      <label>Which push-up feels easy for 8 clean reps?
-        <select name="push"><option value="wall">Wall / unsure</option><option value="incline">Hands on a stable counter</option><option value="knees">Knee push-up</option><option value="push">Standard floor push-up</option></select>
+      <label id="capacity">How many clean floor push-ups can you do in one set?
+        <input name="capacity" type="number" min="0" max="1000" inputmode="numeric" placeholder="Recent estimate, e.g. 30">
+        <small>Use a recent estimate. Enter 0 if unsure. No max test needed.</small>
       </label>
       <small id="load"></small>
       ${choices("Training days per week", "days", [2, 3, 4])}
@@ -91,21 +84,28 @@ function showBuilder(place) {
     fields.mass.min = pounds ? 33 : 15;
     fields.mass.max = pounds ? 1103 : 500;
     const mass = fields.mass.valueAsNumber;
-    load.hidden = !fields.mass.validity.valid || teen;
-    const estimate = (factor) =>
-      Math.round(mass * factor) + " " + fields.unit.value;
-    const resistance = {
-      wall: "Start close to the wall. Step back a little as you get stronger.",
-      incline:
-        "With hands elevated 61 cm, the estimate is " +
-        estimate(0.41) +
-        ". Start higher if needed.",
-      knees: "The knee variation reduces this to about " + estimate(0.49) + ".",
-      push: "If form slips, switch to knees for about " + estimate(0.49) + ".",
-    };
-    load.textContent = load.hidden
-      ? ""
-      : `At ${mass} ${fields.unit.value}, a floor push-up puts roughly ${estimate(0.64)} through both hands. ${resistance[fields.push.value]} These are estimates only.`;
+    const body =
+      place === "Home" && fields.track.value === "Bodyweight" && !teen;
+    fields.goal.disabled = teen;
+    content.querySelector("#goalLabel").hidden = teen;
+    fields.capacity.required = body;
+    fields.capacity.disabled = !body;
+    content.querySelector("#capacity").hidden = !body;
+    const max = fields.capacity.valueAsNumber;
+    const valid =
+      body && fields.capacity.validity.valid && fields.mass.validity.valid;
+    const estimate = Math.round(mass * 0.64);
+    load.hidden = teen || !fields.mass.validity.valid;
+    load.textContent = "";
+    if (!load.hidden) {
+      load.textContent = body
+        ? `A standard push-up at ${mass} ${fields.unit.value} puts roughly ${estimate} ${fields.unit.value} through both hands.`
+        : "Use your weight as a reference for tracking relative strength. Select loads by effort.";
+      if (valid && fields.goal.value) {
+        const [id] = pushPrescription(max, fields.goal.value);
+        load.textContent += " Starting variation: " + exercises[id][0] + ".";
+      }
+    }
   }
   form.oninput = update;
   fields.unit.onchange = () => {
@@ -132,13 +132,32 @@ function showBuilder(place) {
       track: place === "Gym" ? "Gym" : fields.track.value,
       level: fields.level.value,
       days: Number(fields.days.value),
-      push: fields.push.value,
+      goal: fields.goal.value,
+      capacity: fields.capacity.valueAsNumber || 0,
+      mass: fields.mass.valueAsNumber,
+      unit: fields.unit.value,
     };
     heading.textContent = "Your 4-week plan";
     form.hidden = true;
     result.hidden = false;
-    result.innerHTML = renderPlan(profile, load.textContent);
-    result.querySelector("#print").onclick = () => window.print();
+    const plan = buildPlan(profile);
+    result.innerHTML = renderPlan(plan, profile);
+    if (!plan.teen) setupCoach(result, plan);
+    const download = result.querySelector("#print");
+    download.onclick = async () => {
+      download.disabled = true;
+      download.textContent = "Preparing…";
+      try {
+        await downloadPlan(plan);
+      } catch (error) {
+        result.querySelector("#pdfError").textContent =
+          "Could not create PDF. Refresh and try again.";
+        console.error(error);
+      } finally {
+        download.textContent = "Download PDF";
+        download.disabled = false;
+      }
+    };
     result.querySelector("#edit").onclick = () => {
       form.hidden = false;
       result.hidden = true;
@@ -151,8 +170,8 @@ function showBuilder(place) {
   dialog.scrollTop = 0;
 }
 
-function renderPlan(profile, load) {
-  const { workouts, rest, teen, conservative } = buildPlan(profile);
+function renderPlan(plan, profile) {
+  const { workouts, teen, track, level, goal, progress } = plan;
   const sessions = workouts
     .map(
       ({ day, name, moves }) => `
@@ -160,40 +179,88 @@ function renderPlan(profile, load) {
     ${moves
       .map(
         (move) => `<details>
-      <summary>${move.title}<span>${move.count} × ${move.reps}</span></summary>
+      <summary><div>${move.title}<small>Rest ${move.rest}s</small></div><span>${move.count} × ${move.reps}</span></summary>
       <p>${move.cue}</p></details>`,
       )
       .join("")}</section>`,
     )
     .join("");
-  const progress = teen
-    ? [
-        "Rehearse each movement without added weight with your coach.",
-        "Repeat with slow, controlled reps.",
-        "Add one easy rep within the range if your coach agrees.",
-        "Review your technique with your coach. Keep resistance light.",
-      ]
-    : [
-        "Start at the bottom of each rep range. Choose a load that leaves three clean reps in reserve.",
-        "Add one rep per set where form stays steady. Stay within the range.",
-        conservative
-          ? "Repeat week two. Keep the resistance comfortable and take extra recovery days as needed."
-          : "Once all sets reach the top of the range twice with two reps to spare, use the smallest weight increase or a slightly harder variation. Restart at the low end.",
-        "Repeat at a comfortable effort. If fatigue builds, drop one set per exercise and allow an extra rest day.",
-      ];
-  return `<p>Open Beast Mode · ${profile.track} · ${profile.level} · ${workouts.length} days/week</p>
-    <div class="row"><button id="edit" class="secondary">Edit plan</button><button id="print" class="cta">Print / PDF</button></div>
+  const context =
+    track === "Bodyweight"
+      ? `With ${profile.capacity || "no reported"} clean floor reps, start with the listed variation. If the lower end is too hard, use more hand elevation or reduce the side shift. If too easy, slow down or shift more weight to one side. For stronger pulling resistance, add dumbbells when available.`
+      : `Track total load divided by your body weight (${profile.mass} ${profile.unit}) for the same lift at the same reps. Use the same units and count both dumbbells. Choose your weight by effort.`;
+  return `<p>${goals[goal]} · ${track} · ${level} · ${workouts.length} days/week</p>
+    <div class="row"><button id="edit" class="secondary">Edit plan</button><button id="print" class="cta">Download PDF</button></div>
+    <small role="alert" id="pdfError"></small>
     <div class="guidance">
-    ${teen ? "<p><b>Coach supervision required.</b> Practice technique only. No heavy lifts, max attempts or training to failure.</p>" : ""}
-    ${profile.age >= 65 ? "<p>Use stable supports for balance. Begin with an easy practice set and allow extra recovery if needed.</p>" : ""}
-    <p>Warm up with 5–10 minutes of easy movement. Rest ${rest} seconds between sets, longer if needed. Stop before form breaks down or if you feel pain.</p>
-    ${load ? `<p>${load}</p>` : ""}
+    <p>${teen ? "Qualified adult supervision required. Use light or no resistance. Avoid heavy attempts and failure." : context}</p>
+    ${profile.age >= 65 ? "<p>Use stable supports and take extra recovery days as needed.</p>" : ""}
+    <p>Warm up for 5–10 minutes. Rest longer if needed. Stop if you feel pain or lose control. ${teen ? "" : "Finish each set with 2–3 clean reps left. Adjust the difficulty to stay in range."}</p>
     </div>
-    <p>Repeat this schedule each week. Rest on unlisted days. Numbers show sets × reps. Tap an exercise for form cues.</p>
+    <p>Repeat weekly. Rest on unlisted days. Tap a movement for form cues.</p>
     ${sessions}
     <h3>Weekly progression</h3>
     ${progress.map((text, i) => `<p><b>Week ${i + 1}</b> · ${text}</p>`).join("")}
-    <p>Adjust to your recovery. Get individual guidance before starting if you have medical conditions, injuries or pregnancy-related needs.</p>`;
+    ${
+      teen
+        ? ""
+        : `<section class="coach">
+      <h3>AI coach · Pressing check-in</h3>
+      <p>How did your first chest exercise feel?</p>
+      <select id="effort" aria-label="Pressing effort">
+      <option value="easy">Too easy · 4+ reps left</option>
+      <option value="steady">On target · 2–3 reps left</option>
+      <option value="hard">Too hard · missed the target</option></select>
+      <p>Only your goal, exercise and effort go to Qwen on our server. Age and weight stay on your device.</p>
+      <button class="secondary" id="ask">Get AI feedback</button>
+      <p aria-live="polite" id="answer"></p></section>`
+    }
+    <p>Seek individual guidance for injuries, medical conditions or pregnancy.</p>`;
+}
+
+function setupCoach(result, plan) {
+  const press = plan.workouts[0].moves.find((move) =>
+    [
+      "wall",
+      "incline",
+      "push",
+      "slow",
+      "pause",
+      "offset",
+      "bench",
+      "chest",
+      "floor",
+    ].includes(move.id),
+  );
+  const ask = result.querySelector("#ask");
+  const effort = result.querySelector("#effort");
+  const answer = result.querySelector("#answer");
+  ask.textContent = "Ask AI · " + press.title;
+  effort.onchange = () => (answer.textContent = "");
+  ask.onclick = async () => {
+    ask.disabled = effort.disabled = true;
+    answer.textContent = "Qwen is reviewing your set. This may take a minute…";
+    try {
+      const response = await fetch("/api/coach", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          goal: plan.goal,
+          exercise: press.id,
+          effort: effort.value,
+        }),
+        signal: AbortSignal.timeout(80000),
+      });
+      if (!response.ok) throw Error();
+      const data = await response.json();
+      answer.textContent = data.tip;
+    } catch {
+      answer.textContent =
+        "Coach unavailable. Try again shortly. Your training plan is ready to use.";
+    } finally {
+      ask.disabled = effort.disabled = false;
+    }
+  };
 }
 for (const button of document.querySelectorAll(".place")) {
   button.onclick = () => showBuilder(button.dataset.place);
