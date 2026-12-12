@@ -1,0 +1,17 @@
+www.openbeastmode.com {
+    redir https://openbeastmode.com{uri} permanent
+}
+
+openbeastmode.com {
+    root * /srv/openbeastmode
+    encode zstd gzip
+    header {
+        -Server
+        Content-Security-Policy "default-src 'self'; connect-src 'none'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+        X-Content-Type-Options nosniff
+        Referrer-Policy no-referrer
+        Permissions-Policy "camera=(), microphone=(), geolocation=()"
+        Strict-Transport-Security "max-age=31536000"
+    }
+    file_server
+}

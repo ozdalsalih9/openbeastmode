@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Open Beast Mode — Free Bodybuilding Workout Planner</title>
+    <meta
+      name="description"
+      content="Build a four-week muscle-building plan for home or the gym. Choose your training days, equipment and experience level. Free, no sign-up."
+    />
+    <meta name="theme-color" content="#090909" />
+    <link rel="canonical" href="https://openbeastmode.com/" />
+    <link rel="icon" href="brand.webp" />
+    <meta property="og:image" content="https://openbeastmode.com/duo.webp" />
+    <link
+      rel="preload"
+      href="anton.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="plan.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#top" aria-label="Open Beast Mode home"
+          ><span class="lion"></span
+          ><span>OPEN<span class="red">BEAST</span>MODE</span></a
+        >
+        <nav id="links">
+          <a href="#training">Training plans</a><a href="#how">How it works</a
+          ><a href="#faq">FAQ</a>
+        </nav>
+        <a
+          class="ig"
+          href="https://www.instagram.com/unlocktheb3ast/"
+          target="_blank"
+          rel="noopener noreferrer"
+          ><img src="instagram.svg" alt="Instagram" /><span
+            >@unlocktheb3ast</span
+          ></a
+        >
+        <button
+          class="menu"
+          aria-label="Toggle navigation"
+          aria-controls="links"
+          aria-expanded="false"
+        >
+          <img src="menu.svg" alt="" />
+        </button>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <img
+          class="art"
+          src="duo.webp"
+          alt="Two bodybuilders drawn in black and red manga ink"
+          fetchpriority="high"
+        />
+        <div class="wrap intro">
+          <div class="eyebrow">Bodybuilding program builder</div>
+          <h1>UNLOCK YOUR<br /><span class="red">BEAST MODE</span></h1>
+          <p>
+            Build muscle with a personalized workout plan tailored to your body,
+            experience and equipment.
+          </p>
+          <a class="cta" href="#training"
+            >Build my plan <img src="arrow-right.svg" alt=""
+          /></a>
+          <div class="note">
+            <img src="shield-check.svg" alt="" />100% free <b>·</b> No sign-up
+            required
+          </div>
+        </div>
+      </section>
+      <section class="wrap block" id="training">
+        <h2>Where do you <span class="red">train?</span></h2>
+        <div class="grid">
+          <button class="place home" data-place="Home">
+            <img src="house.svg" alt="" /><strong>At home</strong
+            ><span>Bodyweight or dumbbells</span
+            ><img src="arrow-up-right.svg" alt="" />
+          </button>
+          <button class="place gym" data-place="Gym">
+            <img src="dumbbell.svg" alt="" /><strong>At the gym</strong
+            ><span>Machines and free weights</span
+            ><img src="arrow-up-right.svg" alt="" />
+          </button>
+        </div>
+      </section>
+      <section class="wrap block" id="how">
+        <h2>How it <span class="red">works</span></h2>
+        <div class="steps">
+          <article>
+            <img src="sliders-horizontal.svg" alt="" />
+            <h3>Set your baseline</h3>
+            <p>
+              Pick your training space. Enter your age, weight and recent
+              training history.
+            </p>
+          </article>
+          <article>
+            <img src="calendar-days.svg" alt="" />
+            <h3>Find your split</h3>
+            <p>
+              Choose two to four days a week. Get a full-body or upper/lower
+              routine with recovery days built in.
+            </p>
+          </article>
+          <article>
+            <img src="trending-up.svg" alt="" />
+            <h3>Progress for four weeks</h3>
+            <p>
+              Open any exercise for technique cues. Follow the weekly targets
+              and print your plan or save it as a PDF.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="wrap block" id="faq">
+        <h2>FAQ</h2>
+        <details>
+          <summary>Who can use these plans?</summary>
+          <p>
+            Women and men of all experience levels can use the adult routines.
+            Teens aged 13–17 get a supervised technique routine. Younger
+            children need individual guidance. For an injury, pregnancy, medical
+            condition or recovery after surgery, ask a qualified clinician about
+            training first.
+          </p>
+        </details>
+        <details>
+          <summary>How is my plan personalized?</summary>
+          <p>
+            Training history and schedule determine your split, exercises and
+            starting volume. Age influences recovery and supervision. A movement
+            check adapts the difficulty to your current strength. The
+            <a
+              href="https://pubmed.ncbi.nlm.nih.gov/?term=Kinetic+analysis+of+several+variations+of+push-ups"
+              >push-up load estimates</a
+            >
+            use study averages. Actual loads vary with proportions and
+            technique. Choose external loads by technique and effort.
+          </p>
+        </details>
+        <details>
+          <summary>What if I have no equipment?</summary>
+          <p>
+            Choose At home and Bodyweight. You’ll need some floor space, a wall
+            and a sturdy chair. For more pulling resistance as you progress, try
+            the dumbbell track.
+          </p>
+        </details>
+        <details>
+          <summary>Where does my information go?</summary>
+          <p>
+            Your answers and plan stay in this tab. Refreshing clears the plan.
+            There are no accounts, tracking cookies or analytics. Save a copy
+            using Print / PDF before leaving.
+          </p>
+        </details>
+        <details>
+          <summary>What is the training guidance based on?</summary>
+          <p>
+            The planner applies general resistance training principles from
+            <a
+              href="https://acsm.org/resistance-training-guidelines-update-2026/"
+              >ACSM</a
+            >
+            and
+            <a
+              href="https://sportsmedicine.mayoclinic.org/news/weight-training-dos-and-donts-of-proper-technique/"
+              >Mayo Clinic</a
+            >. These organizations have not reviewed individual plans. Stop if
+            an exercise hurts.
+          </p>
+        </details>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#top">OPEN<span class="red">BEAST</span>MODE</a
+      ><a href="https://www.instagram.com/unlocktheb3ast/">@unlocktheb3ast ↗</a>
+    </footer>
+    <dialog aria-labelledby="title">
+      <button id="close" aria-label="Close"><img src="x.svg" alt="" /></button>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>
