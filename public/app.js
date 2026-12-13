@@ -8,11 +8,14 @@ const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
 const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 const claw = '<span class="mark" aria-hidden="true"></span>';
 const waiting = (label) =>
-  `<span class="waiting" role="status">${claw}${label}</span>`;
+  `<span class="waiting" role="status">${claw}${t(label)}</span>`;
 
 const artwork = [...document.querySelectorAll(".art, h1 img")];
 Promise.race([
   Promise.allSettled([
+    Promise.resolve()
+      .then(() => useLanguage(initialLocale()))
+      .catch(() => useLanguage("en")),
     ...artwork.map((image) => image.decode()),
     ...opening
       .getAnimations({ subtree: true })
@@ -88,13 +91,7 @@ async function countVisitors() {
       localStorage.setItem(flag, "1");
     } catch {}
   }
-  const badge = document.querySelector("#visits");
-  badge.hidden = false;
-  $("b", badge).textContent = new Intl.NumberFormat("en", {
-    notation: total >= 10000 ? "compact" : "standard",
-  }).format(total);
-  $("span", badge).textContent = total === 1 ? "Visitor" : "Visitors";
-  badge.setAttribute("aria-label", total + " estimated visitors");
+  renderVisitors(total);
 }
 (navigator.locks
   ? navigator.locks.request("obm.visit", countVisitors)
@@ -204,11 +201,14 @@ function syncResume() {
   if (saved)
     resume.textContent =
       saved.step === saved.p.days * 4
-        ? "Review finished block"
-        : "Resume · Week " +
+        ? t("Review finished block")
+        : t("Resume") +
+          " · " +
+          t("Week") +
+          " " +
           (1 + Math.floor(saved.step / saved.p.days)) +
           " / " +
-          schedule[saved.p.days][saved.step % saved.p.days];
+          dayName(schedule[saved.p.days][saved.step % saved.p.days]);
 }
 syncResume();
 resume.onclick = () => {
@@ -227,12 +227,12 @@ function topOfDialog() {
   $("#title").focus({ preventScroll: true });
 }
 function choice(name, label, items, value, desc = {}) {
-  return `<fieldset><legend>${label}</legend><div class="choices ${Object.keys(desc).length ? "tiles" : ""}">${Object.entries(
+  return `<fieldset><legend>${t(label)}</legend><div class="choices ${Object.keys(desc).length ? "tiles" : ""}">${Object.entries(
     items,
   )
     .map(
       ([key, text]) =>
-        `<label><input type="radio" name="${name}" value="${key}" ${key === String(value) ? "checked" : ""} required><span>${text}${desc[key] ? `<small>${desc[key]}</small>` : ""}</span></label>`,
+        `<label><input type="radio" name="${name}" value="${key}" ${key === String(value) ? "checked" : ""} required><span>${t(text)}${desc[key] ? `<small>${t(desc[key])}</small>` : ""}</span></label>`,
     )
     .join("")}</div></fieldset>`;
 }
@@ -277,18 +277,18 @@ function showBuilder(place, previous) {
     let body = "";
     if (n === 0) {
       body = `<div class="numbers">
-        <label>Age<input name="age" type="number" inputmode="numeric" min="13" max="120" placeholder="Years" value="${p.age}" required></label>
-        <div><div class="massTop"><label for="mass">Body weight</label><select aria-label="Weight unit" name="unit"><option>kg</option><option ${p.unit === "lb" ? "selected" : ""}>lb</option></select></div>
+        <label>${t("Age")}<input name="age" type="number" inputmode="numeric" min="13" max="120" placeholder="${attrText("Years")}" value="${p.age}" required></label>
+        <div><div class="massTop"><label for="mass">${t("Body weight")}</label><select aria-label="${attrText("Weight unit")}" name="unit"><option>kg</option><option ${p.unit === "lb" ? "selected" : ""}>lb</option></select></div>
         <input id="mass" name="mass" type="number" inputmode="decimal" step="any" placeholder="0.0" value="${p.mass}" required></div>
         </div>
         ${choice("gender", "Gender · optional", { woman: "Woman", man: "Man", skip: "Skip" }, p.gender)}
-        <p class="hint" id="ageNote">Your gender suggests a starting focus. You choose what to train.</p>
-        <p class="lockNote">Age, weight and gender stay on this device.</p>`;
+        <p class="hint" id="ageNote"></p>
+        <p class="lockNote">${t("Age, weight and gender stay on this device.")}</p>`;
     }
     if (n === 1) {
       body = `${choice("track", "Equipment", { Bodyweight: "Bodyweight", Dumbbells: "Dumbbells", Gym: "Gym" }, p.track)}
       ${choice("level", "Training history", levels, p.level, descriptions)}
-      <div id="capacityBox"><label>Clean floor push-ups in one set<input type="number" name="capacity" inputmode="numeric" placeholder="Recent estimate" min="0" max="1000" value="${p.capacity}" required></label><small id="estimate"></small></div>`;
+      <div id="capacityBox"><label>${t("Clean floor push-ups in one set")}<input type="number" name="capacity" inputmode="numeric" placeholder="${attrText("Recent estimate")}" min="0" max="1000" value="${p.capacity}" required></label><small id="estimate"></small></div>`;
     }
     if (n === 2) {
       body = `${choice("goal", "Main goal", { muscle: "Build muscle", strength: "Strength", endurance: "Endurance" }, p.goal)}
@@ -297,36 +297,36 @@ function showBuilder(place, previous) {
     }
     if (n === 3) {
       const days = Object.fromEntries(
-        [2, 3, 4].filter((d) => d <= maxDays(p)).map((d) => [d, d + " days"]),
+        [2, 3, 4].filter((d) => d <= maxDays(p)).map((d) => [d, String(d)]),
       );
       body = `${choice("days", "Sessions per week", days, p.days)}
      <div id="weekView"></div>
      ${
        teen
-         ? '<p class="hint">Two supervised technique days. Work with a qualified adult coach using light or no resistance.</p>'
+         ? `<p class="hint">${t("Two supervised technique days. Work with a qualified adult coach using light or no resistance.")}</p>`
          : `
-     ${choice("minutes", "Time per session", { 30: "30 min", 45: "45 min", 60: "60+ min" }, p.minutes)}
+     ${choice("minutes", "Time per session", { 30: "30 " + t("min"), 45: "45 " + t("min"), 60: "60+ " + t("min") }, p.minutes)}
      ${choice("recovery", "How recovered do you feel?", recoveryNames, p.recovery)}
      <p id="budget" class="hint"></p>`
      }`;
     }
     if (n === 4) {
-      body = `<div class="ticket"><b>${goals[p.goal]} · ${focusNames[p.focus]}</b><div>${p.track} / ${p.days} days / ${p.minutes} min / ${levels[p.level]}</div></div>
+      body = `<div class="ticket"><b>${t(goals[p.goal])} · ${t(focusNames[p.focus])}</b><div>${t(p.track)} / ${dayCount(p.days)} / ${p.minutes} ${t("min")} / ${t(levels[p.level])}</div></div>
      ${choice("mode", "Where do we start?", { new: "Build from scratch", custom: "Bring my routine" }, manual ? "custom" : "new", { new: "Use your answers to choose movements.", custom: "Enter your lifts, sets, reps and previous weights." })}
-     <div class="startAt"><label>Starting week<select name="week">${[1, 2, 3, 4].map((w) => `<option value="${w}" ${w === Math.floor(start / p.days) + 1 ? "selected" : ""}>Week ${w}</option>`).join("")}</select></label>
-     <label>Next workout<select name="session">${schedule[p.days].map((d, i) => `<option value="${i}" ${i === start % p.days ? "selected" : ""}>${d}</option>`).join("")}</select></label></div>
-     <p class="hint">Already lifting? Match the next session in your current four-week block. You can save it on this device after building.</p>`;
+     <div class="startAt"><label>${t("Starting week")}<select name="week">${[1, 2, 3, 4].map((w) => `<option value="${w}" ${w === Math.floor(start / p.days) + 1 ? "selected" : ""}>${t("Week")} ${w}</option>`).join("")}</select></label>
+     <label>${t("Next workout")}<select name="session">${schedule[p.days].map((d, i) => `<option value="${i}" ${i === start % p.days ? "selected" : ""}>${dayName(d)}</option>`).join("")}</select></label></div>
+     <p class="hint">${t("Already lifting? Match the next session in your current four-week block. You can save it on this device after building.")}</p>`;
     }
     content.innerHTML =
       mast(
-        titles[n],
+        t(titles[n]),
         p.track,
-        `${p.track === "Gym" ? "Gym" : "Home"} training &nbsp; / &nbsp; 0${index + 1} of 0${steps.length}`,
+        `${t(p.track === "Gym" ? "Gym training" : "Home training")} &nbsp; / &nbsp; 0${index + 1} / 0${steps.length}`,
       ) +
       `<div class="meter">${steps.map((_, i) => `<i class="${i <= index ? "hot" : ""}"></i>`).join("")}</div>
       <form class="wizard" autocomplete="off">${body}
-      <div class="controls"><button id="back" type="button" class="secondary">${index ? "Back" : "Exit"}</button>
-      <button class="cta" id="next"><span>${action}</span>${arrow}</button></div></form>`;
+      <div class="controls"><button id="back" type="button" class="secondary">${index ? t("Back") : t("Exit")}</button>
+      <button class="cta" id="next"><span>${t(action)}</span>${arrow}</button></div></form>`;
     const form = $("form"),
       f = form.elements;
     function refresh() {
@@ -336,26 +336,38 @@ function showBuilder(place, previous) {
         f.mass.max = lb ? 1103 : 500;
         $("#ageNote").textContent =
           f.age.value && +f.age.value < 18
-            ? "Ages 13–17 train under qualified adult supervision. Under 13? Ask a youth coach."
-            : "Gender suggests a starting focus. You can change it before building.";
+            ? t(
+                "Ages 13–17 train under qualified adult supervision. Under 13? Ask a youth coach.",
+              )
+            : t(
+                "Gender suggests a starting focus. You can change it before building.",
+              );
       } else if (n === 1) {
         const body = f.track.value === "Bodyweight" && !teen;
         $("#capacityBox").hidden = f.capacity.disabled = !body;
         $("#estimate").textContent =
-          "No max test needed. Enter 0 if unsure. Estimated load on both hands in a standard push-up is " +
+          t(
+            "No max test needed. Enter 0 if unsure. Estimated load on both hands in a standard push-up",
+          ) +
+          " · " +
           Math.round(0.64 * p.mass) +
           " " +
           p.unit +
           ".";
       } else if (n === 2) {
         $("#focusNote").textContent = {
-          glutes:
+          glutes: t(
             "Bridges or hip thrusts come first on key leg days. You’ll still train your upper body.",
-          upper:
+          ),
+          upper: t(
             "Start upper or full-body sessions with pressing and pulling. Leg work stays in the plan.",
-          core: "Train trunk stability alongside full-body strength. Core work cannot guarantee fat loss around your waist.",
-          balanced:
+          ),
+          core: t(
+            "Train trunk stability alongside full-body strength. Core work cannot guarantee fat loss around your waist.",
+          ),
+          balanced: t(
             "A mix of presses, pulls, knee and hip movements across the week.",
+          ),
         }[f.focus.value];
       } else if (n === 3) {
         const days = +f.days.value;
@@ -363,21 +375,24 @@ function showBuilder(place, previous) {
           ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
             .map(
               (d) =>
-                `<span class="${schedule[days].some((v) => v.startsWith(d)) ? "hot" : ""}">${d}</span>`,
+                `<span class="${schedule[days].some((v) => v.startsWith(d)) ? "hot" : ""}">${dayName(d, true)}</span>`,
             )
             .join("") +
-          `<small>${days === 4 ? "Upper / lower split" : "Full body"} · ${schedule[days].map((d) => d.slice(0, 3)).join(" / ")}</small>`;
+          `<small>${t(days === 4 ? "Upper / lower split" : "Full body")} · ${schedule[days].map((d) => dayName(d, true)).join(" / ")}</small>`;
         if (!teen)
           $("#budget").textContent =
             (f.recovery.value === "tired"
-              ? "Lower volume, up to two sets per exercise. "
+              ? t("Lower volume, up to two sets per exercise.") + " "
               : "") +
-            "Generated sessions use up to " +
+            t("Maximum exercises per workout") +
+            " · " +
             { 30: 5, 45: 6, 60: 7 }[f.minutes.value] +
-            " movements. Times are estimates. Keep full rest breaks.";
+            ". " +
+            t("Times are estimates. Keep full rest breaks.");
       } else
-        $("#next span").textContent =
-          f.mode.value === "custom" ? "Set up routine" : "Build my plan";
+        $("#next span").textContent = t(
+          f.mode.value === "custom" ? "Set up routine" : "Build my plan",
+        );
     }
     function collect() {
       const data = new FormData(form);
@@ -441,7 +456,7 @@ function showBuilder(place, previous) {
   }
   function editor() {
     const options = availableMoves(p.track).sort((a, b) =>
-      exercises[a][0].localeCompare(exercises[b][0]),
+      t(exercises[a][0]).localeCompare(t(exercises[b][0]), locale),
     );
     const defaults = buildPlan({ ...p, custom: null });
     routines = defaults.workouts.map(
@@ -457,29 +472,29 @@ function showBuilder(place, previous) {
     const list = routines[day];
     content.innerHTML =
       mast(
-        schedule[p.days][day],
+        dayName(schedule[p.days][day]),
         p.track,
-        `My routine &nbsp; / &nbsp; ${day + 1} of ${p.days}`,
+        `${t("My routine")} &nbsp; / &nbsp; ${day + 1} / ${p.days}`,
       ) +
-      `<form class="wizard routine"><p>Match your existing session, up to seven movements. Use reps per side for unilateral lifts and seconds for holds. Last load is optional and for reference only. Count both dumbbells.</p>
+      `<form class="wizard routine"><p>${t("Match your existing session, up to seven movements. Use reps per side for unilateral lifts and seconds for holds. Last load is optional and for reference only. Count both dumbbells.")}</p>
        <div id="lifts"></div>
-       <button type="button" id="add" class="secondary">+ Add movement</button>
-       <div class="controls"><button class="secondary" id="back" type="button">Back</button>
-       <button class="cta">${day === p.days - 1 ? "Use my plan" : "Next day"}${arrow}</button></div></form>`;
+       <button type="button" id="add" class="secondary">+ ${t("Add movement")}</button>
+       <div class="controls"><button class="secondary" id="back" type="button">${t("Back")}</button>
+       <button class="cta">${day === p.days - 1 ? t("Use my plan") : t("Next day")}${arrow}</button></div></form>`;
     const form = $("form");
     function row(m) {
       const el = document.createElement("div");
       el.className = "lift";
-      el.innerHTML = `<select aria-label="Movement">${options.map((id) => `<option value="${id}" ${id === m.id ? "selected" : ""}>${exercises[id][0]}</option>`).join("")}</select>
-       <button type="button" aria-label="Remove movement">×</button>
-       <label>Sets<input required type="number" inputmode="numeric" min="1" max="4" value="${m.count}"></label>
-       <label><span>Reps</span><input required type="number" inputmode="numeric" min="4" value="${m.reps}"></label>
-       <label>Last ${p.unit}<input type="number" inputmode="decimal" step="any" min="0" max="2500" placeholder="—" value="${m.load ?? ""}"></label>`;
+      el.innerHTML = `<select aria-label="${attrText("Movement")}">${options.map((id) => `<option value="${id}" ${id === m.id ? "selected" : ""}>${t(exercises[id][0])}</option>`).join("")}</select>
+       <button type="button" aria-label="${attrText("Remove movement")}">×</button>
+       <label>${t("Sets")}<input required type="number" inputmode="numeric" min="1" max="4" value="${m.count}"></label>
+       <label><span>${t("Reps")}</span><input required type="number" inputmode="numeric" min="4" value="${m.reps}"></label>
+       <label>${t("Last load")} · ${p.unit}<input type="number" inputmode="decimal" step="any" min="0" max="2500" placeholder="—" value="${m.load ?? ""}"></label>`;
       const [sets, reps, load] = el.querySelectorAll("input");
       const sel = $("select", el);
       function sync() {
         const timed = ["plank", "sidePlank"].includes(sel.value);
-        $("span", el).textContent = timed ? "Seconds" : "Reps";
+        $("span", el).textContent = t(timed ? "Seconds" : "Reps");
         reps.max = timed ? 90 : 30;
         Object.assign(m, {
           id: sel.value,
@@ -544,14 +559,15 @@ function showBuilder(place, previous) {
     };
     if (!validState(state)) {
       page(0);
-      $("#ageNote").textContent =
-        "Check your entries. Use only valid weights, sets and reps.";
+      $("#ageNote").textContent = t(
+        "Check your entries. Use only valid weights, sets and reps.",
+      );
       return;
     }
     if (!reducedMotion.matches) {
       content.innerHTML =
-        mast("Your 4-week plan", p.track, "Training block") +
-        `<div role="status" class="assembling">${claw}Building your plan</div>`;
+        mast(t("Your 4-week plan"), p.track, t("Training block")) +
+        `<div role="status" class="assembling">${claw}${t("Building your plan")}</div>`;
       const splash = $(".assembling");
       await wait(720);
       if (!splash.isConnected || !dialog.open) return;
@@ -565,7 +581,7 @@ function sessionPlan(state) {
   const plan = buildPlan(state.p);
   const session = plan.workouts[state.step % plan.days];
   if (state.action && state.step < plan.days * 4) {
-    session.adjustment = changes[state.action];
+    session.adjustment = t(changes[state.action]);
     session.moves.forEach((move, i) => {
       if (state.action === "rest") move.rest += 30;
       if (
@@ -585,12 +601,13 @@ function previousLift(state, id) {
 }
 function logged(m) {
   return [
-    exercises[m.id][0],
+    t(exercises[m.id][0]),
     m.reps === null
       ? ""
-      : m.reps + (["sidePlank", "plank"].includes(m.id) ? " sec" : " reps"),
+      : m.reps +
+        (["sidePlank", "plank"].includes(m.id) ? " s" : " " + t("Reps")),
     m.load === null ? "" : m.load + " " + m.unit,
-    { easy: "Easy", hard: "Hard", steady: "On target" }[m.effort],
+    t({ easy: "Easy", hard: "Hard", steady: "On target" }[m.effort]),
   ]
     .filter(Boolean)
     .join(" · ");
@@ -606,13 +623,13 @@ function showPlan(state, saved) {
   const sessions = workouts
     .map(
       ({ day, name, moves, adjustment }, i) => `
-    <section class="session ${i === current && !complete ? "active" : ""}" id="day${i}"><h3>${name}<span>${day}</span></h3>
-    ${adjustment ? `<p class="hint">This week · ${adjustment}</p>` : ""}
+    <section class="session ${i === current && !complete ? "active" : ""}" id="day${i}"><h3>${workoutName(name)}<span>${dayName(day)}</span></h3>
+    ${adjustment ? `<p class="hint">${t("This week")} · ${adjustment}</p>` : ""}
     ${moves
       .map(
         (m) => `<details>
-      <summary><div>${m.title}<small>Rest ${m.rest}s${m.load != null ? " · Last " + m.load + " " + p.unit : ""}</small></div><span>${m.count} × ${m.reps}</span></summary>
-      <p>${m.cue}</p></details>`,
+      <summary><div>${t(m.title)}<small>${t("Rest")} ${m.rest}s${m.load != null ? " · " + t("Last load") + " " + m.load + " " + p.unit : ""}</small></div><span>${m.count} × ${repText(m.reps)}</span></summary>
+      <p>${t(m.cue)}</p></details>`,
       )
       .join("")}</section>`,
     )
@@ -620,60 +637,60 @@ function showPlan(state, saved) {
   const first = next.moves[0],
     last = previousLift(state, first.id);
   const progressTitle = complete
-    ? "Block complete"
-    : `Week ${week} · ${next.day}`;
+    ? t("Block complete")
+    : `${t("Week")} ${week} · ${dayName(next.day)}`;
   content.innerHTML =
-    mast(progressTitle, p.track, `${p.track} / ${days} days a week`) +
+    mast(progressTitle, p.track, `${t(p.track)} / ${dayCount(days)}`) +
     `<div id="result">
-   <p class="profile">${goals[goal]} · ${teen ? "Youth" : focusNames[focus]} · ${plan.custom ? "My routine" : levels[p.level]}</p>
+   <p class="profile">${t(goals[goal])} · ${t(teen ? "Youth" : focusNames[focus])} · ${t(plan.custom ? "My routine" : levels[p.level])}</p>
    <div class="tracker">
      <div class="bars">${Array.from({ length: days * 4 }, (_, i) => `<i class="${i < step ? "hot" : i === step ? "now" : ""}"></i>`).join("")}</div>
-     <p>${complete ? "Four weeks done. Review your log before starting another block." : `Next up · ${next.name} · ${next.moves.length} movements<br>${progress[week - 1]}`}</p>
+     <p>${complete ? t("Four weeks done. Review your log before starting another block.") : `${t("Next up")} · ${workoutName(next.name)} · ${t("Exercises")} ${next.moves.length}<br>${t(progress[week - 1])}`}</p>
      ${
        teen || complete
          ? ""
          : `
-       ${last ? `<p>Last time · ${logged(last)}</p>` : ""}
-       <details class="journal"><summary>Log this workout</summary>
-         <p>${first.title} · final set. Optional. Select “Mark complete” to record it.</p>
+       ${last ? `<p>${t("Last time")} · ${logged(last)}</p>` : ""}
+       <details class="journal"><summary>${t("Log this workout")}</summary>
+         <p>${t(first.title)} · ${t("Final set. Optional. Select “Mark complete” to record it.")}</p>
          <div class="startAt">
-         <label>${["sidePlank", "plank"].includes(first.id) ? "Seconds" : "Clean reps"}<input type="number" id="loggedReps" inputmode="numeric" min="0" max="1000"></label>
-         <label>Load (${p.unit})<input type="number" id="loggedLoad" inputmode="decimal" step="any" min="0" max="2500"></label>
+         <label>${["sidePlank", "plank"].includes(first.id) ? t("Seconds") : t("Clean reps")}<input type="number" id="loggedReps" inputmode="numeric" min="0" max="1000"></label>
+         <label>${t("Load")} (${p.unit})<input type="number" id="loggedLoad" inputmode="decimal" step="any" min="0" max="2500"></label>
          </div>
-         <select id="loggedEffort" aria-label="Session difficulty"><option value="">How did this session feel?</option><option value="easy">Easy</option><option value="steady">On target</option><option value="hard">Hard</option></select>
+         <select id="loggedEffort" aria-label="${attrText("Session difficulty")}"><option value="">${t("How did this session feel?")}</option><option value="easy">${t("Easy")}</option><option value="steady">${t("On target")}</option><option value="hard">${t("Hard")}</option></select>
        </details>`
      }
      <div class="tools">
-     ${!complete ? '<button id="jump">View session ↓</button><button id="done">Mark complete ✓</button>' : '<button id="restart">Repeat block</button>'}
-     ${step ? '<button id="undo">Go back one</button>' : ""}</div>
+     ${!complete ? `<button id="jump">${t("View session")} ↓</button><button id="done">${t("Mark complete")} ✓</button>` : `<button id="restart">${t("Repeat block")}</button>`}
+     ${step ? `<button id="undo">${t("Go back one")}</button>` : ""}</div>
    </div>
-   <div class="row"><button class="secondary" id="save">${saved ? "Saved ✓" : "Save on device"}</button><button class="cta" id="print">Download PDF</button></div>
+   <div class="row"><button class="secondary" id="save">${saved ? t("Saved") + " ✓" : t("Save on device")}</button><button class="cta" id="print">${t("Download PDF")}</button></div>
    <small id="pdfError" role="alert"></small>
-   <div class="tools"><button id="edit">Edit plan</button><button id="remove" ${saved ? "" : "hidden"}>Delete save</button></div>
-   <p id="status" role="status">${saved ? "Changes to progress sync on this browser." : "Save to resume later. Includes your answers and progress on this browser only."}</p>
+   <div class="tools"><button id="edit">${t("Edit plan")}</button><button id="remove" ${saved ? "" : "hidden"}>${t("Delete save")}</button></div>
+   <p id="status" role="status">${saved ? t("Changes to progress sync on this browser.") : t("Save to resume later. Includes your answers and progress on this browser only.")}</p>
    ${
      teen || complete
        ? ""
-       : `<details class="coach"><summary>${claw}AI session review</summary>
-     <p>How did your last similar session feel? Get an adjustment for ${next.day} in week ${week}.</p>
-     <select id="effort" aria-label="Last session effort">
-     <option value="hard">Too hard · missed reps</option>
-     <option value="steady" selected>On target · 2–3 reps left</option>
-     <option value="easy">Too easy · 4+ reps left</option></select>
-     <p>Qwen uses your goal, focus, experience, equipment, week, time, recovery, effort, session structure and whether you met the first lift’s minimum. Your body data and loads stay here.</p>
-     <button class="secondary" id="ask">Review this session</button>
-     <p role="status" id="answer"></p><button class="secondary" id="apply" hidden>Apply to this session</button>
-     </details>${action ? '<button id="resetAI">Undo AI adjustment</button>' : ""}`
+       : `<details class="coach"><summary>${claw}${t("AI session review")}</summary>
+     <p>${t("How did your last similar session feel?")} · ${dayName(next.day)} / ${t("Week")} ${week}</p>
+     <select id="effort" aria-label="${attrText("Last session effort")}">
+     <option value="hard">${t("Too hard · missed reps")}</option>
+     <option value="steady" selected>${t("On target · 2–3 reps left")}</option>
+     <option value="easy">${t("Too easy · 4+ reps left")}</option></select>
+     <p>${t("Qwen uses your goal, focus, experience, equipment, week, time, recovery, effort, session structure and whether you met the first lift’s minimum. Your body data and loads stay here.")}</p>
+     <button class="secondary" id="ask">${t("Review this session")}</button>
+     <p role="status" id="answer"></p><button class="secondary" id="apply" hidden>${t("Apply to this session")}</button>
+     </details>${action ? `<button id="resetAI">${t("Undo AI adjustment")}</button>` : ""}`
    }
-   <div class="guidance"><p>${teen ? "Qualified adult supervision required. Use light or no resistance. Avoid heavy attempts and failure." : plan.custom ? "Your own sets and targets override generated volume. Review them with a coach if unsure." : p.track === "Bodyweight" ? `Push-up baseline · ${p.capacity || "No"} clean reps reported. Raise your hands on a stable support if you need an easier angle.` : `Choose loads by effort. For relative strength, divide total ${p.unit} lifted by ${p.mass} at the same reps.`}</p>
-   ${p.age >= 65 ? "<p>Use stable supports and take extra recovery days as needed.</p>" : ""}
-   <p>Warm up for 5–10 minutes. Rest longer if needed. Stop for pain or loss of control. ${teen ? "" : "Leave 2–3 clean reps in reserve."}</p></div>
-   <p>Rest on unlisted days. Tap any movement for form cues.</p>
+   <div class="guidance"><p>${teen ? t("Qualified adult supervision required. Use light or no resistance. Avoid heavy attempts and failure.") : plan.custom ? t("Your own sets and targets override generated volume. Review them with a coach if unsure.") : p.track === "Bodyweight" ? `${t("Clean push-ups")} · ${p.capacity}. ${t("Raise your hands on a stable support if you need an easier angle.")}` : `${t("Choose loads by effort. For relative strength, divide the weight lifted by your body weight at the same reps.")} (${p.mass} ${p.unit})`}</p>
+   ${p.age >= 65 ? `<p>${t("Use stable supports and take extra recovery days as needed.")}</p>` : ""}
+   <p>${t("Warm up for 5–10 minutes. Rest longer if needed. Stop for pain or loss of control.")} ${teen ? "" : t("Leave 2–3 clean reps in reserve.")}</p></div>
+   <p>${t("Rest on unlisted days. Tap any movement for form cues.")}</p>
    ${sessions}
-   ${state.log?.some(Boolean) ? `<details class="journal"><summary>Training log</summary>${state.log.map((m, i) => (m ? `<p>Session ${i + 1} · ${logged(m)}</p>` : "")).join("")}</details>` : ""}
-   <h3>Weekly progression</h3>
-   ${progress.map((text, i) => `<p class="week"><b>Week ${i + 1}</b>${text}</p>`).join("")}
-   <p>Seek individual guidance for injuries, medical conditions or pregnancy.</p></div>`;
+   ${state.log?.some(Boolean) ? `<details class="journal"><summary>${t("Training log")}</summary>${state.log.map((m, i) => (m ? `<p>${t("Session")} ${i + 1} · ${logged(m)}</p>` : "")).join("")}</details>` : ""}
+   <h3>${t("Weekly progression")}</h3>
+   ${progress.map((text, i) => `<p class="week"><b>${t("Week")} ${i + 1}</b>${t(text)}</p>`).join("")}
+   <p>${t("Seek individual guidance for injuries, medical conditions or pregnancy.")}</p></div>`;
   function storeState() {
     try {
       localStorage.setItem(storageKey, JSON.stringify(state));
@@ -689,28 +706,30 @@ function showPlan(state, saved) {
     const ok = !saved || storeState();
     showPlan(state, saved && ok);
     if (!ok)
-      $("#status").textContent =
-        "Could not update this save. Keep this tab open and download a PDF.";
+      $("#status").textContent = t(
+        "Could not update this save. Keep this tab open and download a PDF.",
+      );
   }
   $("#save").onclick = () => {
     if (saved) return;
-    if (readSave() && !confirm("Replace the plan saved in this browser?"))
+    if (readSave() && !confirm(t("Replace the plan saved in this browser?")))
       return;
     if (storeState()) showPlan(state, true);
     else
-      $("#status").textContent =
-        "Storage unavailable. Download a PDF to keep your plan.";
+      $("#status").textContent = t(
+        "Storage unavailable. Download a PDF to keep your plan.",
+      );
   };
   $("#save").disabled = saved;
   $("#remove").onclick = () => {
-    if (!confirm("Delete the saved plan and progress from this browser?"))
+    if (!confirm(t("Delete the saved plan and progress from this browser?")))
       return;
     try {
       localStorage.removeItem(storageKey);
       syncResume();
       showPlan(state, false);
     } catch {
-      $("#status").textContent = "Could not delete this save.";
+      $("#status").textContent = t("Could not delete this save.");
     }
   };
   $("#edit").onclick = () =>
@@ -756,11 +775,12 @@ function showPlan(state, saved) {
       await loadPdfLibrary();
       await downloadPlan(plan);
     } catch {
-      error.textContent =
-        "Could not create PDF. Check your connection and try again.";
+      error.textContent = t(
+        "Could not create PDF. Check your connection and try again.",
+      );
     } finally {
       await pause;
-      download.textContent = "Download PDF";
+      download.textContent = t("Download PDF");
       download.disabled = false;
     }
   };
@@ -819,17 +839,22 @@ function setupReview(state, change) {
       ];
       const diff =
         total(proposed.moves) !== total(moves)
-          ? `${total(moves)} → ${total(proposed.moves)} sets. `
+          ? `${total(moves)} → ${total(proposed.moves)} ${t("Sets")}. `
           : action === "rest"
-            ? `First lift · ${moves[0].rest}s → ${moves[0].rest + 30}s rest. `
+            ? `${t("First exercise")} · ${t("Rest")} ${moves[0].rest}s → ${moves[0].rest + 30}s. `
             : "";
-      answer.textContent = session.day + " · " + diff + tip;
+      answer.textContent =
+        dayName(session.day) +
+        " · " +
+        diff +
+        (locale === "en" ? tip : t(changes[action]));
       apply.hidden = action === state.action;
       answer.scrollIntoView({ block: "center" });
       apply.onclick = () => change(step, action);
     } catch {
-      answer.textContent =
-        "Coach unavailable. Your plan is unchanged. Try again shortly.";
+      answer.textContent = t(
+        "Coach unavailable. Your plan is unchanged. Try again shortly.",
+      );
     } finally {
       ask.disabled = effort.disabled = false;
     }

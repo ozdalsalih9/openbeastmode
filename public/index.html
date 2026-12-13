@@ -20,10 +20,11 @@
       crossorigin
     />
     <link rel="preload" href="claw.webp" as="image" />
-    <link rel="stylesheet" href="style.css?v=4" />
-    <script defer src="plan.js?v=4"></script>
-    <script defer src="export.js?v=4"></script>
-    <script defer src="app.js?v=4"></script>
+    <link rel="stylesheet" href="style.css?v=5" />
+    <script defer src="i18n.js?v=5"></script>
+    <script defer src="plan.js?v=5"></script>
+    <script defer src="export.js?v=5"></script>
+    <script defer src="app.js?v=5"></script>
   </head>
   <body id="top">
     <div class="opening" role="status">
@@ -70,6 +71,39 @@
           <img src="instagram.svg" alt="Instagram" /><span>@unlocktheb3ast</span
           ><img src="arrow-up-right.svg" alt="" />
         </a>
+        <button
+          id="language"
+          aria-haspopup="dialog"
+          aria-controls="localeBox"
+          aria-label="Choose language"
+          title="Choose language"
+        >
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <ellipse cx="12" cy="12" rx="4.6" ry="10" />
+            <path d="M2 12h20" />
+          </svg>
+          <b>EN</b
+          ><svg
+            width="13"
+            height="13"
+            viewBox="0 0 12 12"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="m1 4 5 5 5-5" />
+          </svg>
+        </button>
         <button
           class="menu"
           aria-label="Toggle navigation"
@@ -286,6 +320,39 @@
     <dialog aria-labelledby="title">
       <button id="close" aria-label="Close"><img src="x.svg" alt="" /></button>
       <div id="content"></div>
+    </dialog>
+    <dialog id="localeBox" aria-labelledby="localeTitle">
+      <div class="localeTop">
+        <button id="localeClose" aria-label="Close">
+          <img src="x.svg" alt="" />
+        </button>
+        <div class="eyebrow"><span class="mark"></span>Open Beast Mode</div>
+        <h2 id="localeTitle">Choose language</h2>
+        <label class="searchBox">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <circle cx="10" cy="10" r="7" />
+            <path d="m15 15 6 6" />
+          </svg>
+          <input
+            type="search"
+            placeholder="Search languages"
+            aria-label="Search languages"
+            autocomplete="off"
+            id="languageSearch"
+            autofocus
+          />
+        </label>
+      </div>
+      <div id="localeList"></div>
+      <p role="status" id="localeStatus"></p>
     </dialog>
   </body>
 </html>

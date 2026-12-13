@@ -88,6 +88,7 @@ async function testCounter() {
     methods = [];
   const env = {
     navigator: {},
+    renderVisitors() {},
     localStorage: {
       getItem: (key) => storage.get(key),
       setItem: (k, v) => storage.set(k, v),
@@ -113,3 +114,22 @@ async function testCounter() {
   console.log("Counter reloads OK");
 }
 testCounter();
+const packs = fs
+  .readdirSync(path.join(__dirname, "../public/lang"))
+  .filter((name) => name.endsWith(".json"));
+const allExercises = vm.runInNewContext(read("plan.js") + ";exercises");
+const reference = Object.keys(JSON.parse(read("lang/tr.json"))).sort();
+for (const pack of packs) {
+  const messages = JSON.parse(read("lang/" + pack));
+  assert.deepEqual(Object.keys(messages).sort(), reference, pack);
+  for (const [key, value] of Object.entries(messages))
+    assert(
+      typeof value === "string" && value.trim() && !/[<>]/.test(value),
+      pack + " " + key,
+    );
+  for (const id of availableMoves("Gym")) {
+    for (const text of allExercises[id])
+      assert(Object.hasOwn(messages, text), text);
+  }
+}
+console.log(packs.length + " complete translation catalogs");

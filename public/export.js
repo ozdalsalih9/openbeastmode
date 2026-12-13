@@ -3,6 +3,10 @@
 async function downloadPlan(plan) {
   const { PDFDocument, StandardFonts, rgb } = PDFLib;
   const doc = await PDFDocument.create();
+  if (locale !== "en") {
+    await localizedSheets(doc, plan);
+    return savePlanFile(doc, plan);
+  }
   const [regular, bold, heading, cover] = await Promise.all([
     doc.embedFont(StandardFonts.Helvetica),
     doc.embedFont(StandardFonts.HelveticaBold),
@@ -174,6 +178,9 @@ async function downloadPlan(plan) {
       grey,
     );
   }
+  return savePlanFile(doc, plan);
+}
+async function savePlanFile(doc, plan) {
   const link = document.createElement("a");
   const bytes = await doc.save();
   link.href = URL.createObjectURL(
@@ -186,9 +193,286 @@ async function downloadPlan(plan) {
     plan.track +
     "-" +
     plan.days +
-    "day.pdf";
+    "day-" +
+    locale +
+    ".pdf";
   document.body.append(link);
   link.click();
   link.remove();
   setTimeout(() => URL.revokeObjectURL(link.href), 60000);
+}
+
+// Browser shaping handles Arabic joining, Indic clusters and CJK glyph fallback.
+// Render one page at a time to keep mobile memory use bounded.
+async function localizedSheets(doc, plan) {
+  const cover = new Image();
+  cover.src = "/plan-cover.jpg";
+  await Promise.all([cover.decode(), document.fonts.ready]);
+  const rtl = document.documentElement.dir === "rtl";
+  const W = 595,
+    H = 842,
+    scale = 3;
+  const canvas = document.createElement("canvas");
+  canvas.width = W * scale;
+  canvas.height = H * scale;
+  const ctx = canvas.getContext("2d", { alpha: false });
+  ctx.scale(scale, scale);
+  const ink = "#111115",
+    white = "#fff",
+    grey = "#414149",
+    red = "#c01912",
+    paper = "#f2f3f4";
+  const pos = (x, w) => (rtl ? W - x - w : x);
+  function box(x, y, w, h, c) {
+    ctx.fillStyle = c;
+    ctx.fillRect(pos(x, w), y, w, h);
+  }
+  function linesFor(text, width) {
+    const lines = [];
+    let line = "";
+    for (const chunk of text.split(/(\s+|[\u3000-\u9fff])/u)) {
+      if (!chunk) continue;
+      if (
+        (line + chunk).trim() &&
+        ctx.measureText((line + chunk).trim()).width > width
+      ) {
+        if (line.trim()) lines.push(line.trim());
+        line = "";
+      }
+      line += chunk;
+    }
+    if (line.trim()) lines.push(line.trim());
+    return lines;
+  }
+  function label(
+    value,
+    x,
+    y,
+    w,
+    h,
+    size = 10,
+    bold = false,
+    color = ink,
+    align = "start",
+    single = false,
+  ) {
+    const str = rtl
+      ? isolateNumbers(String(value).replace(/[\u2066\u2069]/g, ""))
+      : String(value);
+    let lines;
+    do {
+      ctx.font = (bold ? "700 " : "400 ") + size + "px Arial, sans-serif";
+      lines = single ? [str] : linesFor(str, w);
+      if (
+        lines.length * size * 1.31 <= h &&
+        lines.every((l) => ctx.measureText(l).width <= w)
+      )
+        break;
+      size -= 0.25;
+    } while (size >= 5.5);
+    ctx.direction = rtl ? "rtl" : "ltr";
+    ctx.textAlign = align;
+    ctx.textBaseline = "middle";
+    ctx.fillStyle = color;
+    const start = pos(x, w) + (align === "center" ? w / 2 : rtl ? w : 0);
+    lines.forEach((line, i) =>
+      ctx.fillText(
+        line,
+        start,
+        y + h / 2 + (i - (lines.length - 1) / 2) * size * 1.31,
+        w,
+      ),
+    );
+  }
+  doc.setTitle("Open Beast Mode | " + t(goals[plan.goal]));
+  doc.setLanguage(locale);
+  for (const [index, session] of plan.workouts.entries()) {
+    box(0, 0, W, H, white);
+    box(0, 0, W, 119, ink);
+    ctx.drawImage(cover, pos(390, 205), 0, 205, 136);
+    box(0, 119, W, 17, white);
+    box(0, 119, W, 4, red);
+    box(30, 18, 4, 12, red);
+    label("OPEN BEAST MODE", 42, 13, 270, 22, 13, true, white);
+    label(
+      dayName(session.day) + "  /  " + workoutName(session.name),
+      29,
+      38,
+      354,
+      39,
+      24,
+      true,
+      white,
+      "start",
+      true,
+    );
+    label(
+      [
+        t(goals[plan.goal]),
+        t(plan.track),
+        plan.teen ? t("Youth") : t(levels[plan.level]),
+        dayCount(plan.days),
+      ].join("   •   "),
+      30,
+      79,
+      354,
+      30,
+      10,
+      true,
+      white,
+    );
+    label(
+      t(plan.custom ? "My routine" : "4-week block") +
+        "   /   " +
+        t(focusNames[plan.focus]),
+      30,
+      129,
+      355,
+      22,
+      11,
+      true,
+      red,
+    );
+    label(
+      plan.workouts.map((w) => dayName(w.day, true)).join(" / "),
+      391,
+      129,
+      174,
+      22,
+      10,
+      true,
+      ink,
+      "center",
+      true,
+    );
+    label(
+      t(
+        plan.teen
+          ? "Train with a qualified adult coach. Use light or no resistance. Never attempt max lifts."
+          : "Leave 2–3 clean reps in reserve. Adjust resistance or leverage to match each target.",
+      ),
+      30,
+      152,
+      535,
+      22,
+      10,
+      true,
+    );
+    label(
+      t(
+        "Warm up for 5–10 min. Stop for pain or loss of control. Rest on unlisted days. Extend rest as needed.",
+      ),
+      30,
+      175,
+      535,
+      24,
+      9.5,
+      false,
+      grey,
+    );
+    box(30, 205, 535, 24, ink);
+    label(t("Exercise and technique"), 40, 205, 267, 24, 9, true, white);
+    const cols = [
+      [321, 64],
+      [389, 103],
+      [496, 65],
+    ];
+    ["Sets", "Reps", "Rest"].forEach((key, i) =>
+      label(t(key), cols[i][0], 205, cols[i][1], 24, 9, true, white, "center"),
+    );
+    const height = 322 / session.moves.length;
+    session.moves.forEach((m, i) => {
+      const y = 229 + i * height;
+      if (i % 2 === 0) box(30, y, 535, height, paper);
+      const top = y + Math.max(1, (height - 53) / 2);
+      label(
+        t(m.title) +
+          (m.load != null ? "   ·   " + m.load + " " + plan.unit : ""),
+        40,
+        top,
+        273,
+        16,
+        11,
+        true,
+        ink,
+        "start",
+        true,
+      );
+      label(
+        t(m.cue),
+        40,
+        top + 16,
+        273,
+        Math.min(36, height - 18),
+        9,
+        false,
+        grey,
+      );
+      [m.count, repText(m.reps), m.rest + " s"].forEach((v, j) =>
+        label(
+          v,
+          cols[j][0],
+          y,
+          cols[j][1],
+          height,
+          j ? 10 : 12,
+          true,
+          j ? ink : red,
+          "center",
+        ),
+      );
+    });
+    box(30, 551, 535, 1, ink);
+    label(t("Weekly progression"), 30, 556, 351, 26, 12, true);
+    label(t("Log · load and reps"), 402, 556, 163, 26, 10, true, red);
+    plan.progress.forEach((step, i) => {
+      const y = 587 + i * 40;
+      box(30, y + 3, 3, 24, red);
+      label(i + 1, 37, y, 19, 30, 12, true, ink, "center");
+      label(t(step), 62, y, 323, 31, 9.8, false, grey);
+      box(402, y + 23, 163, 0.75, "#c9c9c9");
+    });
+    box(30, 751, 535, 46, paper);
+    const tip = plan.teen
+      ? "Let your coach decide when to progress. Prioritize steady, controlled movement."
+      : plan.custom
+        ? "Use your own routine with controlled form. Last loads are for reference. Do not chase old numbers if your capacity has changed."
+        : plan.track === "Bodyweight"
+          ? "Too easy? Increase the pause or use a harder angle. Too hard? Raise your hands for push-ups or use support. For more pulling resistance, add dumbbells."
+          : "Track the same lift with the same setup each week. For dumbbells, record the combined weight. Increase load only when all reps are controlled.";
+    label(
+      session.adjustment
+        ? t("Next session only") +
+            " · " +
+            session.adjustment +
+            " " +
+            t("Return to your usual targets after this session.")
+        : t(tip),
+      40,
+      753,
+      515,
+      42,
+      9.5,
+      false,
+      grey,
+    );
+    label("OPENBEASTMODE.COM", 30, 803, 240, 21, 9, true);
+    label(
+      t("Session") + "   " + (index + 1) + " / " + plan.days,
+      418,
+      803,
+      147,
+      21,
+      9,
+      true,
+      grey,
+      "center",
+    );
+    const image = await new Promise((resolve) =>
+      canvas.toBlob(resolve, "image/jpeg", 0.94),
+    );
+    const jpg = await doc.embedJpg(await image.arrayBuffer());
+    doc.addPage([W, H]).drawImage(jpg, { x: 0, y: 0, width: W, height: H });
+  }
+  canvas.width = canvas.height = 1;
 }
