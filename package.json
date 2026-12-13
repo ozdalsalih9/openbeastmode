@@ -1,0 +1,12 @@
+{
+  "name": "openbeastmode",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node tests/planner.cjs && npm run build && node tests/seo.cjs"
+  },
+  "devDependencies": {
+    "jsdom": "26.1.0",
+    "sharp": "0.34.5"
+  }
+}

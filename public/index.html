@@ -10,21 +10,21 @@
     />
     <meta name="theme-color" content="#090909" />
     <link rel="canonical" href="https://openbeastmode.com/" />
-    <link rel="icon" href="brand.webp" />
+    <link rel="icon" href="/brand.webp" />
     <meta property="og:image" content="https://openbeastmode.com/pride.webp" />
     <link
       rel="preload"
-      href="barlow.woff2"
+      href="/barlow.woff2"
       as="font"
       type="font/woff2"
       crossorigin
     />
-    <link rel="preload" href="claw.webp" as="image" />
-    <link rel="stylesheet" href="style.css?v=5" />
-    <script defer src="i18n.js?v=5"></script>
-    <script defer src="plan.js?v=5"></script>
-    <script defer src="export.js?v=5"></script>
-    <script defer src="app.js?v=5"></script>
+    <link rel="preload" href="/claw.webp" as="image" />
+    <link rel="stylesheet" href="/style.css?v=6" />
+    <script defer src="/i18n.js?v=6"></script>
+    <script defer src="/plan.js?v=6"></script>
+    <script defer src="/export.js?v=6"></script>
+    <script defer src="/app.js?v=6"></script>
   </head>
   <body id="top">
     <div class="opening" role="status">
@@ -68,8 +68,9 @@
           target="_blank"
           rel="noopener noreferrer"
         >
-          <img src="instagram.svg" alt="Instagram" /><span>@unlocktheb3ast</span
-          ><img src="arrow-up-right.svg" alt="" />
+          <img src="/instagram.svg" alt="Instagram" /><span
+            >@unlocktheb3ast</span
+          ><img src="/arrow-up-right.svg" alt="" />
         </a>
         <button
           id="language"
@@ -110,7 +111,7 @@
           aria-controls="links"
           aria-expanded="false"
         >
-          <img src="menu.svg" alt="" />
+          <img src="/menu.svg" alt="" />
         </button>
       </div>
     </header>
@@ -118,22 +119,32 @@
       <section class="hero">
         <img
           class="art"
-          src="pride.webp"
+          src="/pride.webp"
           alt="Two lifters beneath a roaring lion, drawn in black ink and scarlet"
+          srcset="/pride-small.webp 800w, /pride.webp 1536w"
+          sizes="(max-width: 730px) 100vw, 72vw"
+          width="1536"
+          height="1024"
           fetchpriority="high"
         />
         <div class="wrap intro">
-          <h1>
+          <div class="wordmark">
             <span>Unlock your</span
-            ><img src="title.webp" alt="Beast mode" fetchpriority="high" />
-          </h1>
-          <p>
-            Get four weeks of workouts built around your goal, your gear and how
-            you lift today.
-          </p>
+            ><img
+              width="1120"
+              height="1024"
+              srcset="/title-small.webp 640w, /title.webp 1120w"
+              sizes="(max-width: 730px) 77vw, 38vw"
+              src="/title.webp"
+              alt="Beast mode"
+              fetchpriority="high"
+            />
+          </div>
+          <h1></h1>
           <a class="cta" href="#training"
-            >Build my plan <img src="arrow-right.svg" alt=""
+            >Build my plan <img src="/arrow-right.svg" alt=""
           /></a>
+          <a id="preferred" hidden></a>
           <button id="resume" class="text-link" hidden></button>
           <div class="note">Free to use <i></i> No sign-up</div>
         </div>
@@ -148,22 +159,36 @@
           <div class="grid">
             <button class="place home" data-place="Home">
               <strong>At home</strong><span>Bodyweight or dumbbells</span>
-              <img src="arrow-up-right.svg" alt="" />
+              <img src="/arrow-up-right.svg" alt="" />
             </button>
             <button class="place gym" data-place="Gym">
               <strong>At the gym</strong><span>Free weights and machines</span>
-              <img src="arrow-up-right.svg" alt="" />
+              <img src="/arrow-up-right.svg" alt="" />
             </button>
           </div>
         </div>
       </section>
       <section class="wrap breakdown" id="how">
         <div class="stack" aria-hidden="true">
-          <img loading="lazy" src="sheet3.webp" alt="" /><img
+          <img
             loading="lazy"
-            src="sheet2.webp"
+            width="569"
+            height="805"
+            src="/sheet3.webp"
             alt=""
-          /><img loading="lazy" src="sheet1.webp" alt="" />
+          /><img
+            loading="lazy"
+            width="569"
+            height="805"
+            src="/sheet2.webp"
+            alt=""
+          /><img
+            loading="lazy"
+            width="569"
+            height="805"
+            src="/sheet1.webp"
+            alt=""
+          />
         </div>
         <div>
           <h2>Inside <em>the plan</em></h2>
@@ -192,7 +217,7 @@
             </li>
           </ol>
           <a class="text-link" href="#training"
-            >Choose where to train <img src="arrow-right.svg" alt=""
+            >Choose where to train <img src="/arrow-right.svg" alt=""
           /></a>
         </div>
       </section>
@@ -313,18 +338,18 @@
         ><span class="mark"></span><span>Open Beast Mode</span></a
       >
       <a class="ig" href="https://www.instagram.com/unlocktheb3ast/"
-        ><img src="instagram.svg" alt="Instagram" />@unlocktheb3ast
-        <img src="arrow-up-right.svg" alt=""
+        ><img src="/instagram.svg" alt="Instagram" />@unlocktheb3ast
+        <img src="/arrow-up-right.svg" alt=""
       /></a>
     </footer>
     <dialog aria-labelledby="title">
-      <button id="close" aria-label="Close"><img src="x.svg" alt="" /></button>
+      <button id="close" aria-label="Close"><img src="/x.svg" alt="" /></button>
       <div id="content"></div>
     </dialog>
     <dialog id="localeBox" aria-labelledby="localeTitle">
       <div class="localeTop">
         <button id="localeClose" aria-label="Close">
-          <img src="x.svg" alt="" />
+          <img src="/x.svg" alt="" />
         </button>
         <div class="eyebrow"><span class="mark"></span>Open Beast Mode</div>
         <h2 id="localeTitle">Choose language</h2>

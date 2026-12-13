@@ -285,18 +285,18 @@ nav a:hover:after,
 .intro {
   padding: clamp(36px, 3.25vw, 65px) 0 clamp(60px, 5vw, 90px);
 }
-h1,
+.wordmark,
 h2,
 h3,
 p {
   margin: 0;
 }
-h1 {
+.wordmark {
   width: clamp(380px, 34vw, 566px);
   margin-left: -0.75vw;
   mix-blend-mode: screen;
 }
-h1 span {
+.wordmark span {
   position: relative;
   z-index: 1;
   display: flex;
@@ -311,22 +311,22 @@ h1 span {
   letter-spacing: 0.19em;
   margin-bottom: -1%;
 }
-h1 span:before,
-h1 span:after {
+.wordmark span:before,
+.wordmark span:after {
   content: "";
   background: var(--red);
   height: 5px;
   width: 13%;
   mask: var(--paint);
 }
-h1 img {
+.wordmark img {
   width: 100%;
   height: clamp(300px, 26vw, 440px);
 }
-.ready ~ main h1 img {
+.ready ~ main .wordmark img {
   animation: reveal 0.52s cubic-bezier(0.25, 0.8, 0.3, 1) both;
 }
-.intro p {
+.intro h1 {
   margin: 12px 0 18px;
   font-size: clamp(16px, 1.22vw, 21px);
   line-height: 1.55;
@@ -530,6 +530,7 @@ h2 em {
   transform: scale(1.12);
 }
 .stack img {
+  height: auto;
   width: 54%;
   grid-area: 1/1;
   box-shadow: 0 10px 36px #000b;
@@ -940,13 +941,13 @@ form .cta {
     width: 67%;
     object-position: 51% top;
   }
-  h1 {
+  .wordmark {
     width: 37vw;
   }
-  h1 img {
+  .wordmark img {
     height: 30vw;
   }
-  .intro p {
+  .intro h1 {
     max-width: 35vw;
     text-wrap: balance;
   }
@@ -978,7 +979,7 @@ form .cta {
       transparent 52%
     );
   }
-  .intro p {
+  .intro h1 {
     max-width: 34vw;
   }
   nav {
@@ -1081,20 +1082,20 @@ form .cta {
     justify-items: center;
     text-align: center;
   }
-  h1 {
+  .wordmark {
     width: min(77vw, 396px);
     margin: 0;
     mix-blend-mode: screen;
   }
-  h1 span {
+  .wordmark span {
     font-size: clamp(16px, 4vw, 23px);
     transform: rotate(-6deg) skew(-8deg) translateY(1px);
     text-shadow: 0 2px 5px black;
   }
-  h1 img {
+  .wordmark img {
     height: min(55vw, 290px);
   }
-  .intro p {
+  .intro h1 {
     margin: 6px auto 12px;
     font-size: 15px;
     max-width: 355px;
@@ -1765,7 +1766,7 @@ form .cta {
   gap: 0 20px;
   padding: 6px 22px 14px;
 }
-#localeList button {
+#localeList a {
   padding: 13px 10px;
   display: flex;
   justify-content: space-between;
@@ -1776,14 +1777,14 @@ form .cta {
   line-height: 1.35;
   overflow-wrap: anywhere;
 }
-#localeList button:hover {
+#localeList a:hover {
   background: #232323;
 }
-#localeList button[aria-pressed="true"] {
+#localeList a[aria-current="page"] {
   background: #381816;
   box-shadow: inset 3px 0 var(--red);
 }
-#localeList button[aria-pressed="true"] small {
+#localeList a[aria-current="page"] small {
   color: #ff483e;
   font-weight: 800;
   font-size: 18px;
@@ -1810,12 +1811,12 @@ nav a {
   font-size: 17px;
   letter-spacing: 0.65px;
 }
-:root:not(:lang(en)) h1 span {
+:root:not(:lang(en)) .wordmark span {
   font-size: clamp(15px, 1.52vw, 28px);
   letter-spacing: 0.11em;
   white-space: nowrap;
 }
-:root:not(:lang(en)) .intro p {
+:root:not(:lang(en)) .intro h1 {
   text-wrap: balance;
 }
 :root:not(:lang(en)) .place span {
@@ -1931,7 +1932,7 @@ dialog h2 {
   ) {
   direction: ltr;
 }
-:root[dir="rtl"] :is(.intro p, h1 span, .intro .cta, .note) {
+:root[dir="rtl"] :is(.intro h1, .wordmark span, .intro .cta, .note) {
   direction: rtl;
   text-align: start;
 }
@@ -1940,7 +1941,7 @@ dialog h2 {
 }
 :root[dir="rtl"]
   :is(
-    h1 span,
+    .wordmark span,
     h2,
     .place strong,
     .eyebrow,
@@ -2041,7 +2042,7 @@ dialog h2 {
   }
 }
 @media (max-width: 730px) {
-  :root:not(:lang(en)) h1 span {
+  :root:not(:lang(en)) .wordmark span {
     font-size: clamp(12px, 3.5vw, 18px);
   }
   :root:not(:lang(en)) .place strong {
@@ -2071,21 +2072,21 @@ dialog h2 {
   :root:not(:lang(en)) .session h3 span {
     font-size: 17px;
   }
-  :root[dir="rtl"] .intro p {
+  :root[dir="rtl"] .intro h1 {
     text-align: center;
   }
   #localeList {
     padding: 5px 14px 12px;
     gap: 0 10px;
   }
-  #localeList button {
+  #localeList a {
     flex-direction: column;
     align-items: flex-start;
     font-size: 15px;
     padding: 10px;
     position: relative;
   }
-  #localeList button[aria-pressed="true"] small {
+  #localeList a[aria-current="page"] small {
     font-size: 12px;
   }
   .localeTop {
@@ -2183,5 +2184,279 @@ dialog h2 {
   :root:not(:lang(en)) .breakdown h2 {
     font-size: 34px;
     padding-inline-end: 10px;
+  }
+}
+.intro h1 {
+  font-weight: 600;
+  text-wrap: balance;
+}
+#preferred {
+  margin-top: 12px;
+  display: block;
+  text-decoration: underline;
+  text-decoration-color: var(--red);
+  text-underline-offset: 5px;
+  font-size: 15px;
+  width: fit-content;
+}
+.examples {
+  margin-top: 46px;
+  padding-top: 26px;
+  border-top: 1px solid #9996;
+}
+.examples h2 {
+  font: var(--compact);
+  font-size: clamp(23px, 2.4vw, 38px);
+  transform: none;
+  margin: 0 0 20px;
+}
+.exampleLinks {
+  display: flex;
+  gap: 16px;
+}
+.exampleLinks a {
+  flex: 1;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  gap: 8px;
+  border-inline-start: 3px solid var(--red);
+  padding: 4px 14px;
+  padding-inline-end: 32px;
+  min-width: 0;
+}
+.exampleLinks strong {
+  font: var(--compact);
+  line-height: 1.2;
+  font-size: clamp(18px, 1.6vw, 26px);
+}
+.exampleLinks a:hover,
+.progression a:hover,
+.trail a:hover {
+  color: #e03022;
+}
+.exampleLinks small {
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  text-transform: uppercase;
+  opacity: 0.76;
+}
+.exampleLinks img {
+  position: absolute;
+  inset-inline-end: 5px;
+  top: 6px;
+}
+.paper .exampleLinks img {
+  filter: brightness(0);
+}
+.guide .opening {
+  display: none;
+}
+.guide main,
+.examples {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+.sampleTop {
+  background:
+    linear-gradient(90deg, #060606 27%, #060606cc 53%, transparent 90%),
+    url(/pride-small.webp) right top/auto 100% no-repeat;
+  padding: 42px 0 78px;
+}
+[dir="rtl"] .sampleTop {
+  background:
+    linear-gradient(270deg, #060606 27%, #060606cc 53%, transparent 90%),
+    url(/pride-small.webp) left top/auto 100% no-repeat;
+}
+.trail {
+  font: var(--compact);
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: #ff5349;
+}
+.trail a {
+  color: var(--paper);
+}
+.sampleTop h1 {
+  font:
+    clamp(35px, 4.3vw, 78px)/1.1 Anton,
+    Impact,
+    sans-serif;
+  text-transform: uppercase;
+  margin: 24px 0 18px;
+  max-width: 65%;
+  text-wrap: balance;
+}
+:root:is(
+    :lang(ar),
+    :lang(fa),
+    :lang(ru),
+    :lang(uk),
+    :lang(zh),
+    :lang(hi),
+    :lang(ja),
+    :lang(ko)
+  )
+  .sampleTop
+  h1 {
+  font-family: Inter, sans-serif;
+  font-weight: 900;
+  line-height: 1.24;
+}
+.sampleTop p {
+  max-width: min(53%, 42em);
+  color: #ece6db;
+}
+.sampleActions {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.sampleActions .cta {
+  margin-inline-start: -6px;
+}
+.sampleActions button {
+  max-width: 48%;
+}
+.dayGrid {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 30px;
+  align-items: start;
+}
+.dayCard {
+  color: var(--paper);
+  background: #151515;
+  padding: 0 22px 10px;
+}
+.dayCard h3 {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  background: #ce2217;
+  margin: 0 -22px;
+  padding: 13px 22px;
+  font-size: 25px;
+}
+.dayCard h3 span {
+  font-size: 18px;
+  text-align: end;
+}
+.dayCard summary {
+  font:
+    650 15px/1.35 Inter,
+    Arial,
+    sans-serif;
+  padding: 14px 0;
+  gap: 10px;
+}
+.dayCard summary strong {
+  font: var(--compact);
+  margin-inline-start: auto;
+  text-align: end;
+  max-width: 45%;
+  flex-shrink: 0;
+}
+.dayCard summary small {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 450;
+  color: #c4beb5;
+}
+.dayCard summary:after {
+  margin: 0;
+  color: #ff594f;
+  flex-shrink: 0;
+}
+.dayCard details {
+  border-color: var(--line);
+}
+.dayCard details p {
+  font-size: 14px;
+  color: #dedad3;
+}
+.progression {
+  padding: 56px 0 66px;
+}
+.progression li {
+  min-height: 68px;
+  padding-top: 19px;
+}
+.progression p {
+  color: #d3ccc7;
+  margin: 8px 0;
+}
+.progression > a,
+.trail a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.guide footer {
+  border-top: 1px solid var(--line);
+}
+@media (max-width: 950px) {
+  .dayGrid {
+    gap: 15px;
+  }
+  .dayCard summary {
+    font-size: 14px;
+  }
+  .sampleTop p {
+    max-width: 65%;
+  }
+}
+@media (max-width: 780px) {
+  .exampleLinks {
+    flex-direction: column;
+    gap: 18px;
+  }
+  .dayGrid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .sampleTop,
+  [dir="rtl"] .sampleTop {
+    background:
+      linear-gradient(#06060622, #060606f5 54%, #060606),
+      url(/pride-small.webp) center top/100% auto no-repeat;
+    padding: 42vw 0 52px;
+  }
+  .sampleTop p,
+  .sampleTop h1 {
+    max-width: 100%;
+  }
+  .sampleTop h1 {
+    font-size: clamp(30px, 7vw, 48px);
+    margin: 15px 0;
+  }
+  .sampleTop p {
+    font-size: 15px;
+  }
+  .sampleActions {
+    gap: 9px;
+    justify-content: space-between;
+  }
+  .sampleActions button {
+    font-size: 16px;
+    padding-inline: 12px;
+    flex: 1;
+    letter-spacing: 0;
+  }
+  .dayCard h3 {
+    font-size: 21px;
+    padding-inline: 16px;
+    margin-inline: -16px;
+  }
+  .dayCard {
+    padding-inline: 16px;
+  }
+  .dayCard summary strong,
+  .dayCard h3 span {
+    font-size: 16px;
   }
 }

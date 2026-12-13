@@ -1,28 +1,8 @@
 // Store language separately. Saved routines and AI requests always use stable IDs.
-const languages = {
-  en: "English",
-  tr: "Türkçe",
-  es: "Español",
-  pt: "Português",
-  fr: "Français",
-  de: "Deutsch",
-  it: "Italiano",
-  nl: "Nederlands",
-  pl: "Polski",
-  ro: "Română",
-  ru: "Русский",
-  uk: "Українська",
-  ar: "العربية",
-  fa: "فارسی",
-  hi: "हिन्दी",
-  id: "Bahasa Indonesia",
-  vi: "Tiếng Việt",
-  zh: "简体中文",
-  ja: "日本語",
-  ko: "한국어",
-};
-let locale = "en",
-  messages = {};
+const locale = document.documentElement.lang;
+const messages = JSON.parse(
+  document.getElementById("catalog")?.textContent || "{}",
+);
 const t = (key) => (Object.hasOwn(messages, key) ? messages[key] : key);
 const attrText = (key) =>
   t(key).replaceAll("&", "&amp;").replaceAll('"', "&quot;");
@@ -66,79 +46,36 @@ const searchLang = document.querySelector("#languageSearch"),
   langList = document.querySelector("#localeList"),
   langStatus = document.querySelector("#localeStatus");
 const localeKey = "obm.language";
-function supported(code) {
-  const base = String(code || "")
-    .toLowerCase()
-    .split("-")[0];
-  return Object.hasOwn(languages, base) ? base : null;
-}
-function initialLocale() {
-  const explicit = supported(new URL(location.href).searchParams.get("lang"));
-  if (explicit) return explicit;
+const options = Array.from(langList.querySelectorAll("a[data-lang]"));
+function suggestLanguage() {
+  if (location.pathname !== "/") return;
+  let preferred;
   try {
-    const saved = supported(localStorage.getItem(localeKey));
-    if (saved) return saved;
+    preferred = localStorage.getItem(localeKey);
   } catch {}
-  return (navigator.languages || []).map(supported).find(Boolean) || "en";
-}
-// Record source text once so repeated switches never translate a translation.
-const localizePage = [];
-function indexPage() {
-  const clean = (text) => text.replace(/\s+/g, " ").trim();
-  for (const el of document.querySelectorAll("#faq p")) {
-    const english = clean(el.textContent);
-    const original = Array.from(el.childNodes);
-    const refs = Array.from(el.querySelectorAll("a"), (a, i) => {
-      const link = a.cloneNode(false);
-      link.textContent = "[" + (i + 1) + "]";
-      link.title = new URL(a.href).hostname;
-      return link;
-    });
-    localizePage.push(() => {
-      if (locale === "en") el.replaceChildren(...original);
-      else
-        el.replaceChildren(t(english), ...refs.flatMap((link) => [" ", link]));
-    });
-  }
-  for (const root of document.querySelectorAll(
-    "header,main,footer,#localeBox",
-  )) {
-    const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
-    while (w.nextNode()) {
-      const node = w.currentNode,
-        base = clean(node.data);
-      if (
-        !base ||
-        node.parentElement.closest(
-          "#faq p,.brand,.ig,#language,#visits,#resume,#localeList,#localeStatus",
-        )
-      )
-        continue;
-      const before = /^\s/.test(node.data) ? " " : "",
-        after = /\s$/.test(node.data) ? " " : "";
-      localizePage.push(() => (node.data = before + t(base) + after));
+  const codes = preferred ? [preferred] : navigator.languages || [];
+  for (const code of codes) {
+    const base = code.toLowerCase().split("-")[0];
+    if (base === locale) break;
+    const match = options.find((a) => a.dataset.lang === base);
+    if (match) {
+      const hint = document.querySelector("#preferred");
+      hint.textContent = match.querySelector("strong").textContent;
+      hint.href = match.href;
+      hint.lang = base;
+      hint.hidden = false;
+      hint.onclick = () => savePreference(base);
+      break;
     }
   }
-  for (const el of document.querySelectorAll(
-    "[aria-label],[alt],[title],#languageSearch",
-  )) {
-    for (const attr of ["aria-label", "alt", "title", "placeholder"]) {
-      const src = el.getAttribute(attr);
-      if (src && src !== "Instagram" && src !== "Beast mode")
-        localizePage.push(() => el.setAttribute(attr, t(src)));
-    }
-  }
-  const title = document.title,
-    desc = document.querySelector('meta[name="description"]'),
-    description = desc.content;
-  localizePage.push(() => {
-    document.title = t(title);
-    desc.content = t(description);
-  });
 }
-let visitorTotal = null;
+function savePreference(code) {
+  try {
+    localStorage.setItem(localeKey, code);
+  } catch {}
+}
+
 function renderVisitors(total) {
-  visitorTotal = total;
   if (total === null) return;
   const badge = document.querySelector("#visits");
   badge.hidden = false;
@@ -150,72 +87,22 @@ function renderVisitors(total) {
   );
   badge.setAttribute("aria-label", total + " " + t("Visitors"));
 }
-let requestId = 0;
-async function useLanguage(code, save = false) {
-  const current = ++requestId;
-  const catalog =
-    code === "en"
-      ? {}
-      : await fetch("lang/" + code + ".json?v=5").then((r) => {
-          if (!r.ok) throw Error();
-          return r.json();
-        });
-  if (current !== requestId) return;
-  messages = catalog;
-  locale = code;
-  document.documentElement.lang = code;
-  document.documentElement.dir = ["ar", "fa"].includes(code) ? "rtl" : "ltr";
-  langButton.querySelector("b").textContent = code.toUpperCase();
-  for (const update of localizePage) update();
-  renderVisitors(visitorTotal);
-  if (typeof syncResume === "function") syncResume();
-  if (save) {
-    try {
-      localStorage.setItem(localeKey, code);
-    } catch {}
-    const url = new URL(location.href);
-    url.searchParams.set("lang", code);
-    history.replaceState(null, "", url);
-  }
-}
 function showLanguages() {
   const fold = (s) =>
     s.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().trim();
   const q = fold(searchLang.value);
-  const names = (lang) => new Intl.DisplayNames([lang], { type: "language" });
-  const local = names(locale),
-    english = names("en");
-  langList.replaceChildren();
-  for (const [code, native] of Object.entries(languages)) {
-    const label = local.of(code);
-    if (!fold([code, native, label, english.of(code)].join(" ")).includes(q))
-      continue;
-    const option = document.createElement("button");
-    option.setAttribute("aria-pressed", String(code === locale));
-    option.dataset.lang = code;
-    const name = document.createElement("strong");
-    name.lang = code;
-    name.dir = "auto";
-    name.textContent = native;
-    const detail = document.createElement("small");
-    detail.textContent =
-      code === locale ? "✓" : label === native ? code.toUpperCase() : label;
-    option.append(name, detail);
-    option.onclick = async () => {
-      langStatus.textContent = "…";
-      try {
-        await useLanguage(code, true);
-        picker.close();
-      } catch {
-        langStatus.textContent = "⚠ " + native + " · " + t("Choose language");
-      }
-    };
-    langList.append(option);
+  let count = 0;
+  for (const a of options) {
+    a.hidden = !fold(a.dataset.search).includes(q);
+    if (!a.hidden) count++;
   }
-  langStatus.textContent = langList.childElementCount
-    ? ""
-    : t("No languages found");
+  langStatus.textContent = count ? "" : t("No languages found");
 }
+for (const a of options)
+  a.addEventListener("click", () => {
+    savePreference(a.dataset.lang);
+    picker.close();
+  });
 langButton.onclick = () => {
   toggleMenu(false);
   searchLang.value = "";
@@ -236,4 +123,4 @@ picker.onclick = (e) => {
   )
     picker.close();
 };
-indexPage();
+suggestLanguage();

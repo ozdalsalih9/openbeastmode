@@ -13,6 +13,111 @@ openbeastmode.com {
         Permissions-Policy "camera=(), microphone=(), geolocation=()"
         Strict-Transport-Security "max-age=31536000"
     }
+    # Legacy shared links. Only allow known, fixed local destinations.
+    @old_en {
+        path /
+        query lang=en
+    }
+    redir @old_en / permanent
+    @old_tr {
+        path /
+        query lang=tr
+    }
+    redir @old_tr /tr/ permanent
+    @old_es {
+        path /
+        query lang=es
+    }
+    redir @old_es /es/ permanent
+    @old_pt {
+        path /
+        query lang=pt
+    }
+    redir @old_pt /pt/ permanent
+    @old_fr {
+        path /
+        query lang=fr
+    }
+    redir @old_fr /fr/ permanent
+    @old_de {
+        path /
+        query lang=de
+    }
+    redir @old_de /de/ permanent
+    @old_it {
+        path /
+        query lang=it
+    }
+    redir @old_it /it/ permanent
+    @old_nl {
+        path /
+        query lang=nl
+    }
+    redir @old_nl /nl/ permanent
+    @old_pl {
+        path /
+        query lang=pl
+    }
+    redir @old_pl /pl/ permanent
+    @old_ro {
+        path /
+        query lang=ro
+    }
+    redir @old_ro /ro/ permanent
+    @old_ru {
+        path /
+        query lang=ru
+    }
+    redir @old_ru /ru/ permanent
+    @old_uk {
+        path /
+        query lang=uk
+    }
+    redir @old_uk /uk/ permanent
+    @old_ar {
+        path /
+        query lang=ar
+    }
+    redir @old_ar /ar/ permanent
+    @old_fa {
+        path /
+        query lang=fa
+    }
+    redir @old_fa /fa/ permanent
+    @old_hi {
+        path /
+        query lang=hi
+    }
+    redir @old_hi /hi/ permanent
+    @old_id {
+        path /
+        query lang=id
+    }
+    redir @old_id /id/ permanent
+    @old_vi {
+        path /
+        query lang=vi
+    }
+    redir @old_vi /vi/ permanent
+    @old_zh {
+        path /
+        query lang=zh
+    }
+    redir @old_zh /zh/ permanent
+    @old_ja {
+        path /
+        query lang=ja
+    }
+    redir @old_ja /ja/ permanent
+    @old_ko {
+        path /
+        query lang=ko
+    }
+    redir @old_ko /ko/ permanent
+    redir /en/ / permanent
+    redir /en / permanent
+    @static path *.webp *.woff2 *.svg *.jpg
+    header @static Cache-Control "public, max-age=604800"
     @planner path /api/coach /api/review /api/visitors
     handle @planner {
         request_body {

@@ -10,12 +10,9 @@ const claw = '<span class="mark" aria-hidden="true"></span>';
 const waiting = (label) =>
   `<span class="waiting" role="status">${claw}${t(label)}</span>`;
 
-const artwork = [...document.querySelectorAll(".art, h1 img")];
+const artwork = [...document.querySelectorAll(".art, .wordmark img")];
 Promise.race([
   Promise.allSettled([
-    Promise.resolve()
-      .then(() => useLanguage(initialLocale()))
-      .catch(() => useLanguage("en")),
     ...artwork.map((image) => image.decode()),
     ...opening
       .getAnimations({ subtree: true })
@@ -47,7 +44,7 @@ function loadPdfLibrary() {
   if (!pdfReady) {
     pdfReady = new Promise((resolve, reject) => {
       const script = document.createElement("script");
-      script.src = "pdf-lib.min.js";
+      script.src = "/pdf-lib.min.js";
       script.onload = resolve;
       script.onerror = () => {
         pdfReady = undefined;
@@ -196,6 +193,7 @@ function readSave() {
   return null;
 }
 function syncResume() {
+  if (!resume) return;
   const saved = readSave();
   resume.hidden = !saved;
   if (saved)
@@ -211,11 +209,12 @@ function syncResume() {
           dayName(schedule[saved.p.days][saved.step % saved.p.days]);
 }
 syncResume();
-resume.onclick = () => {
-  const state = readSave();
-  if (state) showPlan(state, true);
-  else syncResume();
-};
+if (resume)
+  resume.onclick = () => {
+    const state = readSave();
+    if (state) showPlan(state, true);
+    else syncResume();
+  };
 window.addEventListener("storage", syncResume);
 
 function mast(title, track, kicker) {
@@ -236,8 +235,8 @@ function choice(name, label, items, value, desc = {}) {
     )
     .join("")}</div></fieldset>`;
 }
-const arrow = '<img src="arrow-right.svg" alt="">';
-function showBuilder(place, previous) {
+const arrow = '<img src="/arrow-right.svg" alt="">';
+function showBuilder(place, previous, preset = {}) {
   let p = previous
     ? structuredClone(previous.p)
     : {
@@ -253,6 +252,7 @@ function showBuilder(place, previous) {
         days: 2,
         minutes: 45,
         recovery: "normal",
+        ...preset,
       };
   let manual = !!p.custom,
     start = previous?.step ?? 0;
@@ -862,3 +862,34 @@ function setupReview(state, change) {
 }
 for (const button of document.querySelectorAll(".place"))
   button.onclick = () => showBuilder(button.dataset.place);
+const sample = document.querySelector("#sampleProfile");
+if (sample) {
+  const profile = JSON.parse(sample.textContent);
+  const pdf = document.querySelector("#samplePDF");
+  const error = document.querySelector("#sampleError");
+  pdf.onclick = async () => {
+    pdf.disabled = true;
+    error.textContent = "";
+    pdf.innerHTML = waiting("Saving");
+    try {
+      await loadPdfLibrary();
+      await downloadPlan(buildPlan(profile));
+    } catch {
+      error.textContent = t(
+        "Could not create PDF. Check your connection and try again.",
+      );
+    } finally {
+      pdf.textContent = t("Download PDF");
+      pdf.disabled = false;
+    }
+  };
+  document.querySelector("#adapt").onclick = () => {
+    const { track, days, minutes, goal } = profile;
+    showBuilder(track === "Gym" ? "Gym" : "Home", null, {
+      track,
+      days,
+      minutes,
+      goal,
+    });
+  };
+}
