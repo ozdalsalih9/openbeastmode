@@ -1,5 +1,8 @@
-"""Bounded local Qwen check-ins for pressing movements."""
+"""Local Qwen session reviews, legacy pressing check-ins and aggregate visitor counts."""
 import json
+import os
+import sqlite3
+from contextlib import closing
 import threading
 import time
 from collections import deque
@@ -48,6 +51,16 @@ def coach(goal, exercise, effort):
         f"Coach an adult training for {GOALS[goal]}. Their {name} was {FEEDBACK[effort]}. "
         f"Pick the single most useful coaching cue for this feedback and exercise.\n{options}"
     )
+    choice = select_cue(prompt, cues)
+    action = {
+        "easy": f"Add a clean rep within the range. If you reached the top on every set twice, {harder} and start at the lower end.",
+        "steady": "Repeat this difficulty next session. Add a rep within the range only if you still have two clean reps left.",
+        "hard": f"Next session, {easier}. Start at the lower end with two or three good reps left.",
+    }[effort]
+    return {"tip": f"{name} · {action} {CUES[choice]}"}
+
+
+def select_cue(prompt, cues):
     payload = {"model": "qwen3.5:4b", "prompt": prompt, "think": False, "stream": False,
                "format": {"type": "string", "enum": cues},
                "options": {"temperature": 0, "num_ctx": 2048, "num_predict": 16, "num_thread": 3}}
@@ -57,12 +70,86 @@ def coach(goal, exercise, effort):
         choice = json.loads(json.load(response)["response"])
     if choice not in cues:
         raise ValueError("Invalid selection")
-    action = {
-        "easy": f"Add a clean rep within the range. If you reached the top on every set twice, {harder} and start at the lower end.",
-        "steady": "Repeat this difficulty next session. Add a rep within the range only if you still have two clean reps left.",
-        "hard": f"Next session, {easier}. Start at the lower end with two or three good reps left.",
-    }[effort]
-    return {"tip": f"{name} · {action} {CUES[choice]}"}
+    return choice
+
+
+ACTIONS = {
+    "recover": "Remove one set from each movement with multiple sets to reduce fatigue.",
+    "rest": "Extend recovery between sets by 30 seconds to improve rep quality.",
+    "short": "Trim one set from the last two movements to fit the available time.",
+    "pace": "Add a one-second pause at a comfortable position on the first movement. Keep reps in range.",
+    "consolidate": "Repeat the session at the same difficulty. Match the last controlled set before progressing.",
+    "progress": "Try one extra clean rep on the first movement within the range, keeping 2–3 good reps in reserve.",
+}
+CATEGORIES = {
+    "goal": GOALS, "effort": FEEDBACK, "focus": ("balanced", "glutes", "core", "upper"),
+    "level": ("New", "Returning", "Regular", "Advanced"),
+    "equipment": ("Gym", "Dumbbells", "Bodyweight"),
+    "performance": ("unknown", "below", "met"),
+    "recovery": ("fresh", "normal", "tired"),
+    "first": ("push", "pull", "legs", "hips", "core", "accessory"),
+    "minutes": (30, 45, 60), "week": (1, 2, 3, 4),
+}
+
+
+def review_key(user):
+    if set(user) != set(CATEGORIES) | {"sets", "tail", "timed"}:
+        raise ValueError()
+    for field, choices in CATEGORIES.items():
+        if isinstance(user[field], bool) or user[field] not in choices:
+            raise ValueError()
+    sets = user["sets"]
+    if type(sets) is not int or not 1 <= sets <= 28 or any(type(user[k]) is not bool for k in ("tail", "timed")):
+        raise ValueError()
+    return tuple(sorted(user.items()))
+
+
+def review(fields):
+    fatigue = fields["recovery"] == "tired" or fields["effort"] == "hard" or fields["performance"] == "below"
+    options = [] if fatigue else ["consolidate"]
+    if fatigue or fields["effort"] == "steady":
+        options.append("rest")
+    if fields["tail"]:
+        if fatigue:
+            options.append("recover")
+        if fields["minutes"] <= 45:
+            options.append("short")
+    if not fatigue and not fields["timed"]:
+        options.append("progress")
+        if fields["effort"] == "easy" and fields["level"] in ("Advanced", "Regular"):
+            options.append("pace")
+    if len(options) == 1:
+        options.append("consolidate" if fatigue else "rest")
+    prompt = (
+        "Choose one next-session adjustment for an adult. Prioritize reducing volume if tired, "
+        "quality rest if first lift performance is below target, and gradual progression if easy. Consider the time budget, "
+        "equipment, experience and training goal. Never shorten rest. "
+        f"Feedback: {FEEDBACK[fields['effort']]}. Training data: {json.dumps(fields)}.\n"
+        + "\n".join(f"{k}: {ACTIONS[k]}" for k in options)
+    )
+    choice = select_cue(prompt, options)
+    return {"action": choice, "tip": ACTIONS[choice]}
+
+
+# Persist a single aggregate. No client identifiers are stored in the database.
+db_file = os.path.join(os.environ.get("STATE_DIRECTORY", "."), "visitors.sqlite3")
+visits = deque()
+
+
+def visitors(increment=False, client=None):
+    with lock:
+        if increment:
+            now = time.monotonic()
+            while visits and visits[0][0] < now - 60:
+                visits.popleft()
+            if len(visits) >= 1200 or sum(ip == client for _, ip in visits) >= 20:
+                return None
+            visits.append((now, client))
+        with closing(sqlite3.connect(db_file)) as db:
+            if increment:
+                with db:
+                    db.execute("UPDATE totals SET visitors = visitors + 1")
+            return {"total": db.execute("SELECT visitors FROM totals").fetchone()[0]}
 
 
 class Handler(BaseHTTPRequestHandler):
@@ -78,20 +165,35 @@ class Handler(BaseHTTPRequestHandler):
         self.end_headers()
         self.wfile.write(body)
 
+    def do_GET(self):
+        if self.path != "/api/visitors":
+            return self.reply(404)
+        return self.reply(200, visitors())
+
     def do_POST(self):
-        if self.path != "/api/coach" or self.headers.get("Origin") != "https://openbeastmode.com":
+        if self.path not in ("/api/coach", "/api/visitors", "/api/review") or self.headers.get("Origin") != "https://openbeastmode.com":
             return self.reply(403)
         try:
             size = int(self.headers.get("Content-Length", 0))
-            if self.headers.get_content_type() != "application/json" or not 0 < size <= 256:
+            if self.headers.get_content_type() != "application/json" or not 0 < size <= 768:
                 return self.reply(400)
             user = json.loads(self.rfile.read(size))
-            if not isinstance(user, dict) or set(user) != {"goal", "exercise", "effort"}:
+            if not isinstance(user, dict):
                 return self.reply(400)
-            key = user["goal"], user["exercise"], user["effort"]
-            if key[0] not in GOALS or key[1] not in EXERCISES or key[2] not in FEEDBACK:
-                return self.reply(400)
-        except (ValueError, TypeError):
+            if self.path == "/api/visitors":
+                if user:
+                    return self.reply(400)
+                data = visitors(True, self.headers.get("X-Real-IP"))
+                return self.reply(200 if data else 429, data)
+            if self.path == "/api/review":
+                key = review_key(user)
+            else:
+                if set(user) != {"goal", "exercise", "effort"}:
+                    return self.reply(400)
+                key = user["goal"], user["exercise"], user["effort"]
+                if key[0] not in GOALS or key[1] not in EXERCISES or key[2] not in FEEDBACK:
+                    return self.reply(400)
+        except (ValueError, TypeError, RecursionError):
             return self.reply(400)
 
         now = time.monotonic()
@@ -108,8 +210,10 @@ class Handler(BaseHTTPRequestHandler):
         if not inference.acquire(blocking=False):
             return self.reply(503)
         try:
-            data = coach(*key)
+            data = review(user) if self.path == "/api/review" else coach(*key)
             with lock:
+                if len(cache) >= 512:
+                    cache.pop(next(iter(cache)))
                 cache[key] = data
         except (ValueError, KeyError, TypeError, OSError):
             return self.reply(503)
@@ -119,5 +223,9 @@ class Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
+    with closing(sqlite3.connect(db_file)) as db:
+        with db:
+            db.execute("CREATE TABLE IF NOT EXISTS totals (id INTEGER PRIMARY KEY, visitors INTEGER NOT NULL)")
+            db.execute("INSERT OR IGNORE INTO totals VALUES (1, 0)")
     ThreadingHTTPServer(("127.0.0.1", 9187), Handler).serve_forever()
 

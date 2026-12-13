@@ -20,10 +20,10 @@
       crossorigin
     />
     <link rel="preload" href="claw.webp" as="image" />
-    <link rel="stylesheet" href="style.css?v=3" />
-    <script defer src="plan.js?v=2"></script>
-    <script defer src="export.js"></script>
-    <script defer src="app.js?v=3"></script>
+    <link rel="stylesheet" href="style.css?v=4" />
+    <script defer src="plan.js?v=4"></script>
+    <script defer src="export.js?v=4"></script>
+    <script defer src="app.js?v=4"></script>
   </head>
   <body id="top">
     <div class="opening" role="status">
@@ -40,6 +40,27 @@
           <a href="#how">How it works</a>
           <a href="#faq">FAQ</a>
         </nav>
+        <span
+          id="visits"
+          title="Estimated visitors since 13 Dec 2026, counted once per browser"
+          hidden
+        >
+          <svg
+            width="20"
+            height="20"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
+          >
+            <circle cx="9" cy="7" r="4" />
+            <path
+              d="M2 21v-3a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v3m0-18a4 4 0 0 1 0 8m2 3q4 1 4 6"
+            />
+          </svg>
+          <b></b><span>Visitors</span></span
+        >
         <a
           class="ig"
           href="https://www.instagram.com/unlocktheb3ast/"
@@ -79,12 +100,17 @@
           <a class="cta" href="#training"
             >Build my plan <img src="arrow-right.svg" alt=""
           /></a>
+          <button id="resume" class="text-link" hidden></button>
           <div class="note">Free to use <i></i> No sign-up</div>
         </div>
       </section>
       <section class="paper" id="training">
         <div class="wrap">
           <h2>Where do you <em>train?</em></h2>
+          <p class="startHint">
+            Start fresh or bring your current routine. Choose your training
+            space first.
+          </p>
           <div class="grid">
             <button class="place home" data-place="Home">
               <strong>At home</strong><span>Bodyweight or dumbbells</span>
@@ -109,10 +135,10 @@
           <h2>Inside <em>the plan</em></h2>
           <ol>
             <li>
-              <h3>Pick a goal</h3>
+              <h3>Pick your focus</h3>
               <p>
-                Build muscle, get stronger or work on endurance. Your choice
-                shapes the reps and rest between sets.
+                Choose your goal and the area you want to work on first. Your
+                time, equipment and recovery shape the session.
               </p>
             </li>
             <li>
@@ -126,8 +152,8 @@
             <li>
               <h3>Take it to the floor</h3>
               <p>
-                Open a move for a form cue. Download your sheets and log the
-                weight and reps you hit each week.
+                Save your next session on this device or take the PDF with you.
+                Adults can ask the AI coach to adjust a workout before lifting.
               </p>
             </li>
           </ol>
@@ -165,6 +191,34 @@
               </p>
             </details>
             <details>
+              <summary>Can I continue my old program?</summary>
+              <p>
+                Choose home or gym. Adults can select “Bring my routine” in the
+                last step, then pick exercises, sets, reps and recent loads for
+                each day. Choose your starting week and next session. If you
+                saved here before, use “Resume” on the front page.
+              </p>
+            </details>
+            <details>
+              <summary>Does gender decide my workout?</summary>
+              <p>
+                It only suggests a starting focus. You can change it freely.
+                <a href="https://pubmed.ncbi.nlm.nih.gov/40028215/"
+                  >Research on muscle growth</a
+                >
+                shows similar relative gains in men and women.
+                <a href="https://pubmed.ncbi.nlm.nih.gov/40276368/"
+                  >Glute training</a
+                >
+                prioritizes hip extension.
+                <a href="https://pubmed.ncbi.nlm.nih.gov/21804427/"
+                  >Abdominal exercises</a
+                >
+                can build endurance but cannot guarantee fat loss around your
+                waist.
+              </p>
+            </details>
+            <details>
               <summary>What if I have no equipment?</summary>
               <p>
                 Pick “At home” and “Bodyweight”. You’ll need some floor space, a
@@ -175,10 +229,15 @@
             <details>
               <summary>Where does my information go?</summary>
               <p>
-                Your plan stays in this tab until you refresh. Save a PDF to
-                keep it. The optional AI check-in sends only your goal, pressing
-                exercise and effort to our own server for feedback. We use no
-                tracking cookies or accounts.
+                Saving is optional. Your answers, routine and progress stay in
+                this browser until you delete the save or clear site data. New
+                saves replace the previous plan. Avoid saving on shared devices.
+                The optional AI coach receives training settings, session
+                totals, movement category and effort on our server. Age, gender,
+                weight and lifting loads stay on your device. The visitor
+                counter stores a local flag and a server total, with no user
+                accounts. It estimates browsers since 13 December 2026. Clearing
+                storage or switching devices may count you again.
               </p>
             </details>
             <details>

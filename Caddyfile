@@ -13,9 +13,10 @@ openbeastmode.com {
         Permissions-Policy "camera=(), microphone=(), geolocation=()"
         Strict-Transport-Security "max-age=31536000"
     }
-    handle /api/coach {
+    @planner path /api/coach /api/review /api/visitors
+    handle @planner {
         request_body {
-            max_size 256
+            max_size 768
         }
         reverse_proxy 127.0.0.1:9187 {
             header_up X-Real-IP {remote_host}

@@ -6,6 +6,8 @@ Wants=ollama.service
 [Service]
 ExecStart=/usr/bin/python3 -I /srv/obm-coach/coach.py
 DynamicUser=yes
+StateDirectory=obm-coach
+StateDirectoryMode=0700
 Restart=on-failure
 NoNewPrivileges=true
 ProtectSystem=strict

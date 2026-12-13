@@ -211,6 +211,162 @@ Object.assign(exercises, {
   ],
 });
 
+Object.assign(exercises, {
+  barBench: [
+    "Barbell bench press",
+    "Use a spotter or safety arms. Keep feet planted and lower the bar under control before pressing.",
+  ],
+  backSquat: [
+    "Barbell back squat",
+    "Use a rack with safety stops. Brace, keep feet planted and squat to a depth you can control.",
+  ],
+  hipThrust: [
+    "Machine hip thrust",
+    "Set the pad across the hips. Press through your feet and finish with hips extended without arching.",
+  ],
+  hipAbduction: [
+    "Side-lying hip abduction",
+    "Lie on your side with hips stacked. Raise the top leg without rolling back. Lower slowly and switch sides.",
+  ],
+  pullup: [
+    "Pull-up",
+    "Use a fixed bar. Pull smoothly without swinging and lower under control. Use assistance as needed.",
+  ],
+  deadlift: [
+    "Barbell deadlift",
+    "Brace with the bar close to your shins. Stand by extending hips and knees together. Lower under control.",
+  ],
+  plank: [
+    "Forearm plank",
+    "Keep elbows under shoulders. Hold a straight line, breathing steadily. Use your knees for support if needed.",
+  ],
+});
+const focusNames = {
+  balanced: "Balanced",
+  glutes: "Glutes & legs",
+  upper: "Upper body",
+  core: "Core & waist",
+};
+const categories = {
+  hips: "bridge ham hinge rdl oneBridge dbBridge hipThrust deadlift hipAbduction",
+  legs: "chair squat split splitSlow dbSplit reverse goblet leg legCurl ext squatMachine calf dbCalf backSquat",
+  push: "wall knees incline push pause slow offset pike floor ohp bench chest inclineBench pausePress barBench",
+  pull: "towel reach prone row dbRow pulldown pullup",
+  core: "deadbug bird sidePlank plank",
+};
+function groupOf(id) {
+  return (
+    Object.keys(categories).find((key) =>
+      categories[key].split(" ").includes(id),
+    ) || "accessory"
+  );
+}
+function focusFor(gender) {
+  return gender === "woman"
+    ? "glutes"
+    : gender === "man"
+      ? "upper"
+      : "balanced";
+}
+function availableMoves(track) {
+  const home =
+    "knees wall incline push chair squat split hinge bridge ham calf deadbug bird prone towel selfCurl slide pause slow offset pike splitSlow oneBridge reverse reach sidePlank hipAbduction plank".split(
+      " ",
+    );
+  const dumbbells =
+    "goblet dbRow floor rdl lateral curl ohp dbSplit dbBridge dbCalf overhead reverseFly pausePress".split(
+      " ",
+    );
+  return track === "Gym"
+    ? Object.keys(exercises)
+    : track === "Dumbbells"
+      ? home.concat(dumbbells)
+      : home;
+}
+function prioritize(ids, profile, index, days, experienced) {
+  const { track, focus, minutes } = profile;
+  let list = ids.slice();
+  const lower = days !== 4 || index % 2 === 1;
+  const upper = days !== 4 || index % 2 === 0;
+  function lead(id) {
+    list = list.filter((key) => key !== id);
+    list.unshift(id);
+  }
+  if (focus === "glutes" && lower) {
+    const first =
+      track === "Gym"
+        ? "hipThrust"
+        : track === "Dumbbells"
+          ? "dbBridge"
+          : experienced
+            ? "oneBridge"
+            : "bridge";
+    const alternate =
+      track === "Bodyweight"
+        ? experienced
+          ? "reverse"
+          : "squat"
+        : experienced
+          ? "rdl"
+          : "goblet";
+    const primary = days === 4 ? index === 1 : index !== 1;
+    if (primary && !list.includes(first)) {
+      const pos = list.findIndex((key) =>
+        ["hinge", "bridge", "dbBridge", "oneBridge"].includes(key),
+      );
+      if (pos >= 0) list.splice(pos, 1);
+    }
+    lead(primary ? first : alternate);
+    if (
+      !primary &&
+      !list.includes(first) &&
+      !list.some((id) => groupOf(id) === "hips")
+    )
+      list.splice(3, 0, first);
+  }
+  if (focus === "upper" && upper) {
+    const pulls = list.filter((id) => groupOf(id) === "pull");
+    const press = list.find((id) => groupOf(id) === "push");
+    lead(pulls[0]);
+    lead(press);
+    if (index > 0) lead(pulls[0]);
+    if (days === 4) {
+      const secondary =
+        track === "Gym"
+          ? index === 0
+            ? "pulldown"
+            : "inclineBench"
+          : track === "Dumbbells"
+            ? "reverseFly"
+            : index === 0
+              ? "prone"
+              : "reach";
+      if (list.includes(secondary) && secondary !== press) {
+        list = list.filter((id) => id !== secondary);
+        list.splice(2, 0, secondary);
+      }
+    } else {
+      const extra =
+        track === "Bodyweight"
+          ? "selfCurl"
+          : index === 1
+            ? "reverseFly"
+            : "lateral";
+      if (!list.includes(extra)) list.splice(4, 0, extra);
+    }
+  }
+  if (focus === "core" && lower) {
+    const core = experienced
+      ? ["sidePlank", "deadbug", "plank"]
+      : ["deadbug", "bird", "deadbug"];
+    const extra = core[days === 4 ? (index - 1) / 2 : index];
+    list = list.filter((id) => groupOf(id) !== "core");
+    list.splice(Math.min(3, list.length), 0, extra);
+  }
+  const limit = minutes === 30 ? 5 : minutes === 45 ? 6 : 7;
+  return list.slice(0, limit);
+}
+
 const goals = {
   muscle: "Build muscle",
   strength: "Get stronger",
@@ -218,6 +374,7 @@ const goals = {
   technique: "Supervised technique",
 };
 const unilateral = new Set([
+  "hipAbduction",
   "split",
   "splitSlow",
   "dbSplit",
@@ -232,6 +389,8 @@ const unilateral = new Set([
   "sidePlank",
 ]);
 const accessories = new Set([
+  "hipAbduction",
+  "plank",
   "slide",
   "prone",
   "reach",
@@ -339,6 +498,7 @@ function templates(track, advanced, press) {
 function buildPlan(profile) {
   const { age, level, track, capacity } = profile;
   const teen = age < 18;
+  const focus = teen ? "balanced" : profile.focus || focusFor(profile.gender);
   const starting = ["New", "Returning"].includes(level);
   const experienced = !teen && !starting;
   const goal = teen ? "technique" : profile.goal;
@@ -353,7 +513,10 @@ function buildPlan(profile) {
       days === 4
         ? ["Upper A", "Lower A", "Upper B", "Lower B"][index]
         : "Full body " + "ABC"[index];
-    const ids = (days === 4 ? routines.split : routines.full)[index];
+    const base = (days === 4 ? routines.split : routines.full)[index];
+    const ids = teen
+      ? base
+      : prioritize(base, { ...profile, focus }, index, days, experienced);
     const moves = ids.map((id) => {
       const [title, cue] = exercises[id];
       const main = !accessories.has(id);
@@ -379,7 +542,10 @@ function buildPlan(profile) {
         rest = 75;
       }
       if (id === "deadbug" || id === "bird") reps = "6–10";
-      if (id === "sidePlank") reps = "15–30 s";
+      if (!teen && (profile.minutes === 30 || profile.recovery === "tired"))
+        count = Math.min(2, count);
+      else if (profile.minutes === 45) count = Math.min(3, count);
+      if (id === "sidePlank" || id === "plank") reps = "15–30 s";
       if (id === press) reps = range;
       if (teen) {
         count = 1;
@@ -396,6 +562,30 @@ function buildPlan(profile) {
         rest,
       };
     });
+    const custom = !teen && profile.custom?.[index];
+    if (custom) {
+      return {
+        day,
+        name: "Session " + "ABCD"[index],
+        moves: custom.map(({ id, count, reps, load }) => {
+          const [title, cue] = exercises[id];
+          const unit = ["plank", "sidePlank"].includes(id) ? " s" : "";
+          const rest = Math.max(
+            conservative ? 120 : 75,
+            accessories.has(id) ? 90 : goal === "strength" ? 180 : 120,
+          );
+          return {
+            id,
+            title,
+            cue,
+            count,
+            reps: String(reps) + unit + (unilateral.has(id) ? " / side" : ""),
+            rest,
+            load,
+          };
+        }),
+      };
+    }
     return { day, name, moves };
   });
   const progress = teen
@@ -415,5 +605,17 @@ function buildPlan(profile) {
             : "At the top twice? Add the smallest load increment and restart low.",
         "Compare your log. If tired, remove one set and rest an extra day.",
       ];
-  return { workouts, teen, progress, goal, track, level, days };
+  return {
+    workouts,
+    teen,
+    progress,
+    goal,
+    track,
+    level,
+    days,
+    focus,
+    unit: profile.unit,
+    custom: !!profile.custom && !teen,
+    minutes: profile.minutes,
+  };
 }

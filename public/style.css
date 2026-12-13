@@ -1217,3 +1217,458 @@ form .cta {
     background: var(--red);
   }
 }
+/* Visitor total and saved block */
+#visits {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  white-space: nowrap;
+  font: var(--compact);
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+#visits svg,
+.tools button:first-child,
+#resetAI {
+  color: #ff5247;
+}
+#visits span {
+  color: #ccc5b7;
+}
+#resume {
+  margin: 18px 0 22px;
+  color: var(--paper);
+}
+.startHint {
+  margin-top: 12px;
+}
+.wizard {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  animation: enter 0.22s ease-out;
+}
+.meter,
+.bars {
+  display: flex;
+  gap: 5px;
+}
+.meter {
+  margin: 0 0 26px;
+}
+.meter i,
+.bars i {
+  height: 5px;
+  flex: 1;
+  transform: skew(-20deg);
+  background: #3f3f3f;
+}
+.meter .hot,
+.bars .hot {
+  background: var(--red);
+}
+.bars .now {
+  background: var(--paper);
+}
+.numbers,
+.startAt {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 12px;
+}
+.numbers > *,
+.ticket,
+.lift,
+.tracker {
+  background: #1f1f1f;
+  padding: 20px;
+  min-width: 0;
+}
+.numbers > * {
+  border-bottom: 2px solid #494644;
+}
+.numbers > *:focus-within {
+  border-color: var(--red);
+}
+.massTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+}
+.massTop select {
+  margin: 0;
+  width: 64px;
+  padding: 3px;
+  background: #111;
+}
+.numbers label,
+.wizard legend,
+.ticket b,
+.startAt label {
+  font: var(--compact);
+  font-size: 19px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+.numbers label {
+  line-height: 32px;
+}
+.numbers input {
+  display: block;
+  margin: 6px 0 0;
+  padding: 0;
+  font:
+    52px/1.32 Anton,
+    Impact,
+    sans-serif;
+  background: transparent;
+  border: none;
+  appearance: textfield;
+  outline-offset: 1px;
+}
+.numbers input::-webkit-inner-spin-button {
+  appearance: none;
+}
+.numbers input::placeholder {
+  color: #8a8986;
+}
+.wizard .choices {
+  gap: 10px;
+  margin-top: 12px;
+}
+.wizard .choices span {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 8px;
+}
+.wizard .tiles {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.wizard .tiles span {
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  padding: 16px;
+}
+.wizard .tiles small {
+  font:
+    400 14px/1.35 Inter,
+    sans-serif;
+  text-transform: none;
+  letter-spacing: normal;
+  margin-top: 5px;
+}
+.wizard .choices input:checked + span {
+  border-color: #f8382c;
+  background: linear-gradient(120deg, #481911, #291616);
+  box-shadow: inset 3px 0 var(--red);
+}
+.wizard .choices input:focus-visible + span {
+  outline-offset: 3px;
+}
+.controls,
+.tools {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+}
+.controls .cta {
+  width: fit-content;
+  min-width: 45%;
+  min-height: 62px;
+}
+.controls .secondary {
+  padding-inline: 22px;
+}
+.hint,
+#weekView,
+.ticket {
+  padding: 15px 18px;
+  background: #202020;
+  border-left: 3px solid var(--red);
+}
+.lockNote,
+#estimate,
+#status {
+  font-size: 13px;
+  color: #b7b5b2;
+}
+.lockNote {
+  margin-top: -13px;
+}
+#estimate {
+  display: block;
+  margin-top: 8px;
+}
+#weekView {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  text-align: center;
+}
+#weekView span {
+  background: #141414;
+  color: #aaa;
+  padding: 9px 0;
+  transform: skew(-5deg);
+  font: var(--compact);
+  text-transform: uppercase;
+}
+#weekView .hot {
+  background: #d62218;
+  color: #fff;
+}
+#weekView small {
+  grid-column: 1/-1;
+  margin-top: 7px;
+}
+.ticket div {
+  font-size: 14px;
+  margin-top: 5px;
+  color: #d8d3ca;
+}
+.lift {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.2fr;
+  gap: 10px;
+  margin-bottom: 12px;
+  position: relative;
+}
+.lift select {
+  grid-column: 1/-1;
+  width: calc(100% - 52px);
+  margin: 0;
+}
+.lift button {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  font-size: 28px;
+  color: #ff6157;
+  width: 44px;
+  height: 44px;
+  background: #301a1a;
+}
+.lift button:disabled {
+  visibility: hidden;
+}
+.lift label {
+  min-width: 0;
+  font-size: 14px;
+}
+.routine .controls {
+  position: sticky;
+  bottom: 0;
+  background: #141414;
+  padding: 10px 0;
+  z-index: 2;
+}
+.tracker {
+  margin-top: 14px;
+}
+.tracker p {
+  margin-top: 14px;
+}
+.tools {
+  flex-wrap: wrap;
+  gap: 4px 15px;
+  justify-content: flex-start;
+}
+.tools button,
+#resetAI {
+  font: var(--compact);
+  font-size: 17px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 7px 0;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#save:disabled {
+  color: #bbb;
+  cursor: default;
+}
+#result .row {
+  margin-bottom: 6px;
+}
+#result .coach {
+  margin: 16px 0;
+  padding: 0 16px;
+  border: 1px solid #3a3734;
+  background: #1c1b1b;
+}
+.coach summary {
+  padding: 14px 0;
+  font-size: 21px;
+  text-transform: uppercase;
+}
+.coach p {
+  padding: 0;
+}
+#result #answer {
+  padding-bottom: 0;
+  margin-bottom: 14px;
+}
+#resetAI {
+  margin-bottom: 12px;
+}
+.active {
+  scroll-margin-top: 15px;
+}
+.session.active h3 {
+  background: #d72116;
+  color: #fff;
+}
+.session.active h3 span {
+  color: #fff;
+}
+@media (max-width: 1180px) {
+  header .ig span,
+  header .ig img:last-child {
+    display: none;
+  }
+}
+@media (max-width: 910px) {
+  #visits span {
+    display: none;
+  }
+}
+@media (max-width: 730px) {
+  .bar {
+    gap: 14px;
+  }
+  #visits {
+    margin-left: auto;
+    gap: 4px;
+  }
+  header .ig {
+    margin-left: 0;
+  }
+  .wizard {
+    gap: 18px;
+  }
+  .meter {
+    margin-bottom: 18px;
+  }
+  .numbers > * {
+    padding: 12px;
+  }
+  .numbers {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 8px;
+  }
+  .numbers input {
+    font-size: 40px;
+  }
+  .numbers label {
+    font-size: 16px;
+    letter-spacing: 0;
+  }
+  .wizard .choices {
+    gap: 6px;
+  }
+  .wizard .choices span {
+    letter-spacing: 0.1px;
+    font-size: 16px;
+    padding: 15px 3px;
+  }
+  .wizard .tiles span {
+    padding: 12px;
+  }
+  .wizard .tiles small {
+    font-size: 13px;
+  }
+  .controls .cta {
+    padding-inline: 20px;
+    gap: 12px;
+    font-size: 18px;
+    min-width: 56%;
+  }
+  .lift {
+    padding: 12px;
+  }
+  .lift button {
+    top: 12px;
+    right: 12px;
+  }
+  #weekView {
+    padding: 12px 8px;
+    gap: 4px;
+  }
+  #weekView span {
+    font-size: 15px;
+  }
+  .tracker {
+    padding: 14px;
+  }
+  .tools button {
+    font-size: 16px;
+  }
+  #result .row > * {
+    font-size: 16px;
+    padding-inline: 8px;
+    letter-spacing: 0.2px;
+  }
+}
+@media (max-width: 430px) {
+  header .ig {
+    display: none;
+  }
+}
+@media (max-width: 365px) {
+  .brand span:last-child {
+    font-size: 17px;
+  }
+  .bar {
+    gap: 7px;
+  }
+  #visits svg {
+    width: 16px;
+  }
+  .numbers > * {
+    padding: 8px;
+  }
+  .numbers label {
+    font-size: 14px;
+  }
+  .massTop select {
+    width: 52px;
+  }
+  .wizard .choices span {
+    font-size: 14px;
+  }
+  .controls .cta {
+    gap: 6px;
+    font-size: 16px;
+  }
+  .controls .secondary {
+    padding: 12px;
+  }
+}
+.journal {
+  margin: 12px 0;
+}
+.journal summary {
+  font-size: 18px;
+  padding: 10px 0;
+  text-transform: uppercase;
+}
+.journal p {
+  padding-bottom: 0;
+}
+.journal .startAt label {
+  font-size: 16px;
+}
+.journal input,
+.journal select {
+  background: #151515;
+}
+.coach #answer {
+  scroll-margin: 16px;
+}

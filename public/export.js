@@ -82,7 +82,16 @@ async function downloadPlan(plan) {
       bold,
       white,
     );
-    text("4-WEEK TRAINING BLOCK", 30, 138, 10, bold, red);
+    text(
+      (plan.custom ? "MY ROUTINE" : "4-WEEK BLOCK") +
+        "  /  " +
+        focusNames[plan.focus].toUpperCase(),
+      30,
+      138,
+      10,
+      bold,
+      red,
+    );
     text(
       plan.workouts
         .map((w) => w.day.slice(0, 3))
@@ -119,6 +128,8 @@ async function downloadPlan(plan) {
       const y = 221 + row * i;
       if (i % 2 === 0) box(30, y, 535, row, light);
       text(move.title, 40, y + 5, 11, bold);
+      if (move.load != null)
+        text("Last " + move.load + " " + plan.unit, 274, y + 6, 9, bold, grey);
       wrap(move.cue, 40, y + 20, 315, 9);
       text(move.count, 378, y + row / 2 - 6, 12, bold, red);
       text(move.reps, 424, y + row / 2 - 6, 10, bold);
@@ -140,7 +151,19 @@ async function downloadPlan(plan) {
       : plan.track === "Bodyweight"
         ? "Too easy? Increase the pause or use a harder angle. Too hard? Raise your hands for push-ups or use support. For more pulling resistance, add dumbbells."
         : "Track the same lift with the same setup each week. For dumbbells, record the combined weight. Increase load only when all reps are controlled.";
-    wrap(tip, 40, 761, 510, 9.5);
+    wrap(
+      session.adjustment
+        ? "NEXT SESSION ONLY  /  " +
+            session.adjustment +
+            " Return to your usual targets after this session."
+        : plan.custom
+          ? "Use your own routine with controlled form. Last loads are for reference. Do not chase old numbers if your capacity has changed."
+          : tip,
+      40,
+      761,
+      510,
+      9.5,
+    );
     text("OPENBEASTMODE.COM", 30, 807, 9, bold);
     text(
       "SESSION   " + (index + 1) + "  /  " + plan.days,
