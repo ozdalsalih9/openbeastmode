@@ -1,0 +1,72 @@
+@media screen {
+  button.obmWake,
+  #content button.obmWake,
+  #cdLive button.obmWake {
+    flex: 0 0 44px;
+    width: 44px;
+    min-width: 44px;
+    height: 44px;
+    min-height: 44px;
+    display: inline-grid;
+    place-items: center;
+    border: 1px solid #ffffff26;
+    border-radius: 50%;
+    padding: 0;
+    margin: 0;
+    color: #e5e2df;
+    background: #202023;
+    touch-action: manipulation;
+    cursor: pointer;
+  }
+  button.obmWake[aria-pressed=true],
+  #content button.obmWake[aria-pressed=true],
+  #cdLive button.obmWake[aria-pressed=true] {
+    background: #3e201d;
+    color: #ff8e81;
+    border-color: currentColor;
+  }
+  .obmWake[aria-pressed=true] circle {
+    fill: currentColor;
+  }
+  .obmWake:focus-visible {
+    outline: 2px solid white;
+    outline-offset: 2px;
+  }
+  .obmWake:disabled,
+  .obmWake[aria-busy=true] {
+    opacity: 0.6;
+  }
+  .obmWakeNotice,
+  #cdLive .obmWakeNotice {
+    position: fixed;
+    inset-block-start: calc(env(safe-area-inset-top) + 64px);
+    inset-inline: 0;
+    margin-inline: auto;
+    width: fit-content;
+    max-width: min(92vw, 28rem);
+    border: 1px solid #ff897c;
+    border-radius: 12px;
+    background: #251918;
+    box-shadow: 0 5px 14px #0008;
+    padding: 9px 14px;
+    font: 650 14px/1.32 system-ui, sans-serif;
+    color: #fff;
+    text-align: center;
+    pointer-events: none;
+    z-index: 10;
+  }
+  .obmWakeNotice:empty {
+    display: none;
+  }
+  #cdLive .cdTop:has(.obmWake) > span:first-of-type {
+    margin-inline-start: auto;
+  }
+  #cdTotal {
+    white-space: nowrap;
+  }
+  @media (max-width: 465px) {
+    #content .lvHeader:has(.obmWake) .mark { display: none }
+    #content .lvHeader:has(.obmWake),
+    #cdLive .cdTop:has(.obmWake) { gap: 6px }
+  }
+}

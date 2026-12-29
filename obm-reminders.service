@@ -1,0 +1,27 @@
+[Unit]
+Description=Open Beast Mode workout reminders
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/python3 -I /srv/obm-reminders/reminders.py
+LoadCredential=push.key:/etc/obm-reminders/push.key
+DynamicUser=yes
+StateDirectory=obm-reminders
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=160M
+TasksMax=12
+
+[Install]
+WantedBy=multi-user.target

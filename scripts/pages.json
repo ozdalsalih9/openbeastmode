@@ -1,7 +1,7 @@
 {
   "en": {
-    "title": "Free workout plan for home or gym",
-    "desc": "Build a four-week workout plan based on your goal, equipment and experience. Choose 2–4 days a week and download a free PDF without signing up.",
+    "title": "Free Workout Plan Generator for Home or Gym",
+    "desc": "Choose your goal, equipment and training days. Get a 4-week workout plan with sets, reps and exercise videos. Download the PDF free, no sign-up.",
     "samples": "Sample workout plans",
     "home": [
       "Beginner home workout without equipment",
@@ -17,8 +17,8 @@
     ]
   },
   "tr": {
-    "title": "Ev ve spor salonu için ücretsiz antrenman programı",
-    "desc": "Hedefine, ekipmanına ve seviyene göre 4 haftalık fitness programı oluştur. Haftada 2, 3 veya 4 gün çalış. Üye olmadan ücretsiz PDF indir.",
+    "title": "Ücretsiz Antrenman Programı Oluştur",
+    "desc": "Evde veya spor salonunda haftada 2, 3 ya da 4 gün çalış. Hedefine ve ekipmanına göre 4 haftalık programını oluştur, üye olmadan PDF indir.",
     "samples": "Örnek antrenman programları",
     "home": [
       "Yeni başlayanlar için evde ekipmansız antrenman",
@@ -34,8 +34,8 @@
     ]
   },
   "es": {
-    "title": "Plan de entrenamiento gratis para casa o gimnasio",
-    "desc": "Crea una rutina de cuatro semanas según tu objetivo, material y experiencia. Entrena de 2 a 4 días por semana y descarga el PDF gratis sin registrarte.",
+    "title": "Crea tu plan de entrenamiento gratis",
+    "desc": "¿En casa o en el gimnasio? Elige tu equipo y entrena 2, 3 o 4 días por semana. Descarga tu rutina de 4 semanas en PDF sin registrarte.",
     "samples": "Rutinas de ejemplo",
     "home": [
       "Rutina en casa sin pesas para principiantes",
@@ -51,11 +51,11 @@
     ]
   },
   "pt": {
-    "title": "Plano de treino grátis para casa ou academia",
-    "desc": "Monte um treino de quatro semanas com base no seu objetivo, equipamentos e experiência. Escolha de 2 a 4 dias por semana e baixe o PDF grátis sem cadastro.",
+    "title": "Monte seu treino grátis em casa ou na academia",
+    "desc": "Escolha seu objetivo e os equipamentos disponíveis. Monte uma ficha de treino de 4 semanas com séries e repetições e baixe o PDF sem cadastro.",
     "samples": "Exemplos de treinos",
     "home": [
-      "Treino em casa sem pesos para iniciantes",
+      "Treino em casa para iniciantes 2 vezes por semana",
       "Treine o corpo inteiro duas vezes por semana. Você só precisa de uma cadeira firme, uma parede e espaço no chão. Confira as séries, repetições e pausas."
     ],
     "dumbbells": [
@@ -68,8 +68,8 @@
     ]
   },
   "fr": {
-    "title": "Programme de musculation gratuit à la maison ou en salle",
-    "desc": "Créez un programme de quatre semaines selon votre objectif, votre matériel et votre niveau. Choisissez 2 à 4 séances par semaine et téléchargez le PDF sans inscription.",
+    "title": "Créez votre programme de musculation gratuit",
+    "desc": "À la maison ou en salle, choisissez 2 à 4 séances par semaine. Obtenez un programme de 4 semaines avec séries et répétitions, en PDF sans inscription.",
     "samples": "Exemples de programmes",
     "home": [
       "Musculation à la maison sans matériel pour débutants",
@@ -85,8 +85,8 @@
     ]
   },
   "de": {
-    "title": "Kostenloser Trainingsplan für zu Hause oder im Studio",
-    "desc": "Erstelle deinen Trainingsplan für vier Wochen passend zu Ziel, Ausrüstung und Erfahrung. Trainiere 2 bis 4 Tage pro Woche und lade das PDF ohne Anmeldung herunter.",
+    "title": "Kostenloser Trainingsplan für Zuhause oder Studio",
+    "desc": "Wähle dein Ziel, deine Geräte und 2 bis 4 Trainingstage pro Woche. Erstelle deinen 4-Wochen-Plan mit Sätzen und Wiederholungen als PDF ohne Anmeldung.",
     "samples": "Beispielpläne",
     "home": [
       "Training ohne Geräte für Anfänger zu Hause",
@@ -102,8 +102,8 @@
     ]
   },
   "it": {
-    "title": "Scheda di allenamento gratis per casa o palestra",
-    "desc": "Crea una scheda di quattro settimane in base a obiettivo, attrezzatura ed esperienza. Scegli da 2 a 4 giorni a settimana e scarica il PDF senza registrarti.",
+    "title": "Crea la tua scheda di allenamento gratis",
+    "desc": "A casa o in palestra, scegli da 2 a 4 giorni a settimana. Scarica la scheda di 4 settimane in PDF con serie e ripetizioni, senza registrarti.",
     "samples": "Schede di esempio",
     "home": [
       "Allenamento a casa senza attrezzi per principianti",
@@ -119,8 +119,8 @@
     ]
   },
   "nl": {
-    "title": "Gratis trainingsschema voor thuis of in de sportschool",
-    "desc": "Maak een schema voor vier weken op basis van je doel, materiaal en ervaring. Train 2 tot 4 dagen per week en download de pdf zonder account.",
+    "title": "Maak je gratis trainingsschema voor 4 weken",
+    "desc": "Train thuis of in de sportschool. Kies je doel, materiaal en 2 tot 4 dagen per week. Download je schema met sets en herhalingen als pdf zonder account.",
     "samples": "Voorbeeldschema’s",
     "home": [
       "Thuis trainen zonder gewichten voor beginners",
@@ -136,8 +136,8 @@
     ]
   },
   "pl": {
-    "title": "Darmowy plan treningowy do domu lub na siłownię",
-    "desc": "Ułóż czterotygodniowy plan dopasowany do celu, sprzętu i doświadczenia. Wybierz od 2 do 4 dni w tygodniu i pobierz PDF bez rejestracji.",
+    "title": "Ułóż bezpłatny plan treningowy na 4 tygodnie",
+    "desc": "W domu czy na siłowni? Wybierz cel, sprzęt i 2–4 dni treningu w tygodniu. Pobierz plan z seriami i powtórzeniami w PDF bez rejestracji.",
     "samples": "Przykładowe plany",
     "home": [
       "Trening w domu bez sprzętu dla początkujących",
@@ -153,8 +153,8 @@
     ]
   },
   "ro": {
-    "title": "Plan de antrenament gratuit acasă sau la sală",
-    "desc": "Creează un program de patru săptămâni în funcție de obiectiv, echipament și experiență. Alege între 2 și 4 zile pe săptămână și descarcă PDF-ul fără cont.",
+    "title": "Creează gratuit un plan de antrenament",
+    "desc": "Alege obiectivul, echipamentul și 2–4 zile pe săptămână, acasă sau la sală. Descarcă planul pe 4 săptămâni în PDF, fără cont.",
     "samples": "Exemple de programe",
     "home": [
       "Antrenament acasă fără greutăți pentru începători",
@@ -170,8 +170,8 @@
     ]
   },
   "ru": {
-    "title": "Бесплатная программа тренировок дома и в зале",
-    "desc": "Составьте план на четыре недели с учётом цели, инвентаря и опыта. Выберите от 2 до 4 тренировок в неделю и скачайте PDF без регистрации.",
+    "title": "Бесплатный план тренировок на 4 недели",
+    "desc": "Тренируйтесь дома или в зале от 2 до 4 дней в неделю. Выберите цель и инвентарь и скачайте план с подходами и повторениями в PDF без регистрации.",
     "samples": "Примеры программ",
     "home": [
       "Тренировки дома без инвентаря для начинающих",
@@ -187,8 +187,8 @@
     ]
   },
   "uk": {
-    "title": "Безкоштовна програма тренувань удома й у залі",
-    "desc": "Складіть план на чотири тижні з урахуванням мети, обладнання та досвіду. Оберіть від 2 до 4 тренувань на тиждень і завантажте PDF без реєстрації.",
+    "title": "Безкоштовний план тренувань на 4 тижні",
+    "desc": "Вдома чи в залі? Виберіть мету, інвентар і 2–4 дні на тиждень. Завантажте план з кількістю підходів і повторень у PDF без реєстрації.",
     "samples": "Приклади програм",
     "home": [
       "Домашні тренування без обладнання для початківців",
@@ -204,15 +204,15 @@
     ]
   },
   "ar": {
-    "title": "جدول تمارين مجاني في المنزل أو النادي",
-    "desc": "أنشئ برنامجًا لأربعة أسابيع يناسب هدفك ومعداتك وخبرتك. اختر من يومين إلى أربعة أيام أسبوعيًا وحمّل جدولك بصيغة PDF دون تسجيل.",
+    "title": "صمّم جدول تمارين مجاني للمنزل أو النادي",
+    "desc": "اختر هدفك والمعدات المتوفرة لديك وعدد أيام التمرين من يومين إلى 4 أيام أسبوعيًا. حمّل جدول 4 أسابيع بالمجموعات والتكرارات بصيغة PDF دون تسجيل.",
     "samples": "نماذج جداول التمارين",
     "home": [
       "جدول تمارين منزلية للمبتدئين بدون معدات",
       "مرّن كامل الجسم مرتين أسبوعيًا. تحتاج فقط إلى كرسي ثابت وجدار ومساحة على الأرض. تعرّف على المجموعات والتكرارات وفترات الراحة لكل تمرين."
     ],
     "dumbbells": [
-      "جدول تمارين بالدمبل في المنزل 3 أيام أسبوعيًا",
+      "جدول تمارين دمبل في المنزل 3 أيام في الأسبوع",
       "تمرّن بزوج من الدمبل أيام الاثنين والأربعاء والجمعة. اجمع بين القرفصاء والضغط من الأرض والتجديف وتابع تقدمك على مدار أربعة أسابيع."
     ],
     "gym": [
@@ -222,7 +222,7 @@
   },
   "fa": {
     "title": "برنامه تمرینی رایگان برای خانه یا باشگاه",
-    "desc": "بر اساس هدف، تجهیزات و تجربه خود برنامه‌ای چهار هفته‌ای بسازید. دو تا چهار روز در هفته تمرین کنید و فایل PDF را بدون ثبت‌نام بگیرید.",
+    "desc": "هدف، وسایل و ۲ تا ۴ روز تمرین در هفته را انتخاب کنید. برنامه ۴ هفته‌ای خود را با تعداد ست و تکرار بدون ثبت‌نام به صورت PDF بگیرید.",
     "samples": "نمونه برنامه‌ها",
     "home": [
       "تمرین در خانه بدون تجهیزات برای مبتدیان",
@@ -238,8 +238,8 @@
     ]
   },
   "hi": {
-    "title": "घर और जिम के लिए मुफ़्त वर्कआउट प्लान",
-    "desc": "अपने लक्ष्य, उपकरण और अनुभव के अनुसार चार हफ़्तों का प्लान बनाएँ। हफ़्ते में 2 से 4 दिन चुनें और बिना साइन अप किए PDF डाउनलोड करें।",
+    "title": "घर या जिम के लिए मुफ़्त वर्कआउट प्लान बनाएँ",
+    "desc": "अपना लक्ष्य, उपलब्ध उपकरण और हफ़्ते में 2 से 4 दिन चुनें। सेट और रेप्स के साथ 4 हफ़्तों का प्लान बिना साइन अप किए PDF में डाउनलोड करें।",
     "samples": "वर्कआउट के उदाहरण",
     "home": [
       "शुरुआती लोगों के लिए घर पर बिना उपकरण वर्कआउट",
@@ -255,8 +255,8 @@
     ]
   },
   "id": {
-    "title": "Program latihan gratis di rumah atau gym",
-    "desc": "Susun program empat minggu sesuai tujuan, peralatan, dan pengalaman. Pilih 2 hingga 4 hari per minggu dan unduh PDF tanpa perlu mendaftar.",
+    "title": "Buat jadwal latihan gratis untuk 4 minggu",
+    "desc": "Latihan di rumah atau gym? Pilih target, peralatan, dan 2–4 hari per minggu. Unduh PDF jadwal latihan lengkap dengan set dan repetisi tanpa mendaftar.",
     "samples": "Contoh program latihan",
     "home": [
       "Latihan di rumah tanpa alat untuk pemula",
@@ -272,8 +272,8 @@
     ]
   },
   "vi": {
-    "title": "Lịch tập gym miễn phí tại nhà hoặc phòng tập",
-    "desc": "Tạo lịch tập bốn tuần theo mục tiêu, dụng cụ và kinh nghiệm. Chọn từ 2 đến 4 buổi mỗi tuần và tải PDF miễn phí mà không cần đăng ký.",
+    "title": "Tạo lịch tập 4 tuần miễn phí tại nhà hoặc phòng gym",
+    "desc": "Chọn mục tiêu, dụng cụ và lịch tập 2–4 buổi mỗi tuần. Tải PDF có số hiệp và số lần lặp cho từng bài tập mà không cần đăng ký.",
     "samples": "Lịch tập mẫu",
     "home": [
       "Bài tập tại nhà không dụng cụ cho người mới",
@@ -289,11 +289,11 @@
     ]
   },
   "zh": {
-    "title": "免费健身计划生成器，适合居家和健身房训练",
-    "desc": "根据目标、器材和训练经验制定四周健身计划。每周安排 2 至 4 天训练，无需注册即可免费下载 PDF。",
+    "title": "免费生成 4 周健身计划｜居家或健身房",
+    "desc": "按目标、训练经验和器械安排每周 2 至 4 次训练。查看每个动作的组数、次数和示范视频，无需注册即可下载 4 周训练计划 PDF。",
     "samples": "健身计划示例",
     "home": [
-      "新手居家徒手健身计划",
+      "新手居家徒手训练计划｜每周两练",
       "每周两次全身训练。只需一把稳固的椅子、一面墙和一块空地。查看每个动作的组数、次数、休息时间和动作要领。"
     ],
     "dumbbells": [
@@ -301,13 +301,13 @@
       "用一对哑铃在周一、周三和周五进行全身训练。结合深蹲、地板卧推和划船，下载四周训练计划和记录表。"
     ],
     "gym": [
-      "每周四练的健身房上下肢分化训练计划",
+      "健身房一周四练计划｜上下肢分化训练",
       "适合有经验的训练者。每周交替进行两次上肢和两次下肢训练，包含动作要领、组间休息时间和四周训练记录表。"
     ]
   },
   "ja": {
-    "title": "自宅・ジム向けの無料筋トレメニュー作成",
-    "desc": "目的、器具、経験に合わせて4週間の筋トレメニューを作成。週2〜4日の頻度を選び、会員登録なしでPDFをダウンロードできます。",
+    "title": "自宅・ジム用の筋トレメニューを無料で作成",
+    "desc": "目的や器具に合わせて週2〜4日の筋トレメニューを作成。セット数や回数、動作の動画を確認でき、4週間分のPDFを登録なしでダウンロードできます。",
     "samples": "筋トレメニュー例",
     "home": [
       "初心者向け自宅でできる器具なし筋トレ",
@@ -323,8 +323,8 @@
     ]
   },
   "ko": {
-    "title": "홈트와 헬스장을 위한 무료 운동 루틴 만들기",
-    "desc": "목표, 운동 기구, 경험에 맞춰 4주 운동 계획을 만드세요. 주 2일에서 4일까지 선택하고 회원 가입 없이 PDF를 무료로 받으세요.",
+    "title": "집과 헬스장에서 쓰는 무료 4주 운동 루틴",
+    "desc": "목표와 운동 기구에 맞춰 주 2~4일 루틴을 만드세요. 동작별 세트 수와 반복 횟수, 시범 영상을 확인하고 가입 없이 PDF를 내려받으세요.",
     "samples": "운동 루틴 예시",
     "home": [
       "초보자를 위한 주 2일 맨몸 운동 루틴",

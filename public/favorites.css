@@ -1,0 +1,162 @@
+/* Keep the entire tile as a link; the bookmark is a separate 44px control. */
+@media screen {
+  .favTile {
+    position: relative;
+    min-width: 0;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .favTile[hidden], .favStorage:empty, .favEmpty:empty, .favSlot:empty,
+  .favSlot:has(> a.favQuick[hidden]:only-child) { display: none; }
+
+  .favTile .favMark {
+    position: absolute;
+    z-index: 3;
+    inset-block-start: 2px;
+    inset-inline-end: 2px;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin: 0;
+    padding: 0;
+    border-radius: 13px;
+    background: transparent;
+    border: none;
+    color: var(--paper, #f5f1ec);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .favMark svg {
+    display: block;
+    box-sizing: border-box;
+    width: 33px;
+    height: 33px;
+    padding: 6px;
+    border: 1px solid #ffffff30;
+    border-radius: 10px;
+    background: #141417e8;
+  }
+  .favMark[data-saved="true"] svg {
+    color: #ff8374;
+    border-color: #ff695b70;
+    background: #381d1bf2;
+  }
+  :is(.favSave, .favMark)[data-saved="true"] svg,
+  .favToggle[aria-pressed="true"] svg {
+    fill: currentColor;
+  }
+  /* Horizontal cards reserve a full column for the tap target. */
+  .mvMain .favTile .mvCard > span + span {
+    padding-inline-end: 46px;
+  }
+  @media (min-width: 1120px) {
+    #library:has(#anatomy[open]) .favTile .libCopy {
+      padding-inline-end: 46px;
+    }
+  }
+
+  :is(#library, .mvMain) .libFilters .favBar {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 9px;
+    min-width: 0;
+    scroll-margin-block-start: 90px;
+  }
+  .favSlot { min-width: 0; max-width: 100%; margin-inline-start: auto; }
+  .favDetail {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-block: 12px;
+  }
+  .mvPlayer .favDetail {
+    border-top: 1px solid var(--lib-edge);
+    padding: 10px;
+    margin: 0;
+  }
+  :is(#library,.mvMain) .libFilters .favToggle,
+  .favDetail :is(.favSave, .favBrowse),
+  .favSlot .favQuick:not([hidden]) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    border: 1px solid #ffffff30;
+    border-radius: 12px;
+    padding: 9px 13px;
+    min-width: 0;
+    max-width: 100%;
+    min-height: 46px;
+    background: #1d1d20;
+    color: var(--paper, #f5f1ec);
+    font: 650 14px/1.32 Inter, Arial, sans-serif;
+    text-align: center;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+  }
+  .favDetail .favSave { flex: 1 1 auto; }
+  .favDetail .favBrowse { flex: 1 0 auto; }
+  .favDetail svg, .favToggle svg { flex: none; width: 19px; }
+  .favCount {
+    min-width: 22px;
+    padding: 3px 7px;
+    border-radius: 100px;
+    background: #ffffff15;
+    color: #eae6e2;
+    font-variant-numeric: tabular-nums;
+    font-size: 12px;
+  }
+  :is(#library,.mvMain) .libFilters .favToggle[aria-pressed="true"],
+  .favDetail .favSave[data-saved="true"] {
+    background: #351c1a;
+    border-color: #ff705f9c;
+    color: #ff9f94;
+  }
+  .favSlot .favQuick:not([hidden]) {
+    background: var(--lib-red, #ff382d);
+    color: #0c0909;
+    font-weight: 750;
+    border-color: transparent;
+  }
+  .favQuick::after {
+    content: "";
+    width: 9px;
+    height: 9px;
+    flex-shrink: 0;
+    margin-inline: 1px 4px;
+    border-top: 2px currentColor solid;
+    border-inline-end: 2px currentColor solid;
+    transform: rotate(45deg);
+  }
+  [dir="rtl"] .favQuick::after { transform: rotate(-45deg); }
+  .favStorage {
+    flex-basis: 100%;
+    color: #ffb9ab;
+    font: 550 14px/1.4 Inter, Arial, sans-serif;
+  }
+  .favEmpty {
+    color: var(--lib-quiet, #d0cdca);
+    padding: 22px 0;
+    line-height: 1.55;
+  }
+  @media (hover:hover) {
+    .favTile .favMark:hover svg,
+    .favDetail :is(.favSave, .favBrowse):hover,
+    :is(#library, .mvMain) .libFilters .favToggle:hover {
+      color: #fff;
+      background-color: #482623;
+      border-color: #ff7669;
+    }
+    .favSlot .favQuick:not([hidden]):hover { background: #ff7366; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .favMark svg, .favSave svg { transition: transform .16s ease, color .16s ease; }
+    :is(.favMark,.favSave):active svg { transform: scale(.84); }
+  }
+}
+@media print {
+  .favBar, .favDetail, .favMark { display: none !important; }
+}

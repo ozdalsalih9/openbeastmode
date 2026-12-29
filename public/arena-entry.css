@@ -1,0 +1,33 @@
+body#top .arenaNew {
+  display:inline-block;vertical-align:middle;font:var(--caption-3);letter-spacing:0;
+  background:#ff6049;color:#080808;padding:3px 8px;border-radius:5px;
+}
+.repEntry .arenaNew {margin-inline-start:6px}
+body#top .pocket:has(.arenaDock) {grid-template-columns:repeat(5,minmax(0,1fr))}
+body#top .pocket a.arenaDock {color:#ff806b}
+body#top .pocket a {min-width:0}
+body#top .pocket a span {max-width:100%}
+.racePage header a.supportLink,body#top footer .supportLink,#supportEnd {
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;
+  color:#ffda72;font:var(--button-sm);letter-spacing:0;
+}
+.supportLink svg {flex:none;width:20px;height:20px}
+body#top a.supportLink:hover,.racePage a.supportLink:hover,#supportEnd:hover {color:#fff}
+.racePage header .supportLink {margin-inline-start:auto;min-width:44px}
+.racePage .arenaHead #back {flex:none;min-width:44px;text-align:start}
+.racePage .arenaHead #format {min-width:0;text-wrap:balance}
+@media(min-width:390px) and (max-width:760px){
+  .racePage header a.supportLink:where(:lang(tr),:lang(en),:lang(es),:lang(ko),:lang(zh),:lang(ja),:lang(ar),:lang(vi),:lang(hi)) span {display:inline}
+}
+#supportEnd {margin-top:8px}
+#arena[data-bot] :is(#rivalName,#rivalScoreName) {color:#ff977c;font-weight:700}
+@media(max-width:760px){
+  .racePage header .supportLink span {display:none}
+  .racePage header {gap:8px}
+  body#top footer.wrap {flex-wrap:wrap;gap:4px 16px}
+  body#top footer.wrap .supportLink {order:2;flex-basis:100%}
+}
+@media(max-width:385px){
+  .racePage header a:first-child {font-size:14px;gap:4px}
+  .racePage header {gap:4px}
+}

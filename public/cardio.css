@@ -1,0 +1,206 @@
+a.cdEntry{display:flex;align-items:center;gap:16px;margin:16px 0 24px;background:linear-gradient(110deg,#18181c 34%,#351812);border:1px solid #66352b;border-radius:14px;padding:10px 18px 10px 10px;text-decoration:none;color:#fff;line-height:1.25;position:relative;overflow-wrap:anywhere}
+a.cdEntry img{width:clamp(74px,19vw,130px);height:auto;border-radius:9px}
+.cdEntry strong,.cdBox h3{font:800 26px/1.12 Barlow,Impact,sans-serif;text-transform:uppercase}
+.cdEntry small,.cdBox small,.cdSafe{display:block;color:#d5cfcc;line-height:1.5}
+.cdEntry b{margin-inline-start:auto;color:#ff614f;font-size:26px}
+.cdEntry:hover,.cdBox button:hover{border-color:#ff523c}
+.cdBox{padding:clamp(14px,3vw,32px);border:1px solid #ffffff24;background:#151517;border-radius:18px;margin-block:20px;line-height:1.55}
+.cdBox [hidden]{display:none!important}
+.cdBox p{margin:14px 0;font-size:15px;color:#e2deda}
+.cdFields{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cdFields label,.cdWeight,.cdBox details label{display:flex;flex-direction:column;justify-content:end;gap:6px;font-size:14px;font-weight:700;min-width:0}
+.cdWeight{flex-direction:row}
+.cdBox input:not([type=checkbox]),.cdBox select,.cdBox button{font:inherit;min-width:0;width:100%;background:#0a0a0c;color:#fff;border:1px solid #ffffff42;min-height:48px;padding:10px 12px;border-radius:9px;color-scheme:dark}
+.cdWeight select{max-width:75px}
+.cdTick{display:flex;align-items:center;gap:12px;margin:14px 0;min-height:40px}
+.cdTick input{accent-color:#ff3729;width:22px;height:22px;flex-shrink:0}
+.cdTick:has(:disabled){opacity:.65}
+.cdBox summary,.cdAlt{color:#ff8c7b;cursor:pointer;font-weight:700;padding:12px 0}
+.cdBox button{margin:5px 0;font-weight:700;cursor:pointer}
+.cdBox .cdHot{background:#d62b1c;border-color:#ff422e}
+@media(max-width:620px){.cdFields{grid-template-columns:1fr;gap:11px}.cdBox input,.cdBox select{font-size:16px!important}.cdEntry small{font-size:12px}.cdTick{font-size:14px}.cdRow{gap:8px}}
+#cdPlan{scroll-margin-top:90px;max-width:780px;margin:auto}
+.cdFlex,.cdNumbers,.cdSegment,.cdNext{display:flex;align-items:center;gap:12px;justify-content:space-between}
+.cdFlex{font-size:14px;color:#ff806c;font-weight:700}
+.cdSummary{padding:12px 18px 16px;background:linear-gradient(120deg,#351916,#1f1d21 78%);border:1px solid #713931;border-radius:14px}
+#cdEdit{flex-shrink:0;max-width:43%;width:auto;font-size:13px;background:transparent;border:0;text-decoration:underline;padding:4px}
+.cdNumbers{flex-wrap:wrap;justify-content:flex-start;margin:5px 0 14px}
+.cdNumbers strong{font:800 clamp(48px,7vw,76px)/1 Barlow,sans-serif;letter-spacing:-.03em;margin-inline-end:auto}
+.cdNumbers span{background:#0005;padding:5px 9px;border-radius:6px;font-weight:700;font-size:14px}
+.cdSegment{background:#ffffff09;border-radius:8px;padding:12px;margin:16px 0;font-size:15px}
+.cdLegend{font-size:12px;text-align:end;color:#bbb}
+.cdRow{display:grid;grid-template-columns:22px 80px 1fr auto;align-items:center;gap:10px;font-size:15px;font-weight:700;padding-block:12px;border-bottom:1px solid #ffffff19}
+.cdRow img,.cdNext img{border-radius:7px;width:100%;height:auto}
+.cdRow i{color:#ff806c;font-style:normal}
+.cdRow bdi{font-size:14px;color:#dbd7d7}
+html:has(.cdScreen[open]){overflow:hidden}
+dialog.cdScreen{position:fixed;inset:0;margin:0;width:100%;height:100dvh;max-height:none;max-width:none;border:0;background:radial-gradient(ellipse at 50% 22%,#26242c,#101013 64%);color:#fff;padding:0;overscroll-behavior:contain;color-scheme:dark}
+.cdScreen::backdrop{background:#101013}
+#cdLive{--accent:#ff5941;display:flex;flex-direction:column;gap:clamp(10px,2vh,24px);width:min(100%,820px);margin:auto;padding: max(14px,env(safe-area-inset-top)) 20px max(16px,env(safe-area-inset-bottom));min-height:100%;justify-content:center;line-height:1.25;overflow-wrap:anywhere}
+#cdLive[data-phase="11"],#cdLive[data-phase="10"]{--accent:#59debe}
+.cdTop{color:var(--accent);font-size:15px}
+.cdTop span{color:#ccc;text-align:end;font-size:13px}
+.cdTop bdi{color:white;font-size:17px;font-weight:800}
+#cdProgress{display:block;appearance:none;width:100%;background:#ffffff26;border:0;height:5px;border-radius:6px;overflow:hidden}
+#cdProgress::-webkit-progress-bar{background:transparent}
+#cdProgress::-webkit-progress-value{background:var(--accent)}
+#cdProgress::-moz-progress-bar{background:var(--accent)}
+.cdStage{display:flex;align-items:center;justify-content:space-around;gap:3%}
+.cdDial{position:relative;width:min(40%,32dvh);aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;container-type:inline-size}
+.cdDial svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg);fill:none;stroke:#ffffff19;stroke-width:4}
+#cdRing{stroke:var(--accent);stroke-linecap:round}
+.cdDial small{font-size:7cqw;text-align:center;line-height:1.1;max-width:76%}
+.cdDial b{color:var(--accent);font-size:8cqw;text-align:center;max-width:82%}
+#cdTime{font:800 29cqw/1.08 Barlow,sans-serif;font-variant-numeric:tabular-nums;letter-spacing:-.035em}
+.cdLast #cdTime{color:var(--accent)}
+#cdLive video{display:block;width:55%;max-height:32dvh;border-radius:16px;object-fit:contain;background:#22222a}
+.cdCue{text-align:center}
+#cdLive h3{font-size:clamp(25px,4vw,42px);margin:0;text-wrap:balance}
+#cdLive p{margin:8px auto 0;max-width:62ch;color:#ccc;line-height:1.42}
+.cdNext{padding:12px;border-radius:12px;background:#232327;border:1px solid #ffffff23}
+.cdNext img{width:20%;max-width:104px}
+.cdNext div{flex:1}
+.cdNext small{color:var(--accent);font-weight:700;margin-bottom:2px}
+.cdNext>bdi{font:800 24px Barlow,sans-serif}
+#cdTechnique{margin:0;border:1px solid #ffffff20;padding:0 12px;border-radius:10px;overflow-wrap:anywhere}
+#cdTechnique summary{font:700 14px/1.35 system-ui;padding:12px 0;min-height:44px;color:#ffad9e}
+#cdTechnique ol{padding:0;margin:0}
+#cdLive:has(#cdTechnique[open]) .cdCue p{display:none}
+#cdLive #cdTechnique li{padding:9px 0;display:grid;grid-template-columns:32px minmax(0,1fr);align-items:start;gap:3px 7px;font:500 14px/1.4 system-ui;margin:0}
+#cdLive #cdTechnique li::before{grid-column:1;grid-row:1/3;font-size:18px;line-height:1.4;position:static}
+#cdLive #cdTechnique li b{grid-column:2;margin:0}
+#cdLive #cdTechnique .cdEase button{padding:7px;min-height:44px}
+#cdLive:has(#cdTechnique[open]){justify-content:flex-start;gap:9px}
+#cdLive:has(#cdTechnique[open]) .cdControls{margin-top:auto}
+#cdTechnique li,#cdTechnique .cdEase{margin:8px 0;font:500 15px/1.45 system-ui}
+#cdTechnique b{display:block;margin-bottom:2px}
+#cdTechnique .cdEase{background:#132625;border-radius:9px;padding:12px}
+#cdTechnique .cdEase b{color:#89e6c7}
+#cdLive:has(#cdTechnique[open]) .cdNext{display:none}
+#cdLive:has(#cdTechnique[open]) .cdControls{position:sticky;bottom:0;background:#101013;padding:8px 0}
+#cdLive:has(#cdTechnique[open]) .cdStage{display:none}
+@media(max-width:620px) and (min-height:736px){
+ #cdLive:has(#cdTechnique) video{height:19dvh}
+ #cdLive:has(#cdTechnique) .cdDial{width:min(21dvh,48vw)}
+}
+.cdSafety{font-size:13px;color:#ffb6a9;text-align:center;line-height:1.25;margin-bottom:4px}
+@media(max-width:620px) and (min-height:736px){#cdLive{gap:clamp(7px,1.2dvh,14px)}}
+.cdPair{display:flex;gap:10px}
+.cdPair button{flex:1;line-height:1.15}
+.cdPair+.cdPair button{background:transparent;border:0;font-size:14px;color:#ccc}
+#cdLow{color:#ff9079}
+#cdPause{flex:1.65;min-height:56px}
+@media(max-width:620px){
+.cdRow{grid-template-columns:18px 58px 1fr;gap:3px 8px;font-size:14px}
+.cdRow i,.cdRow img{grid-row:1/3}
+.cdRow bdi{grid-column:3;font-size:12px}
+.cdSummary{padding:8px 12px 12px}.cdNumbers{gap:5px}.cdNumbers span{font-size:12px}
+#cdLive{padding-inline:14px;gap:clamp(8px,1.6dvh,16px)}
+.cdStage{flex-direction:column-reverse;gap:10px}
+#cdLive video{width:auto;max-width:100%;height:clamp(110px,22dvh,205px)}
+.cdDial{width:min(23dvh,52vw)}
+.cdNext{padding:8px;gap:9px;font-size:14px}
+#cdLive p{font-size:14px}
+}
+@media(max-height:735px) and (max-width:620px){
+.cdStage{flex-direction:row;gap:3%}.cdDial{width:42%}
+#cdLive video{height:auto;width:55%}
+}
+@media(max-height:490px) and (orientation:landscape){
+#cdLive{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:6px 14px}
+.cdTop,#cdProgress{grid-column:1/-1}
+#cdLive p{font-size:12px}#cdLive h3{font-size:22px}.cdNext{font-size:13px}
+}
+
+/* The directory shortcut and standalone builder share the movement palette. */
+#top .mvMain .cdEntry {
+  margin:0 0 16px;
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:16px;
+  gap:12px;
+  padding:8px 12px;
+}
+#top .mvMain .cdEntry img {width:min(26%,88px);border-radius:8px}
+#top .mvMain .cdEntry strong {font:var(--button-md);letter-spacing:-.02em;text-transform:none}
+#top .mvMain .cdEntry small {font:var(--caption-3);color:var(--lib-quiet)}
+#top .mvMain .cdEntry b {font:var(--heading-6);color:var(--lib-accent)}
+#top .mvMain .cdEntry:hover {background:#272727}
+#top .mvMain .cdBox {
+  margin:0;
+  padding:24px;
+  border:1px solid var(--line);
+  border-radius:16px;
+  background:var(--surface);
+}
+#top .mvMain :is(.cdBox,.cdSafe) {font:var(--body-5)}
+#top .mvMain #cdForm:not([hidden]) {display:flex;flex-direction:column;gap:12px;margin:0}
+#top .mvMain .cdFields {gap:16px}
+#top .mvMain #cdForm label {font:var(--button-sm)}
+#top .mvMain #cdForm .cdTick {min-height:44px;margin:0}
+#top .mvMain .cdTick input {margin:0;accent-color:var(--red)}
+#top .mvMain .cdWeight {display:grid;grid-template-columns:minmax(0,1fr) 72px;gap:8px}
+#top .mvMain #cdForm :is(input:not([type=checkbox]),select) {
+  height:48px;
+  margin:0;
+  border-radius:12px;
+  background:var(--night);
+  border-color:#414141;
+  font:var(--body-2);
+  padding:8px 12px;
+}
+#top .mvMain #cdForm select:disabled {color:var(--lib-quiet)}
+#top .mvMain .cdBox button {border-radius:12px;min-height:48px;font:var(--button-sm)}
+#top .mvMain .cdBox button.cdHot {background:var(--red);color:#000;border:none;font:var(--button-md);margin:0}
+#top .mvMain .cdBox button.cdHot:hover {background:#ff7666}
+#top .mvMain .cdBox small,#top .mvMain .cdSafe + small {font:var(--body-5);color:var(--lib-quiet)}
+#top .mvMain .cdSafe + small {display:block;margin-top:12px}
+#top .mvMain .cdSafe {margin-block:24px 0;color:#fafafa}
+#top .mvMain :is(.cdSafe + small a,#cdGoal summary) {color:var(--lib-accent);font:var(--button-sm)}
+#top .mvMain #cdForm p {margin:0;font:var(--body-5);color:#e1e1e1}
+#top .mvMain #cdGoal summary {min-height:44px}
+#top .mvMain #cdGoal small {margin-top:8px}
+#top .mvMain .cdSummary {background:var(--night);border:1px solid var(--line);border-radius:12px}
+#top .mvMain .cdNumbers strong {font:var(--heading-2);font-variant-numeric:tabular-nums}
+#top .mvMain .cdNumbers span {background:var(--surface);font:var(--caption-3)}
+#top .mvMain .cdRow {font:var(--button-sm)}
+#top .mvMain .cdRow bdi {font-variant-numeric:tabular-nums}
+#top .mvMain .cdRow:hover {color:var(--lib-accent)}
+#top .mvMain .cdScreen {background:var(--night)}
+#top .mvMain #cdTime {font-weight:700;font-size:25cqw}
+#top .mvMain .cdNext {background:var(--surface);border-color:var(--line)}
+#top .mvMain .cdNext > bdi {font:var(--heading-6)}
+#top .mvMain #cdLive h3 {font:var(--heading-5);text-transform:none}
+#top .mvMain #cdLive:has(#cdTechnique[open]) .cdControls {background:var(--night)}
+#top .mvMain .cdPair + .cdPair button {font:var(--button-sm)}
+#top .mvMain #cdPause {min-height:56px}
+@media(min-width:960px) {
+  #top .mvMain:has(> .cdBox) {
+    display:grid;
+    grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+    column-gap:48px;
+    grid-template-rows:repeat(5,auto) 1fr;
+    align-items:start;
+  }
+  #top .mvMain:has(> .cdBox) > :is(.mvTrail,.mvRelated,.mvActions) {grid-column:1/-1}
+  #top .mvMain:has(> .cdBox) > :is(.mvIntro,h1,.cdSafe,small) {grid-column:1}
+  #top .mvMain:has(> .cdBox) > .cdSafe {border-top:1px solid var(--line);padding-top:24px;margin:0}
+  #top .mvMain:has(> .cdBox) > .cdBox {grid-area:2/2/7/3;margin-top:12px}
+  #top .mvMain:has(> .cdBox) > .mvRelated {grid-row:7}
+}
+@media(min-width:960px) and (max-width:1100px) {
+  #top .mvMain .cdEntry img {width:22%}
+  #top .mvMain .cdEntry {gap:8px}
+}
+@media(max-width:620px) {
+  #top .mvMain .cdBox {padding:16px}
+  #top .mvMain .cdFields {grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  #top .mvMain #cdForm :is(input:not([type=checkbox]),select) {padding-inline:8px}
+  #top .mvMain .cdWeight {grid-template-columns:minmax(0,1fr) 60px;gap:4px}
+  #top .mvMain .cdNumbers strong {font:var(--heading-3)}
+  #top .mvMain .cdRow bdi {font:var(--caption-3)}
+  #top .mvMain :is(.cdBox small,.cdSafe + small) {font:var(--caption-3)}
+}
+@media(max-width:374px) {
+  #top .mvMain .cdFields {grid-template-columns:minmax(0,1fr)}
+}

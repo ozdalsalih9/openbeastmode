@@ -1,0 +1,122 @@
+{
+  "en": {
+    "title": "Push-Up Challenge & Camera Rep Counter",
+    "desc": "Challenge a friend to push-ups, squats or sit-ups. Your camera counts reps in 30, 60 or 90 seconds, or race to 10–100 reps.",
+    "count": "How does the camera count push-ups?",
+    "opponent": "What if nobody is online?"
+  },
+  "tr": {
+    "title": "Şınav Kapışması ve Kameralı Tekrar Sayacı",
+    "desc": "Arkadaşınla şınav, squat veya mekik yarışına katıl. Kamera tekrarlarını saysın. 30, 60 veya 90 saniyede yarış ya da 10–100 tekrar hedefi seç.",
+    "count": "Kamera şınavları nasıl sayıyor?",
+    "opponent": "Rakip bulunamazsa ne olur?"
+  },
+  "es": {
+    "title": "Reto de flexiones y contador con cámara",
+    "desc": "Compite en flexiones, sentadillas o abdominales. La cámara cuenta las repeticiones. Elige 30, 60 o 90 segundos o una meta de 10 a 100.",
+    "count": "¿Cómo cuenta las flexiones la cámara?",
+    "opponent": "¿Y si no encuentro rival?"
+  },
+  "pt": {
+    "title": "Desafio de flexões com contador por câmera",
+    "desc": "Dispute flexões, agachamentos ou abdominais com um amigo. A câmera conta as repetições em 30, 60 ou 90 segundos ou até a meta de 10 a 100.",
+    "count": "Como a câmera conta as flexões?",
+    "opponent": "E se não houver adversário?"
+  },
+  "fr": {
+    "title": "Défi pompes et compteur par caméra",
+    "desc": "Défie un ami aux pompes, squats ou abdos. La caméra compte les répétitions en 30, 60 ou 90 secondes ou jusqu’à un objectif de 10 à 100.",
+    "count": "Comment la caméra compte-t-elle les pompes ?",
+    "opponent": "Et si personne n’est disponible ?"
+  },
+  "de": {
+    "title": "Liegestütz-Challenge mit Kamerazähler",
+    "desc": "Tritt bei Liegestützen, Kniebeugen oder Sit-ups an. Die Kamera zählt mit. Wähle 30, 60 oder 90 Sekunden oder ein Ziel von 10 bis 100 Wiederholungen.",
+    "count": "Wie zählt die Kamera Liegestütze?",
+    "opponent": "Was passiert ohne Gegner?"
+  },
+  "it": {
+    "title": "Sfida di piegamenti con conteggio video",
+    "desc": "Sfida un amico in piegamenti, squat o addominali. La fotocamera conta le ripetizioni in 30, 60 o 90 secondi o fino al traguardo da 10 a 100.",
+    "count": "Come vengono contati i piegamenti?",
+    "opponent": "E se non trovo un avversario?"
+  },
+  "nl": {
+    "title": "Push-up challenge met camerateller",
+    "desc": "Daag een vriend uit voor push-ups, squats of sit-ups. Je camera telt mee. Kies 30, 60 of 90 seconden of een doel van 10 tot 100 herhalingen.",
+    "count": "Hoe telt de camera push-ups?",
+    "opponent": "Wat als ik geen tegenstander vind?"
+  },
+  "pl": {
+    "title": "Wyzwanie pompek i licznik z kamerą",
+    "desc": "Rywalizuj w pompkach, przysiadach lub brzuszkach. Kamera liczy powtórzenia. Wybierz 30, 60 lub 90 sekund albo cel od 10 do 100 powtórzeń.",
+    "count": "Jak kamera liczy pompki?",
+    "opponent": "Co jeśli nie znajdę rywala?"
+  },
+  "ro": {
+    "title": "Concurs de flotări cu numărare prin cameră",
+    "desc": "Întrece-te la flotări, genuflexiuni sau abdomene. Camera numără repetările. Alege 30, 60 sau 90 de secunde ori o țintă între 10 și 100.",
+    "count": "Cum numără camera flotările?",
+    "opponent": "Ce se întâmplă dacă nu găsesc adversar?"
+  },
+  "ru": {
+    "title": "Соревнование по отжиманиям со счётчиком",
+    "desc": "Соревнуйтесь в отжиманиях, приседаниях и подъёмах корпуса. Камера считает повторы. Выберите 30, 60 или 90 секунд либо цель от 10 до 100 повторов.",
+    "count": "Как камера считает отжимания?",
+    "opponent": "Что если соперник не найдётся?"
+  },
+  "uk": {
+    "title": "Змагання з віджимань із лічильником",
+    "desc": "Змагайся у віджиманнях, присіданнях або підйомах тулуба. Камера рахує повтори. Обери 30, 60 чи 90 секунд або ціль від 10 до 100 повторів.",
+    "count": "Як камера рахує віджимання?",
+    "opponent": "Що буде, якщо суперника немає?"
+  },
+  "ar": {
+    "title": "تحدي الضغط وعدّ التكرارات بالكاميرا",
+    "desc": "تحدَّ صديقك في الضغط أو القرفصاء أو تمارين البطن. تعدّ الكاميرا التكرارات خلال 30 أو 60 أو 90 ثانية أو حتى بلوغ هدف من 10 إلى 100 تكرار.",
+    "count": "كيف تحسب الكاميرا تمارين الضغط؟",
+    "opponent": "ماذا لو لم أجد منافسًا؟"
+  },
+  "fa": {
+    "title": "چالش شنا با شمارش تکرار از طریق دوربین",
+    "desc": "با دوستت در شنا، اسکوات یا درازنشست رقابت کن. دوربین تکرارها را می‌شمارد. ۳۰، ۶۰ یا ۹۰ ثانیه یا هدف ۱۰ تا ۱۰۰ تکرار را انتخاب کن.",
+    "count": "دوربین چگونه شنا را می‌شمارد؟",
+    "opponent": "اگر حریفی پیدا نشود چه می‌شود؟"
+  },
+  "hi": {
+    "title": "पुश-अप चैलेंज और कैमरा रेप काउंटर",
+    "desc": "दोस्त के साथ पुश-अप, स्क्वाट या सिट-अप मुकाबला करें। कैमरा रेप गिनेगा। 30, 60 या 90 सेकंड या 10 से 100 रेप का लक्ष्य चुनें।",
+    "count": "कैमरा पुश-अप कैसे गिनता है?",
+    "opponent": "प्रतिद्वंद्वी न मिले तो क्या होगा?"
+  },
+  "id": {
+    "title": "Tantangan push-up dengan penghitung kamera",
+    "desc": "Ajak teman adu push-up, squat atau sit-up. Kamera menghitung repetisi selama 30, 60 atau 90 detik atau sampai target 5 hingga 100 repetisi.",
+    "count": "Bagaimana kamera menghitung push-up?",
+    "opponent": "Bagaimana jika tidak ada lawan?"
+  },
+  "vi": {
+    "title": "Thi chống đẩy và đếm số lần bằng camera",
+    "desc": "Thi chống đẩy, squat hoặc gập bụng với bạn bè. Camera đếm số lần trong 30, 60 hoặc 90 giây hoặc đến mục tiêu từ 10 đến 100 lần.",
+    "count": "Camera đếm số lần chống đẩy thế nào?",
+    "opponent": "Nếu không tìm được đối thủ thì sao?"
+  },
+  "zh": {
+    "title": "俯卧撑挑战与摄像头自动计数",
+    "desc": "和朋友比拼俯卧撑、深蹲或仰卧起坐。摄像头自动计数，可选择30、60或90秒限时赛，或从10到100次的目标中选择。",
+    "count": "摄像头如何计算俯卧撑次数？",
+    "opponent": "找不到对手怎么办？"
+  },
+  "ja": {
+    "title": "腕立て伏せ対戦・カメラで自動カウント",
+    "desc": "友達と腕立て伏せ・スクワット・腹筋で対戦。カメラが回数を自動計測します。30秒、60秒、90秒の時間制か、10～100回の目標回数を選べます。",
+    "count": "腕立て伏せの回数はどう測りますか？",
+    "opponent": "対戦相手がいない場合は？"
+  },
+  "ko": {
+    "title": "팔굽혀펴기 대결과 카메라 자동 카운터",
+    "desc": "친구와 팔굽혀펴기, 스쿼트, 윗몸일으키기로 대결하세요. 카메라가 횟수를 셉니다. 30초, 60초, 90초 또는 10~100회 목표를 선택하세요.",
+    "count": "카메라는 팔굽혀펴기를 어떻게 세나요?",
+    "opponent": "상대가 없으면 어떻게 되나요?"
+  }
+}

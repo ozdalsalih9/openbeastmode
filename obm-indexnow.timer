@@ -1,0 +1,9 @@
+[Unit]
+Description=Check Open Beast Mode sitemap changes every 15 minutes
+[Timer]
+OnCalendar=*:0/15
+RandomizedDelaySec=30
+Persistent=true
+Unit=obm-indexnow.service
+[Install]
+WantedBy=timers.target

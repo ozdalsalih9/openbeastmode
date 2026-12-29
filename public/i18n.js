@@ -47,27 +47,41 @@ const searchLang = document.querySelector("#languageSearch"),
   langStatus = document.querySelector("#localeStatus");
 const localeKey = "obm.language";
 const options = Array.from(langList.querySelectorAll("a[data-lang]"));
+// Local preferences only. Never request coordinates or send an IP to a lookup service.
 function suggestLanguage() {
-  if (location.pathname !== "/") return;
-  let preferred;
+  if (location.pathname !== "/" || location.hash || window.top !== window) return;
+  if (new URLSearchParams(location.search).has("lang")) return;
   try {
-    preferred = localStorage.getItem(localeKey);
+    if (document.referrer && new URL(document.referrer).origin === location.origin) return;
+    if (performance.getEntriesByType("navigation")[0]?.type === "back_forward") return;
   } catch {}
-  const codes = preferred ? [preferred] : navigator.languages || [];
-  for (const code of codes) {
-    const base = code.toLowerCase().split("-")[0];
-    if (base === locale) break;
-    const match = options.find((a) => a.dataset.lang === base);
-    if (match) {
-      const hint = document.querySelector("#preferred");
-      hint.textContent = match.querySelector("strong").textContent;
-      hint.href = match.href;
-      hint.lang = base;
-      hint.hidden = false;
-      hint.onclick = () => savePreference(base);
-      break;
-    }
+  let preferred;
+  try { preferred = localStorage.getItem(localeKey); } catch {}
+  const supported = code => options.find(a => a.dataset.lang === code);
+  const langs = navigator.languages?.length ? navigator.languages : [navigator.language || "en"];
+  const region = {
+    TR:"tr",DE:"de",AT:"de",IT:"it",FR:"fr",PL:"pl",NL:"nl",RO:"ro",
+    PT:"pt",BR:"pt",ES:"es",AR:"es",MX:"es",CL:"es",CO:"es",UA:"uk",RU:"ru",
+    IR:"fa",EG:"ar",SA:"ar",JP:"ja",KR:"ko",CN:"zh",TW:"zh",ID:"id",VN:"vi"
+  };
+  const zone = {
+    "Europe/Istanbul":"tr","Europe/Berlin":"de","Europe/Paris":"fr",
+    "America/Sao_Paulo":"pt","Europe/Madrid":"es","Asia/Tokyo":"ja",
+    "Asia/Seoul":"ko","Asia/Shanghai":"zh","Europe/Rome":"it","Asia/Tehran":"fa",
+    "Europe/Warsaw":"pl","Europe/Amsterdam":"nl","Asia/Jakarta":"id",
+    "Asia/Ho_Chi_Minh":"vi","Europe/Bucharest":"ro","Europe/Kyiv":"uk","Europe/Kiev":"uk"
+  };
+  const codes=langs.map(code=>code.toLowerCase().split("-")[0]);
+  let target = supported(preferred) || codes.map(supported).find(Boolean);
+  if (!target) {
+    const country=langs[0].split("-").slice(1).find(part=>part.length===2);
+    target=supported(region[country?.toUpperCase()]) || supported(zone[Intl.DateTimeFormat().resolvedOptions().timeZone]);
   }
+  if (!target || target.dataset.lang===locale) return;
+  const dest = new URL(target.href);
+  if(dest.origin!==location.origin || dest.pathname!=="/"+target.dataset.lang+"/")return;
+  dest.search=location.search;
+  location.replace(dest.href);
 }
 function savePreference(code) {
   try {

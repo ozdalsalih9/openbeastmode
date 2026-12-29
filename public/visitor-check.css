@@ -1,0 +1,14 @@
+#obm-check{box-sizing:border-box;width:min(390px,calc(100vw - 32px));max-height:90dvh;overflow:auto;margin:auto;padding:0;background:#151517;color:#fff;border:1px solid #3b3b40;border-radius:22px;font:500 16px/1.5 system-ui,sans-serif;text-align:start;box-shadow:0 16px 75px #000a}
+#obm-check::backdrop{background:#000b}
+#obm-check form{padding:clamp(16px,5vw,26px);display:block;margin:0}
+#obm-check form>div,#obm-check label{display:flex;justify-content:space-between;align-items:center;gap:10px}
+#obm-check h2{font:750 26px/1.18 system-ui,sans-serif;text-transform:none;letter-spacing:-.03em;margin:18px 0 8px;transform:none}
+#obm-check p,#obm-check output{font:500 15px/1.5 system-ui,sans-serif;color:#c2c2ca;margin:0}
+#obm-check label{margin:22px 0 8px;padding:12px 14px;background:#252529;border-radius:14px;font:700 clamp(20px,6vw,26px)/1.2 system-ui,sans-serif;white-space:nowrap}
+#obm-check input{box-sizing:border-box;width:74px;min-width:0;height:50px;background:#0e0e10;border:1px solid #55555c;color:#fff;border-radius:10px;text-align:center;font:inherit;padding:0}
+#obm-check button{padding:0;display:grid;place-items:center;min-height:44px;cursor:pointer;font:700 16px/1.3 system-ui,sans-serif;border:none;text-transform:none;border-radius:12px;letter-spacing:0;transform:none}
+#obm-check button[type=button]{width:44px;background:#27272b;color:#eee;font-size:25px}
+#obm-check button[type=submit]{width:100%;margin-top:16px;min-height:50px;background:#ff5746;color:#130705}
+#obm-check button:disabled{opacity:.65}
+#obm-check output{color:#ff9c8f}
+#obm-check :focus-visible{outline:2px solid #ff8b7c;outline-offset:2px}

@@ -1,0 +1,78 @@
+{
+  "labels": [
+    "Exercises by muscle group",
+    "How to choose",
+    "Common mistake",
+    "Try this instead",
+    "Your first session",
+    "Exercise alternatives",
+    "More exercises",
+    "Technique checklist",
+    "View exercises",
+    "Muscle guides",
+    "Start with these movements",
+    "Compare variations",
+    "What to watch for",
+    "How to progress"
+  ],
+  "chest": [
+    "Chest exercises for home and gym",
+    "A push-up and a bench press both move the upper arm across the chest. A chest fly keeps the elbow angle more constant. Choose a press first if you want one exercise that also trains the triceps.",
+    "If your hips drop before your chest on a push-up, move your hands to a higher stable surface. A wide grip is optional. Keep the elbows at a comfortable angle.",
+    "Start with one press you can control from the first rep to the last. Lower the support on an incline push-up or add a small amount of weight to a press when the same range feels easy."
+  ],
+  "back": [
+    "Back exercises for lats and upper back",
+    "A row pulls toward the ribs. A pulldown starts overhead. A prone raise trains shoulder blade control with little load. Match your choice to the direction of pull and the equipment available.",
+    "Rocking back turns a cable row into a trunk movement. Reduce the load and finish when the elbow reaches your side. Keep your neck long during prone raises.",
+    "Practice one steady row. With a secure bar or cable station you can add a vertical pull. Compare repetitions at the same torso angle before increasing resistance."
+  ],
+  "shoulders": [
+    "Shoulder exercises for the front, side and rear delts",
+    "Pressing overhead also involves your triceps. A lateral raise lifts the arm to the side. A reverse fly moves it away from the chest to train the rear shoulder.",
+    "If your torso swings during a raise, use less weight. Lift only through a comfortable range and avoid turning the last few centimetres into a shrug.",
+    "Choose a raise that complements the pressing in your routine. First improve the control of the lowering phase, then increase weight in small steps."
+  ],
+  "biceps": [
+    "Biceps exercises with dumbbells, cables or bodyweight",
+    "With palms up, the biceps help bend the elbow and turn the forearm. In a hammer curl the palms face each other. A cable changes the direction of resistance.",
+    "If the elbow travels forward to finish a curl, reduce the resistance. Keep your wrists in line with your forearms and let each repetition start without a swing.",
+    "Pick one grip and track it separately. When training one arm at a time, start with the less steady side and match its controlled repetitions."
+  ],
+  "triceps": [
+    "Triceps exercises for stronger presses",
+    "The triceps straighten the elbow. Overhead extensions start with the upper arm raised. Pushdowns keep the upper arm by the ribs. Close-grip presses also involve the chest.",
+    "A moving upper arm can hide lost elbow range during an extension. Choose a position where you can bend and straighten the elbow smoothly without arching.",
+    "If you already press often, start with one extension variation. Track whether you can return to the same starting angle before adding resistance."
+  ],
+  "core": [
+    "Abdominal exercises and core stability",
+    "Crunches curl the upper trunk. A reverse crunch curls the pelvis. Dead bugs and planks challenge you to hold the trunk steady while your limbs move or support you.",
+    "Pulling on the head can make a crunch uncomfortable. Reach forward instead. In a dead bug, shorten the reach if your lower back starts to lift.",
+    "Choose a controlled curl or a stability exercise according to your goal. For holds, record time with steady breathing. For moving exercises, record controlled repetitions."
+  ],
+  "hips": [
+    "Glute exercises for hip extension and stability",
+    "Bridges and hip thrusts extend the hips. Side leg raises and clamshells train the muscles that help keep the pelvis level. Choose a movement from each direction for variety.",
+    "If a bridge finishes with a large arch in the lower back, stop the lift earlier. Keep your ribs down and press evenly through the planted foot.",
+    "Master the two-foot bridge before moving to an uneven stance. When you can keep the pelvis level, try a single-leg version or add a light load."
+  ],
+  "quad": [
+    "Quadriceps exercises for stronger legs",
+    "Squats and lunges train the front of the thigh as the knee straightens. A seated knee extension isolates that action with the hip supported.",
+    "Rising onto the toes can make a squat unsteady. Try a shorter depth or a higher chair. Let your knees follow the direction of your feet.",
+    "Start with a controlled chair squat. Progress to a free squat or split stance once you can touch down softly and stand without rocking."
+  ],
+  "ham": [
+    "Hamstring exercises for hip hinges and leg curls",
+    "The hamstrings help bend the knee and extend the hip. A Romanian deadlift trains a hip hinge, while a leg curl moves the lower leg toward the back of the thigh.",
+    "Chasing the floor with a weight can round the back during a hinge. Push the hips back and stop when the pelvis can no longer move without the back changing shape.",
+    "Practice an unloaded hinge first. Add a curl for knee flexion. Keep the range consistent so you can distinguish better control from a shorter repetition."
+  ],
+  "calf": [
+    "Calf exercises with straight or bent knees",
+    "A standing calf raise with nearly straight knees trains both main calf muscles. Bending the knees places relatively more emphasis on the deeper soleus muscle.",
+    "Bouncing at the bottom makes it hard to control the ankle. Keep the base of the big toe in contact with the floor and lower both heels evenly.",
+    "Start on level ground with a stable support. Use a brief pause at the top. Move to one leg only when you can keep the same height without rolling the ankle."
+  ]
+}

@@ -1,0 +1,843 @@
+/* The planner and player share one native dialog. Leave the document,
+   secondary dialogs and the printable workout sheet independent. */
+@media screen {
+  dialog[aria-labelledby="title"] {
+    --surface: #19191c;
+    --edge: #ffffff20;
+    --glow: #ff382d;
+    --accent: #ff7768;
+    --inset: clamp(16px, 4.6vw, 32px);
+    color: #f8f5ef;
+    background: #0e0e10;
+    scrollbar-color: #4a4849 #121214;
+    scrollbar-width: thin;
+    scroll-padding-block: 66px 94px;
+  }
+  dialog[aria-labelledby="title"]:not(.trainingLive) {
+    border: 1px solid var(--edge);
+    border-radius: 16px;
+    box-shadow: 0 30px 100px #000a;
+    max-height: 94dvh;
+  }
+  dialog[aria-labelledby="title"]::backdrop {
+    background: #050508c9;
+    backdrop-filter: blur(10px);
+  }
+  :root dialog[aria-labelledby="title"] #close {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    top: max(12px, env(safe-area-inset-top));
+    margin-block-start: max(12px, env(safe-area-inset-top));
+    margin-inline-start: -56px;
+    border-radius: 50%;
+    border: 1px solid #ffffff35;
+    background: #141417f0;
+    box-shadow: 0 4px 14px #0004;
+  }
+  :root dialog.trainingLive #close {
+    display: none;
+  }
+  dialog:not(.trainingLive) #content {
+    padding: 0 var(--inset) max(22px, env(safe-area-inset-bottom));
+    overflow-wrap: anywhere;
+  }
+  #content :is(button, summary, .choices label) {
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+  }
+  #content :is(button, summary, input, select):focus-visible,
+  dialog[aria-labelledby="title"] #close:focus-visible {
+    outline: 2px solid #ffb69e;
+    outline-offset: 2px;
+  }
+
+  /* The two locations share a photo sprite. Crop each half at its natural
+     aspect ratio, including when a long translation makes a tile taller. */
+  body#top #training .grid .place {
+    padding: 24px;
+    min-height: 208px;
+    gap: 4px;
+    border-radius: 16px;
+    border: 1px solid #393939;
+    text-align: start;
+    transition: border-color .3s var(--ease);
+  }
+  body#top #training .grid .place::before,
+  #content .mast::after {
+    inset: 0 0 auto;
+    height: 200%;
+    background: url(/locations.webp) center top / cover no-repeat;
+    mask-image: none;
+    transition: transform .5s var(--ease);
+    transform-origin: center 25%;
+  }
+  body#top #training .grid .gym::before,
+  #content .mast[data-place="Gym"]::after {
+    inset: auto 0 0;
+    background-position: center bottom;
+    transform-origin: center 75%;
+  }
+  body#top #training .grid .place::after {
+    background: #0008;
+  }
+  body#top #training .grid .place i {
+    margin-bottom: auto;
+  }
+  body#top #training .grid .place > img {
+    inset: 24px 24px auto auto;
+    transform: none;
+    transition: transform .5s var(--ease);
+  }
+  body#top #training .grid .place:dir(rtl) > img {
+    inset: 24px auto auto 24px;
+  }
+  body#top #training .grid .place strong {
+    font: var(--heading-4, 600 30px/36px var(--ui));
+    letter-spacing: -.025em;
+  }
+
+  dialog[aria-labelledby="title"]:not(.trainingLive) {
+    --glow: #ff4537;
+    --surface: #181818;
+    --edge: #383838;
+    --accent: #ff8c80;
+    --inset: 32px;
+    --muted: #bdbdbd;
+    --base: #101010;
+    --field: #1f1f1f;
+    --paper: #f8f7f4;
+    color: var(--paper);
+    background: var(--base);
+    font: var(--body-5);
+    box-shadow: none;
+  }
+  #content .mast {
+    display: flex;
+    flex-direction: column;
+    justify-content: end;
+    gap: 8px;
+    padding: max(24px, env(safe-area-inset-top)) var(--inset) 24px;
+    margin: 0 calc(-1 * var(--inset)) 24px;
+    min-height: 144px;
+    background: #080808;
+    border: 0;
+    overflow: hidden;
+  }
+  #content .mast::after {
+    opacity: .45;
+  }
+  #content .mast .eyebrow {
+    gap: 8px;
+    padding-inline-end: 48px;
+    font: var(--button-sm);
+    color: var(--paper);
+    text-wrap: balance;
+    font-variant-numeric: tabular-nums;
+  }
+  #content .mast .mark {
+    width: 24px;
+  }
+  #content .mast #title {
+    font: var(--heading-3);
+    letter-spacing: -.03em;
+    margin: 0;
+    text-wrap: balance;
+  }
+  #content .meter {
+    position: relative;
+    margin: -24px calc(-1 * var(--inset)) 24px;
+    gap: 4px;
+  }
+  #content :is(.meter, .bars) i {
+    height: 4px;
+    border-radius: 2px;
+    transform: none;
+    background: #3d3d3d;
+  }
+  #content :is(.meter, .bars) .hot {
+    background: var(--glow);
+  }
+  #content .bars .now {
+    background: var(--paper);
+  }
+
+  /* Builder */
+  #content .wizard {
+    gap: 24px;
+  }
+  #content .wizard :is(label, legend, .ticket b) {
+    max-width: 100%;
+    padding: 0;
+    color: var(--paper);
+    font: var(--button-md);
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  #content .wizard .numbers > :is(label,div), #content .lift {
+    padding: 16px;
+    border-radius: 16px;
+    background: var(--surface);
+    border: 1px solid var(--edge);
+    transition: border-color .3s var(--ease);
+  }
+  #content .wizard .numbers > :is(label,div) {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  #content .wizard .numbers > label {
+    padding-block-start: 24px;
+  }
+  #content .wizard .numbers > :focus-within {
+    border-color: var(--glow);
+  }
+  #content .numbers input {
+    margin: 0;
+    font: var(--heading-2, 600 48px/56px var(--ui));
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -.025em;
+    width: 100%;
+    border-radius: 8px;
+    color: var(--paper);
+  }
+  #content .numbers input::placeholder {
+    color: #949494;
+  }
+  #content .massTop {
+    flex-wrap: wrap;
+  }
+  #content .massTop select {
+    width: 60px;
+    min-height: 40px;
+    padding: 4px 8px;
+    border: 1px solid #494949;
+    background: var(--base);
+    color: var(--paper);
+    border-radius: 12px;
+    font: var(--button-sm);
+  }
+  #content :is(.wizard, #result) :is(input:not([type=radio], [type=range]), select):not(.numbers *) {
+    min-height: 48px;
+    font: var(--body-2);
+    background: var(--surface);
+    border: 1px solid #494949;
+    border-radius: 12px;
+  }
+  #content .wizard .choices {
+    gap: 8px;
+    margin-top: 12px;
+  }
+  #content .wizard .choices label {
+    min-width: 0;
+  }
+  #content .wizard .choices span {
+    min-height: 52px;
+    padding: 12px 8px;
+    font: var(--button-md);
+    color: #d7d7d7;
+    border-radius: 12px;
+    border: 1px solid var(--edge);
+    background: var(--surface);
+    text-wrap: balance;
+    text-transform: none;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+    transition: background-color .3s var(--ease), border-color .3s var(--ease), color .3s var(--ease);
+  }
+  #content .wizard .tiles span {
+    text-align: start;
+    justify-content: flex-start;
+    padding: 16px;
+    padding-inline-end: 40px;
+  }
+  #content .wizard .tiles span::before {
+    content: "";
+    width: 16px;
+    height: 16px;
+    position: absolute;
+    inset-inline-end: 16px;
+    top: 20px;
+    border-radius: 50%;
+    border: 1px solid #757575;
+    pointer-events: none;
+  }
+  #content .wizard .tiles small {
+    color: var(--muted);
+    margin: 4px 0 0;
+    margin-inline-end: -24px;
+    font: var(--body-5);
+  }
+  #content .wizard .choices input:checked + span,
+  #content #intensityChoice input[value="hardcore"]:checked + span {
+    background: #2a1b19;
+    color: var(--paper);
+    border-color: var(--glow);
+    box-shadow: none;
+  }
+  #content .wizard .tiles input:checked + span::before {
+    border-color: var(--glow);
+    background: var(--glow);
+    box-shadow: inset 0 0 0 3px #2a1b19;
+  }
+  #content .wizard .choices input:focus-visible + span {
+    outline: 2px solid var(--paper);
+    outline-offset: 2px;
+  }
+  #content #intensityChoice input[value="hardcore"] + span::before {
+    flex-shrink: 0;
+  }
+  #content :is(.wizard, #result) .hint {
+    margin: 0;
+    padding: 0;
+    color: var(--muted);
+    font: var(--body-5);
+    background: none;
+    border: none;
+  }
+  #content .wizard .hint:empty {
+    display: none;
+  }
+  #content .wizard #intensityNote {
+    margin-top: 8px;
+  }
+  #content .wizard .lockNote {
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--muted);
+    font: var(--body-5);
+  }
+  #content .lockNote::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    flex: none;
+    background: currentColor;
+    mask: url(/shield-check.svg) center / contain no-repeat;
+  }
+  #content .wizard .lockNote:not(:first-child) {
+    padding-top: 16px;
+    border-top: 1px solid var(--edge);
+  }
+  #content #weekView {
+    padding: 0;
+    background: none;
+    border: none;
+    grid-template-columns: repeat(7, minmax(0,1fr));
+    gap: 4px;
+    margin-top: -12px;
+  }
+  #content #weekView span {
+    padding: 12px 0;
+    border-radius: 8px;
+    transform: none;
+    font: var(--caption-3);
+    background: var(--field);
+    text-transform: none;
+    color: var(--muted);
+  }
+  #content #weekView .hot {
+    color: #110704;
+    background: var(--glow);
+  }
+  #content .wizard .ticket, #content .prioritySummary {
+    background: var(--surface);
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid var(--edge);
+  }
+  #content .lift button {
+    inset: auto;
+    inset-block-start: 16px;
+    inset-inline-end: 16px;
+    border-radius: 12px;
+    font-size: 24px;
+  }
+  #content .wizard :is(.lift,.startAt) label, #content #result .recordMove label {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+  }
+  #content .wizard .lift label {
+    font: var(--button-sm);
+  }
+  #content .wizard .controls {
+    display: grid;
+    grid-template-columns: minmax(0,.55fr) minmax(0,1fr);
+    position: sticky;
+    bottom: 0;
+    padding: 16px 0 max(16px, env(safe-area-inset-bottom));
+    margin-block-end: calc(-1 * max(22px, env(safe-area-inset-bottom)));
+    z-index: 2;
+    gap: 12px;
+    background: var(--base);
+    border-top: 1px solid var(--edge);
+  }
+  #content .wizard :is(.cta, .secondary),
+  #content #result :is(.cta, .secondary, .liveMain, .tools button),
+  #content #result #resetAI {
+    min-width: 0;
+    min-height: 48px;
+    max-width: 100%;
+    width: 100%;
+    padding: 12px;
+    gap: 8px;
+    border-radius: 12px;
+    font: var(--button-sm);
+    text-decoration: none;
+    text-transform: none;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+    border: 1px solid #424242;
+    background: var(--field);
+    color: var(--paper);
+    box-shadow: none;
+    transition: background-color .3s var(--ease), border-color .3s var(--ease);
+  }
+  #content .wizard .controls button, #content #result #startLive {
+    font: var(--button-md);
+    min-height: 56px;
+  }
+  #content :is(.wizard, #result) .cta img {
+    width: 20px;
+    flex: none;
+    filter: brightness(0);
+  }
+  #content .wizard .controls .cta, #content #result #startLive {
+    background: var(--glow);
+    border-color: var(--glow);
+    color: #100706;
+  }
+  #content :is(.wizard, #result) button:disabled:is(.cta,.secondary) {
+    background: var(--surface);
+    color: #aaa;
+    border-color: var(--edge);
+  }
+
+  /* Keep the upcoming workout, its log and its controls together. */
+  #content #result > * {
+    min-width: 0;
+  }
+  #content #result p {
+    font: var(--body-5);
+  }
+  #content #result .profile {
+    margin-bottom: 16px;
+    color: #d8d8d8;
+    font: var(--button-md);
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  #content #result :is(.tracker, .obmRecap) {
+    border: 1px solid var(--edge);
+    background: var(--surface);
+    border-radius: 16px;
+    padding: 24px;
+    margin: 0 0 16px;
+    overflow-wrap: anywhere;
+  }
+  #content #result .obmRecapHead strong {
+    font: var(--heading-6);
+    text-transform: none;
+  }
+  #content #result .recordMove label {
+    font: var(--button-sm);
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  #content #result .tracker > p {
+    margin: 16px 0;
+    color: var(--muted);
+  }
+  #content .tracker .planNext {
+    display: block;
+    font: var(--button-sm);
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+  #content .tracker .planName {
+    display: block;
+    font: var(--heading-4, 600 30px/36px var(--ui));
+    letter-spacing: -.025em;
+    text-wrap: balance;
+    color: var(--paper);
+  }
+  #content .tracker .planStats {
+    display: block;
+    margin: 4px 0 12px;
+    font: var(--button-sm);
+    color: #dedede;
+  }
+  #content #result .tracker .journal {
+    border-block: 1px solid var(--edge);
+    margin: 16px 0;
+  }
+  #content #result :is(.journal, .coach, #weekMap) > summary {
+    padding: 16px 0;
+    font: var(--button-sm);
+    min-height: 48px;
+    text-transform: none;
+    letter-spacing: 0;
+  }
+  #content #result .tools {
+    gap: 8px;
+    align-items: stretch;
+  }
+  #content #result .tools button {
+    flex: 1 1 108px;
+  }
+  #content #result #remove {
+    color: #ff9b92;
+  }
+  #content #result .planActions {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 8px;
+  }
+  #content #result :is(#planProgress, #weekMap, .coach) {
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    border-bottom: 1px solid var(--edge);
+    padding-inline: 0;
+    background: none;
+    color: var(--paper);
+  }
+  #content #result #planProgress span {
+    font: var(--button-md);
+    letter-spacing: 0;
+    text-transform: none;
+  }
+  #content #result .row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 8px 0 0;
+    gap: 8px;
+    align-items: stretch;
+  }
+  #content #result #print {
+    background: var(--paper);
+    color: #151515;
+    border: none;
+  }
+  #content #result .mbInline {
+    margin: 0;
+    border-radius: 12px;
+    font: var(--button-sm);
+  }
+  #content #result #status {
+    margin: 0;
+    color: var(--muted);
+  }
+  #content .prioritySummary {
+    margin: 16px 0;
+    overflow-wrap: anywhere;
+  }
+  #content .hardTag {
+    transform: none;
+    border-radius: 8px;
+    font: var(--button-sm);
+  }
+  #content #result .guidance {
+    margin: 0 0 16px;
+    border: 1px solid var(--edge);
+    background: var(--surface);
+    border-radius: 12px;
+    padding: 16px;
+  }
+  #content #result .planSchedule > p:has(+ .session) {
+    padding-inline-end: 48px;
+  }
+  #content #result .planSchedule h3 {
+    font: var(--heading-5);
+    letter-spacing: -.02em;
+  }
+  #content #result .session {
+    margin: 24px 0;
+    padding: 0;
+    scroll-margin-block-start: 8px;
+  }
+  #content #result .session h3 {
+    margin: 0;
+    gap: 12px;
+    transform: none;
+    padding: 16px 0 4px;
+    border-top: 1px solid #555;
+    color: var(--paper);
+    background: transparent;
+  }
+  #content #result .session h3 span {
+    font: var(--button-sm);
+    letter-spacing: 0;
+    color: #dedede;
+    text-transform: none;
+    text-align: end;
+    max-width: 42%;
+  }
+  #content #result .session.active h3 span {
+    color: var(--accent);
+  }
+  #content #result .session .duration {
+    font: var(--body-5);
+    color: var(--muted);
+    padding: 0 0 12px;
+  }
+  #content #result .session .movement {
+    border-color: var(--edge);
+  }
+  #content #result .session .movement > summary {
+    font: var(--button-sm);
+  }
+  #content .session .demoStill, #content .session .demo {
+    border-radius: 12px;
+  }
+  #content .session .priorityMove .demoStill {
+    border: none;
+    box-shadow: none;
+    outline-color: #ff6d60;
+  }
+  #content #result .session .movement > summary span {
+    color: var(--paper);
+    font: var(--button-md);
+    font-variant-numeric: tabular-nums;
+  }
+  #content #result .week {
+    margin: 0;
+    padding: 16px 0;
+    border-top: 1px solid var(--edge);
+  }
+  #content #result .week b {
+    color: var(--accent);
+    max-width: 32%;
+  }
+
+  #content .lvAlt {
+    min-height: 52px;
+    border-radius: 12px;
+    min-width: 0;
+    font: 750 15px/1.25 Inter, Arial, sans-serif;
+    text-transform: none;
+    letter-spacing: -.01em;
+    overflow-wrap: anywhere;
+    border: 1px solid #ffffff28;
+    background: #202024;
+    color: #f1eeec;
+  }
+  /* Live training, paused timer and completion */
+  dialog.trainingLive[aria-labelledby="title"] {
+    background: #0c0c0e;
+    --lvRed: #ff7769;
+  }
+  #content .lvHeading #title {
+    font-style: normal;
+    font-weight: 790;
+  }
+  #content .lvHeader bdi {
+    font-family: Barlow, Inter, Arial, sans-serif;
+    font-size: 21px;
+    font-variant-numeric: tabular-nums;
+  }
+  #content .lvTrack .lvAt {
+    background: #ff8074;
+  }
+  #content .lvTrack .lvHit {
+    background: #e9291f;
+  }
+  #content .lvStepper, #content .lvEffort button {
+    border-radius: 12px;
+  }
+  #content .lvStepper {
+    background: #19191d;
+  }
+  #content .lvStepper button {
+    background: #ffffff06;
+    border-radius: 11px;
+  }
+  #content .lvEffort [aria-pressed="true"] {
+    background: #361b1b;
+    color: #fff4ef;
+    box-shadow: inset 0 -2px var(--glow);
+  }
+  #content .lvMedia .movement .demo {
+    border-radius: 16px 16px 0 0;
+  }
+  #content .lvPrescription {
+    background: #211d1f;
+    border-radius: 0 0 16px 16px;
+  }
+  #content .lvPrescription > bdi {
+    color: #ff998a;
+  }
+  #content .lvDial {
+    border-radius: 50%;
+    background: radial-gradient(circle,#251213 0%,#1d1214 42%,#101013 69%);
+    box-shadow: 0 0 72px #ff382d0e;
+  }
+  #content #lvCountdown {
+    font-variant-numeric: tabular-nums;
+  }
+  #content #lvArc {
+    stroke: #ff493b;
+  }
+  #content .lvPreview, #content .lvStats {
+    border-radius: 15px;
+  }
+  #content .lvStats bdi {
+    color: #ff9a8d;
+  }
+  #content .lvCenter #title {
+    font-style: normal;
+  }
+  :root[dir="rtl"] #content :is(button, label, .eyebrow, .choices span, #title) {
+    letter-spacing: 0;
+  }
+}
+@media screen and (hover:hover) {
+  body#top #training .grid .place:hover {
+    border-color: #888;
+  }
+  body#top #training .grid .place:hover > img {
+    transform: translate(4px, -4px);
+  }
+  #content .wizard .choices label:hover input:enabled:not(:checked) + span,
+  #content :is(.wizard, #result) :is(.secondary,.tools button,#planMember,#planProgress):hover:not(:disabled) {
+    border-color: #858585;
+  }
+  #content .wizard .controls .cta:hover:enabled, #content #result #startLive:hover:enabled {
+    background: #ff7064;
+    border-color: #ff7064;
+  }
+  #content .lvAlt:hover:not(:disabled) {
+    border-color: #ff7867;
+  }
+}
+@media screen and (min-width: 980px) {
+  dialog[aria-labelledby="title"]:has(#result) {
+    width: min(95vw, 1120px);
+  }
+  #content #result {
+    display: grid;
+    grid-template-columns: minmax(336px, .8fr) minmax(0, 1.2fr);
+    gap: 40px;
+  }
+}
+@media screen and (max-width: 620px) {
+  body#top #training .grid .place {
+    padding: 16px;
+    min-height: 160px;
+  }
+  body#top #training .grid .place strong {
+    font: var(--heading-6);
+  }
+  body#top #training .grid .place > img {
+    inset: 16px 16px auto auto;
+  }
+  body#top #training .grid .place:dir(rtl) > img {
+    inset: 16px auto auto 16px;
+  }
+  dialog[aria-labelledby="title"]:not(.trainingLive) {
+    --inset: 16px;
+    width: 100%;
+    max-width: 100vw;
+    max-height: 100dvh;
+    border: 0;
+    border-radius: 0;
+    min-height: 100dvh;
+  }
+  dialog[aria-labelledby="title"]:has(.wizard) #content {
+    display: flex;
+    flex-direction: column;
+    min-height: 100dvh;
+    clear: none;
+  }
+  #content > .wizard {
+    flex: 1;
+  }
+  #content .wizard .controls {
+    margin-block-start: auto;
+  }
+  #content .mast {
+    min-height: 128px;
+  }
+  #content .mast #title {
+    font: var(--heading-4, 600 30px/36px var(--ui));
+  }
+  #content .mast .eyebrow {
+    font: var(--caption-3);
+  }
+  #content .wizard .choices span {
+    font: var(--button-sm);
+    padding: 12px 4px;
+  }
+  #content .wizard .tiles span {
+    padding: 12px;
+    padding-inline-end: 32px;
+  }
+  #content .wizard .tiles span::before {
+    top: 14px;
+    inset-inline-end: 12px;
+  }
+  #content .wizard .tiles small {
+    margin-inline-end: -20px;
+    font: var(--caption-3);
+  }
+  #content .wizard .numbers > :is(label,div) {
+    padding: 12px;
+  }
+  #content .wizard .numbers > label {
+    padding-block-start: 20px;
+  }
+  #content .wizard .numbers label {
+    font: var(--button-sm);
+  }
+  #content .wizard .numbers input::placeholder {
+    font: var(--heading-4, 600 30px/36px var(--ui));
+  }
+  #content .numbers input {
+    font: var(--heading-3);
+  }
+  #content #result :is(.tracker,.obmRecap) {
+    padding: 16px;
+  }
+  #content :is(.wizard, #result) .lift input {
+    padding-inline: 8px;
+  }
+  #content .lift {
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr) minmax(0,1.2fr);
+  }
+}
+@media screen and (min-width: 375px) and (max-width: 620px) and (min-height: 740px) {
+  #content:has(.numbers) .mast {
+    min-height: min(26dvh,240px);
+  }
+  #content .wizard .numbers input {
+    font: var(--heading-2, 600 48px/56px var(--ui));
+  }
+  #content .wizard .numbers input::placeholder {
+    font: var(--heading-3);
+  }
+}
+@media screen and (max-width: 370px) {
+  #content .wizard .choices:not(.tiles):has(input:is([name="recovery"],[name="goal"],[name="track"])) {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+  }
+  #content .wizard .choices:not(.tiles):has(input:is([name="recovery"],[name="goal"],[name="track"])) label:last-child:nth-child(odd) {
+    grid-column: 1/-1;
+  }
+}
+@media screen and (max-height:520px) {
+  #content .wizard .controls {
+    position: static;
+  }
+}@media screen and (prefers-reduced-motion: reduce) {
+  body#top #training .grid .place, body#top #training .grid .place::before,
+  body#top #training .grid .place img, #content :is(.wizard, #result) * {
+    transition: none;
+  }
+}

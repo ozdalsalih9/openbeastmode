@@ -3,7 +3,7 @@
   "private": true,
   "scripts": {
     "build": "node scripts/build.cjs",
-    "test": "node tests/planner.cjs && npm run build && node tests/seo.cjs"
+    "test": "node tests/cardio.cjs && node tests/planner.cjs && node tests/adaptive.cjs && node tests/priorities.cjs && node tests/matching.cjs && node tests/advice.cjs && node tests/library.cjs && node tests/session.cjs && node tests/progress.cjs && node tests/weekly.cjs && node tests/backup.cjs && node tests/energy.cjs && node tests/member-sync.cjs && node tests/reminders.cjs && npm run build && node tests/cardio-screen.cjs && node tests/solo.cjs && node tests/favorites.cjs && node tests/wake.cjs && node tests/beast.cjs && node tests/collection.cjs && node tests/quick.cjs && node tests/seo.cjs"
   },
   "devDependencies": {
     "jsdom": "26.1.0",

@@ -1,5 +1,30 @@
 // Use one fixed A4 sheet per session so browser print headers and dialog scroll
 // positions cannot hide exercises. All assets are served from this site.
+// One tap from a PDF opens the same localized demo as the planner. Only the
+// exercise ID and locale are shared. No training history is part of the URL.
+function linkDemo(doc, page, m, top, height, iconTop, rtl = false) {
+  const { PDFString, PDFHexString, rgb } = PDFLib;
+  const route = locale === "en" ? "/" : "/" + locale + "/";
+  const url = "https://openbeastmode.com" + route + "#form-" + m.id;
+  const x = rtl ? page.getWidth() - 46 : 46;
+  const y = page.getHeight() - iconTop;
+  page.drawCircle({ x, y, size: 5.4, color: rgb(0.82, 0.09, 0.065) });
+  page.drawSvgPath("M0 0 L4.5 2.8 L0 5.6 Z", {
+    x: x - 1.6,
+    y: y + 2.8,
+    color: rgb(1, 1, 1),
+  });
+  const annotation = doc.context.obj({
+    Type: "Annot",
+    Subtype: "Link",
+    Border: [0, 0, 0],
+    Rect: [30, page.getHeight() - top - height, 565, page.getHeight() - top],
+    Contents: PDFHexString.fromText(t("Play") + " · " + t(m.title)),
+    A: { Type: "Action", S: "URI", URI: PDFString.of(url) },
+  });
+  page.node.addAnnot(doc.context.register(annotation));
+}
+
 async function downloadPlan(plan) {
   const { PDFDocument, StandardFonts, rgb } = PDFLib;
   const doc = await PDFDocument.create();
@@ -89,7 +114,8 @@ async function downloadPlan(plan) {
     text(
       (plan.custom ? "MY ROUTINE" : "4-WEEK BLOCK") +
         "  /  " +
-        focusNames[plan.focus].toUpperCase(),
+        priorityName(plan).toUpperCase() +
+        (plan.intensity === "hardcore" ? "  /  HARDCORE" : ""),
       30,
       138,
       10,
@@ -131,7 +157,8 @@ async function downloadPlan(plan) {
     session.moves.forEach((move, i) => {
       const y = 221 + row * i;
       if (i % 2 === 0) box(30, y, 535, row, light);
-      text(move.title, 40, y + 5, 11, bold);
+      linkDemo(doc, page, move, y, row, y + 11.8);
+      text(move.title, 57, y + 5, 11, bold);
       if (move.load != null)
         text("Last " + move.load + " " + plan.unit, 274, y + 6, 9, bold, grey);
       wrap(move.cue, 40, y + 20, 315, 9);
@@ -324,7 +351,8 @@ async function localizedSheets(doc, plan) {
     label(
       t(plan.custom ? "My routine" : "4-week block") +
         "   /   " +
-        t(focusNames[plan.focus]),
+        priorityName(plan) +
+        (plan.intensity === "hardcore" ? "  /  HARDCORE" : ""),
       30,
       129,
       355,
@@ -388,9 +416,9 @@ async function localizedSheets(doc, plan) {
       label(
         t(m.title) +
           (m.load != null ? "   ·   " + m.load + " " + plan.unit : ""),
-        40,
+        57,
         top,
-        273,
+        256,
         16,
         11,
         true,
@@ -472,7 +500,20 @@ async function localizedSheets(doc, plan) {
       canvas.toBlob(resolve, "image/jpeg", 0.94),
     );
     const jpg = await doc.embedJpg(await image.arrayBuffer());
-    doc.addPage([W, H]).drawImage(jpg, { x: 0, y: 0, width: W, height: H });
+    const page = doc.addPage([W, H]);
+    page.drawImage(jpg, { x: 0, y: 0, width: W, height: H });
+    session.moves.forEach((m, i) => {
+      const y = 229 + i * height;
+      linkDemo(
+        doc,
+        page,
+        m,
+        y,
+        height,
+        y + Math.max(1, (height - 53) / 2) + 8,
+        rtl,
+      );
+    });
   }
   canvas.width = canvas.height = 1;
 }

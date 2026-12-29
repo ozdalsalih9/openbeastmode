@@ -1,0 +1,9 @@
+Google MediaPipe Tasks Vision 0.10.21, Copyright The MediaPipe Authors
+https://www.npmjs.com/package/@mediapipe/tasks-vision/v/0.10.21
+vision_bundle.mjs served as vision.js, WebAssembly runtime with SIMD and non-SIMD builds.
+
+Google Pose Landmarker Lite (BlazePose GHUM), float16 version 1
+https://storage.googleapis.com/mediapipe-models/pose_landmarker/pose_landmarker_lite/float16/1/pose_landmarker_lite.task
+SHA256 59929e1d1ee95287735ddd833b19cf4ac46d29bc7afddbbf6753c459690d574a
+Model card https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf
+Apache License 2.0, see LICENSE.txt.

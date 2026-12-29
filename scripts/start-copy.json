@@ -1,0 +1,122 @@
+{
+  "en": [
+    "Find your workout level",
+    "See my starting point",
+    "Your starting point",
+    "Use a recent estimate. No max test needed."
+  ],
+  "tr": [
+    "Antrenman seviyeni bul",
+    "Başlangıç önerimi gör",
+    "Başlangıç önerin",
+    "Son tahminin yeterli. Sınırlarını zorlamana gerek yok."
+  ],
+  "ar": [
+    "اكتشف مستوى تمرينك",
+    "اعرض نقطة البداية",
+    "نقطة البداية المقترحة",
+    "استخدم تقديرًا حديثًا. لا حاجة لاختبار الحد الأقصى."
+  ],
+  "de": [
+    "Finde dein Trainingsniveau",
+    "Empfehlung anzeigen",
+    "Dein Einstieg",
+    "Eine aktuelle Schätzung reicht. Kein Maximaltest nötig."
+  ],
+  "es": [
+    "Descubre tu nivel de entrenamiento",
+    "Ver mi punto de partida",
+    "Tu punto de partida",
+    "Basta una estimación reciente. No hace falta llegar al límite."
+  ],
+  "fa": [
+    "سطح تمرینت را پیدا کن",
+    "نمایش پیشنهاد شروع",
+    "نقطه شروع پیشنهادی",
+    "یک تخمین اخیر کافی است. نیازی به آزمون حداکثر توان نیست."
+  ],
+  "fr": [
+    "Trouve ton niveau d’entraînement",
+    "Voir ma recommandation",
+    "Ton point de départ",
+    "Une estimation récente suffit. Inutile de tester tes limites."
+  ],
+  "hi": [
+    "अपना वर्कआउट स्तर जानें",
+    "शुरुआती सुझाव देखें",
+    "आपके लिए शुरुआत",
+    "हाल का अनुमान काफ़ी है। अपनी सीमा तक जाने की ज़रूरत नहीं है।"
+  ],
+  "id": [
+    "Temukan level latihanmu",
+    "Lihat saran awal",
+    "Titik awalmu",
+    "Gunakan perkiraan terbaru. Tidak perlu tes maksimal."
+  ],
+  "it": [
+    "Trova il tuo livello di allenamento",
+    "Vedi il consiglio",
+    "Il tuo punto di partenza",
+    "Basta una stima recente. Non serve un test massimale."
+  ],
+  "ja": [
+    "自分に合う運動レベルを確認",
+    "おすすめを見る",
+    "おすすめのスタート設定",
+    "最近の目安で十分です。限界まで試す必要はありません。"
+  ],
+  "ko": [
+    "내 운동 수준 확인하기",
+    "추천 설정 보기",
+    "나에게 맞는 시작점",
+    "최근 기록을 바탕으로 추정하세요. 한계까지 할 필요는 없어요."
+  ],
+  "nl": [
+    "Vind je trainingsniveau",
+    "Bekijk mijn advies",
+    "Jouw startpunt",
+    "Een recente schatting is genoeg. Je hoeft niet tot het uiterste te gaan."
+  ],
+  "pl": [
+    "Sprawdź swój poziom treningowy",
+    "Zobacz zalecenia",
+    "Twój punkt wyjścia",
+    "Wystarczy przybliżony wynik z ostatnich treningów. Nie sprawdzaj swoich granic."
+  ],
+  "pt": [
+    "Descubra seu nível de treino",
+    "Ver sugestão inicial",
+    "Seu ponto de partida",
+    "Use uma estimativa recente. Não é preciso testar seu limite."
+  ],
+  "ro": [
+    "Află nivelul tău de antrenament",
+    "Vezi recomandarea",
+    "Punctul tău de pornire",
+    "O estimare recentă este suficientă. Nu trebuie să îți testezi limitele."
+  ],
+  "ru": [
+    "Определи свой уровень подготовки",
+    "Получить рекомендацию",
+    "С чего начать",
+    "Достаточно недавней оценки. Не нужно тренироваться до предела."
+  ],
+  "uk": [
+    "Визнач свій рівень підготовки",
+    "Отримати пораду",
+    "З чого почати",
+    "Достатньо приблизної оцінки за останні тренування. Не потрібно працювати на межі."
+  ],
+  "vi": [
+    "Xác định trình độ tập luyện",
+    "Xem gợi ý",
+    "Điểm khởi đầu của bạn",
+    "Chỉ cần ước tính gần đây. Không cần thử đến giới hạn."
+  ],
+  "zh": [
+    "了解你的训练水平",
+    "查看起步建议",
+    "适合你的起点",
+    "按最近的表现估算即可，无需测试极限。"
+  ]
+}

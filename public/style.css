@@ -203,7 +203,7 @@ header {
 }
 .brand span:last-child {
   font:
-    clamp(21px, 1.8vw, 30px)/1 Anton,
+    clamp(21px, 1.8vw, 30px) / 1 Anton,
     Impact,
     sans-serif;
   transform: skew(-10deg);
@@ -305,7 +305,7 @@ p {
   gap: 14px;
   transform: rotate(-6deg) skew(-8deg) translateY(1px);
   font:
-    700 clamp(20px, 1.8vw, 33px)/1 Barlow,
+    700 clamp(20px, 1.8vw, 33px) / 1 Barlow,
     sans-serif;
   text-transform: uppercase;
   letter-spacing: 0.19em;
@@ -425,7 +425,7 @@ p {
 h2,
 .place strong {
   font:
-    clamp(46px, 4.7vw, 82px)/1.1 Anton,
+    clamp(46px, 4.7vw, 82px) / 1.1 Anton,
     Impact,
     sans-serif;
   letter-spacing: -0.01em;
@@ -2280,7 +2280,7 @@ dialog h2 {
 }
 .sampleTop h1 {
   font:
-    clamp(35px, 4.3vw, 78px)/1.1 Anton,
+    clamp(35px, 4.3vw, 78px) / 1.1 Anton,
     Impact,
     sans-serif;
   text-transform: uppercase;
@@ -2458,5 +2458,588 @@ dialog h2 {
   .dayCard summary strong,
   .dayCard h3 span {
     font-size: 16px;
+  }
+}
+.swap {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  margin: 0 0 16px;
+  color: #ddd;
+  font-size: 14px;
+}
+.swap select {
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+  min-width: 0;
+  border-bottom: 2px solid var(--red);
+}
+#barBox small {
+  display: block;
+  margin-top: 8px;
+}
+
+/* Motion library: the thumbnail stays in the exercise row. Only the active
+   demonstration plays, with controls outside the illustrated range of motion. */
+.session,
+.dayCard {
+  container-type: inline-size;
+}
+.session.active,
+#record,
+.recordMove {
+  scroll-margin-block-start: 60px;
+}
+#title[tabindex="-1"]:focus {
+  outline: none;
+}
+#result > p:has(+ .session) {
+  padding-inline-end: 46px;
+}
+.session .duration {
+  padding: 12px 0 9px;
+  color: #cdc8bf;
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+.session .movement > summary,
+.dayCard .movement > summary {
+  display: grid;
+  grid-template-columns: min(19cqw, 108px) minmax(0, 1fr) auto 22px;
+  gap: 12px;
+  padding: 12px 0;
+  align-items: center;
+  overflow-wrap: anywhere;
+}
+#result .session .movement > summary span,
+.dayCard .movement > summary strong {
+  white-space: normal;
+  margin: 0;
+  max-width: min(30cqw, 200px);
+  text-align: end;
+  font-size: 17px;
+}
+.demoStill {
+  position: relative;
+  display: block;
+  border-radius: 5px;
+  overflow: hidden;
+  background: #27272c;
+  outline: 1px solid #ffffff0f;
+  aspect-ratio: 8/5;
+}
+.demoStill img {
+  width: 100%;
+  height: auto;
+}
+.demoStill::before {
+  position: absolute;
+  content: "";
+  bottom: 4px;
+  right: 4px;
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  background: #e4291e;
+}
+.demoStill::after {
+  position: absolute;
+  content: "";
+  bottom: 8px;
+  right: 8px;
+  border-block: 4.5px solid transparent;
+  border-left: 7px solid #fff;
+}
+.movement > summary:hover .demoStill,
+.movement[open] .demoStill {
+  outline: 1px solid #ff493a;
+}
+.movement[open] summary::after {
+  color: #ff5749;
+}
+.movement .demo {
+  margin: 0 auto 15px;
+  background: #101011;
+  border: 1px solid #37373b;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: min(100%, 640px);
+}
+.demo video {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8/5;
+  display: block;
+  cursor: pointer;
+  object-fit: contain;
+}
+.demo .transport {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 48px 40px;
+  gap: 6px;
+  padding: 0 6px;
+  align-items: center;
+}
+.demo button {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  font:
+    650 14px/1 Inter,
+    sans-serif;
+  color: #d8d5d3;
+}
+.demo button:focus-visible {
+  outline-offset: -3px;
+}
+.demo button[aria-pressed="true"] {
+  color: #ff6156;
+  box-shadow: inset 0 -2px currentColor;
+}
+.toggleDemo:before {
+  content: "";
+  width: 0;
+  height: 0;
+  border-block: 7px solid transparent;
+  border-inline-start: 12px solid var(--paper);
+}
+.running .toggleDemo:before {
+  width: 5px;
+  height: 14px;
+  border: 0;
+  border-inline: 4px solid var(--paper);
+}
+.demo .transport input {
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  height: 38px;
+  border: 0;
+  appearance: auto;
+  background: transparent;
+  accent-color: #ff4536;
+  cursor: pointer;
+}
+.session summary small.target,
+.movement .recommend {
+  color: #ff766a;
+}
+.movement p.previous {
+  color: #c2bdb6;
+  font-size: 14px;
+}
+.movement p {
+  padding-bottom: 9px;
+}
+.recordMove {
+  padding: 16px 0 6px;
+  border-top: 1px solid #454143;
+}
+.liftHeading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 16px;
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+.liftHeading small {
+  color: #ff786d;
+  font-weight: 600;
+}
+.recordMove label {
+  min-width: 0;
+}
+.recordMove select {
+  font-size: 16px;
+  margin-top: 9px;
+}
+@container (max-width: 470px) {
+  .session .movement > summary,
+  .dayCard .movement > summary {
+    grid-template-columns: min(25cqw, 90px) minmax(0, 1fr) 22px;
+    grid-template-rows: auto auto;
+    gap: 3px 10px;
+    padding: 13px 0;
+    font-size: 14px;
+  }
+  .movement .demoStill {
+    grid-area: 1/1/3/2;
+  }
+  .movement > summary:after {
+    grid-area: 1/3/3/4;
+  }
+  #result .session .movement > summary span,
+  .dayCard .movement > summary strong {
+    grid-area: 2/2/3/3;
+    max-width: none;
+    text-align: start;
+    font-size: 16px;
+    color: #f5f0e7;
+  }
+  .movement .demoStill:before {
+    width: 15px;
+    height: 15px;
+    bottom: 2px;
+    right: 2px;
+  }
+  .movement .demoStill:after {
+    bottom: 5px;
+    right: 5px;
+  }
+}
+
+/* Training priorities are visible before and after the block is built. */
+#priorityChoice:empty,
+#priorityPreview:empty {
+  display: none;
+}
+#priorityChoice .choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#priorityChoice[data-active="upper"] label:first-child,
+#priorityChoice[data-active="glutes"] label:first-child {
+  grid-column: 1/-1;
+}
+#priorityChoice .choices span,
+#intensityChoice .choices span {
+  min-height: 48px;
+  padding: 12px 9px;
+  text-align: center;
+  line-height: 1.18;
+  overflow-wrap: anywhere;
+}
+#intensityChoice .choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+#intensityChoice input:disabled + span {
+  opacity: 0.52;
+  cursor: not-allowed;
+}
+#intensityChoice input[value="hardcore"] + span::before {
+  content: "";
+  display: inline-block;
+  background: var(--red);
+  width: 20px;
+  height: 22px;
+  margin-inline-end: 7px;
+  mask: url("/claw.webp") center/contain no-repeat luminance;
+}
+#intensityChoice input[value="hardcore"]:checked + span {
+  background: linear-gradient(110deg, #b10f06, #ed2d1b);
+  color: white;
+  border-color: #ff6c57;
+}
+#intensityChoice input[value="hardcore"]:checked + span::before {
+  background: white;
+}
+.prioritySummary {
+  margin: 16px 0;
+  padding: 14px 16px;
+  border-inline-start: 3px solid var(--red);
+  background: linear-gradient(110deg, #2d1e1d, #201f1f 76%);
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.priorityHead {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+}
+.priorityHead b {
+  line-height: 1.4;
+}
+.priorityHead small {
+  margin-inline-start: auto;
+  font-size: 13px;
+  color: #e2d6ca;
+}
+.priorityHead strong {
+  color: #ff7769;
+  font-variant-numeric: tabular-nums;
+}
+.priorityHead .hardTag {
+  display: inline-block;
+  font: var(--compact);
+  font-size: 16px;
+  letter-spacing: 0.035em;
+  padding: 4px 9px;
+  background: #c92014;
+  color: white;
+  transform: skew(-6deg);
+  text-transform: uppercase;
+}
+.setDays {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 12px;
+}
+.setDays > div {
+  flex: 1 1 42px;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  gap: 4px;
+}
+.setDays span {
+  font-size: 12px;
+  color: #d1c8c2;
+}
+.setDays progress {
+  grid-column: 1/-1;
+  appearance: none;
+  width: 100%;
+  min-width: 0;
+  height: 4px;
+  margin: 0;
+  border: 0;
+  background: #494342;
+  accent-color: #ff4a38;
+}
+.setDays progress::-webkit-progress-bar {
+  background: #494342;
+}
+.setDays progress::-webkit-progress-value {
+  background: #ff4a38;
+}
+.setDays progress::-moz-progress-bar {
+  background: #ff4a38;
+}
+.priorityMove .demoStill {
+  box-shadow: inset 0 0 0 1px #ff544d;
+  border-inline-start: 3px solid #ff4a38;
+}
+.session .movement summary .fromLog {
+  color: #e5cec1;
+}
+@media (max-width: 480px) {
+  .prioritySummary {
+    padding: 12px;
+  }
+  .priorityHead small {
+    margin: 0;
+  }
+  .setDays {
+    gap: 9px;
+  }
+}
+
+#library {
+  padding-block: clamp(42px, 6vw, 92px);
+  scroll-margin-top: 75px;
+  border-bottom: 1px solid var(--line);
+}
+.libTop,
+.libPages {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+#library h2 {
+  margin: 0;
+  font-size: clamp(34px, 5vw, 74px);
+  overflow-wrap: anywhere;
+}
+.libTop output,
+.libPages {
+  font: var(--compact);
+  white-space: nowrap;
+  direction: ltr;
+}
+.libTop output {
+  color: #ff5a4c;
+}
+.libFilters,
+.libGrid {
+  display: grid;
+  gap: 16px;
+}
+.libFilters {
+  grid-template-columns: 1.5fr repeat(3, 1fr) auto;
+  align-items: end;
+  margin-block: 24px;
+}
+.libFilters > * {grid-column:auto;}
+.libFilters label {
+  font-size: 13px;
+  color: #cac6c0;
+  min-width: 0;
+}
+.libFilters :is(input, select) {
+  font:
+    500 15px/1.3 Inter,
+    sans-serif;
+  color: var(--paper);
+  background: #202022;
+  border: 1px solid #414143;
+  margin: 6px 0 0;
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding: 0 10px;
+}
+.libFilters button {
+  color: #ff6255;
+  height: 46px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.libGrid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.libCard {
+  background: #171719;
+  border: 1px solid #353537;
+  overflow: hidden;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+}
+.libCard:hover,
+.libCard:focus-visible {
+  border-color: #ff493a;
+}
+.libImage {
+  position: relative;
+}
+.libImage img {
+  width: 100%;
+  height: auto;
+}
+.libImage i {
+  position: absolute;
+  inset: auto 10px 10px auto;
+  background: #da2419;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+}
+.libImage i:before {
+  content: "";
+  border-block: 5px solid transparent;
+  border-left: 8px solid white;
+  margin-left: 2px;
+}
+.libCopy {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 6px;
+  overflow-wrap: anywhere;
+}
+.libCopy small {
+  color: #ff6a5c;
+  font-weight: 700;
+  font-size: 12px;
+}
+.libCopy strong {
+  font-size: 17px;
+  line-height: 1.25;
+}
+.libCopy span {
+  font-size: 13px;
+  color: #c9c6c0;
+  margin-top: auto;
+  padding-top: 5px;
+}
+.libPages:not(:empty) {
+  justify-content: center;
+  gap: 22px;
+  margin-top: 25px;
+}
+.libPages button {
+  width: 44px;
+  height: 44px;
+  border: 1px solid #494949;
+  font: 24px Arial;
+}
+.libPages button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.libPages button:hover:not(:disabled) {
+  background: #d62116;
+}
+.exerciseFacts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: 12px 0 20px;
+}
+.exerciseFacts div {
+  padding: 10px 0;
+  border-top: 1px solid #454545;
+  overflow-wrap: anywhere;
+}
+.exerciseFacts dt {
+  font-size: 12px;
+  color: #ff7367;
+  font-weight: 600;
+}
+.exerciseFacts dd {
+  margin: 4px 0 0;
+  font-size: 14px;
+  line-height: 1.4;
+}
+@media (max-width: 1200px) {
+  #links {
+    gap: 12px;
+  }
+  #links a {
+    font-size: 14px;
+    letter-spacing: 0;
+  }
+}
+@media (max-width: 950px) {
+  .libGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .libFilters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .libFilters button {
+    height: 28px;
+    text-align: start;
+  }
+  .libFilters,
+  .libGrid {
+    gap: 10px;
+  }
+}
+@media (max-width: 550px) {
+  .libCopy {
+    padding: 10px;
+  }
+  .libCopy strong {
+    font-size: 14px;
+  }
+  .libCopy span {
+    font-size: 12px;
+  }
+  .libImage i {
+    width: 22px;
+    height: 22px;
+    right: 6px;
+    bottom: 6px;
+  }
+  .libFilters :is(input, select) {
+    font-size: 14px;
+    padding: 0 5px;
+  }
+  #library {
+    width: 91%;
   }
 }

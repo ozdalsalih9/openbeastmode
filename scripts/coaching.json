@@ -1,0 +1,283 @@
+{
+  "labels": [
+    "What does this exercise improve?",
+    "What mistake should I avoid?",
+    "How many repetitions should I try?",
+    "How long should I hold this position?",
+    "How can I make it easier?",
+    "How can I progress?",
+    "Related training plans",
+    "Compare these exercises",
+    "For healthy adults, try one set of 5 to 8 slow repetitions first. Stop with two good repetitions left.",
+    "Try one light set of 8 to 12 repetitions. Keep the last repetition as controlled as the first.",
+    "For a demanding variation, start with 3 to 5 controlled repetitions. If you cannot lower slowly, choose an easier version.",
+    "Start with a short hold of 5 to 10 seconds while breathing normally. Rest fully before repeating.",
+    "Count each side separately. Start with the less comfortable side and match that number on the other side.",
+    "One full repetition includes the extra half movement.",
+    "First reduce the load or range of motion. Stop if you feel pain.",
+    "When the full set feels comfortable, add one repetition before increasing resistance.",
+    "Add a few seconds only while you can breathe steadily and keep the same position.",
+    "Another option for the same muscle group",
+    "Training notes",
+    "How do I know when to stop?",
+    "Stop if you feel pain or lose control. Rest until you can repeat the movement with steady breathing.",
+    "A starting point for healthy adults, not a personal prescription."
+  ],
+  "patterns": [
+    [
+      "wall wallNarrow wallWide incline inclineClose inclineWide",
+      "An elevated hand position lets you practise pressing with less body weight on your arms.",
+      "If your hips reach the support first, move closer or use a higher, fixed surface."
+    ],
+    [
+      "knees wideKnees closeKnees",
+      "Supporting your knees shortens the lever while you practise pushing the floor away.",
+      "If your hips stay behind as your chest lowers, move your hips forward to align your shoulders and knees."
+    ],
+    [
+      "push widePress handRelease pause slow halfPush",
+      "You build horizontal pushing strength while your trunk keeps your chest and pelvis moving together.",
+      "If your chest rises before your hips, end the set. Use a higher hand position next time."
+    ],
+    [
+      "diamond narrowPush staggerPush offset legPush",
+      "Changing the base of support challenges your ability to press without twisting.",
+      "If one shoulder drops first, reduce the shift in weight and keep your chest facing down."
+    ],
+    [
+      "pike pikePause",
+      "Moving the hips high shifts more of the pressing effort toward the shoulders.",
+      "If your head takes weight, stop. Shorten the descent and push through both palms."
+    ],
+    [
+      "scapPush slide",
+      "You learn to move the shoulder blades smoothly along the ribs.",
+      "If the lower back arches to gain reach, bring the ribs back over the pelvis."
+    ],
+    [
+      "floor neutralFloor singleFloor altFloor pausePress",
+      "The floor limits how far the elbows travel behind the body during a chest press.",
+      "Never bounce your upper arms off the floor. Pause softly before pressing up."
+    ],
+    [
+      "bench barBench inclineBench neutralBench altBench closeBar squeeze",
+      "A supported torso lets you focus on controlling the weight above your chest.",
+      "If your wrists bend back, reduce the weight and align the wrists over the elbows."
+    ],
+    [
+      "chest singleMachine",
+      "A guided press lets you practise pushing forward from a stable seat.",
+      "If your shoulders roll forward, adjust the seat and shorten the return."
+    ],
+    [
+      "fly floorFly flatFly inclineFly lowFly highFly oneFly pecDeck",
+      "Bringing the arms together across the chest trains a different action from pressing.",
+      "If you bend your elbows more as the arms open, reduce the load and keep a gentle fixed bend."
+    ],
+    [
+      "prone proneT proneY proneA proneI armSwim proneHold swimmer",
+      "Small arm lifts train control of the upper back without external weights.",
+      "If the chest lifts high, lower the arms and keep your neck long."
+    ],
+    [
+      "reach oneReach",
+      "Drawing the elbows toward the ribs rehearses the pulling action without a machine.",
+      "Do not lift your chin to pull farther. Keep your eyes on the floor."
+    ],
+    [
+      "towel elbowRow",
+      "You can practise pulling the elbows back without holding a weight.",
+      "If your shoulders move toward your ears, ease the effort and keep the neck relaxed."
+    ],
+    [
+      "dbRow singleRow rowPause bentRow altRow wideRow barRow underRow wideBarRow",
+      "You train the back to pull while holding the torso steady against gravity.",
+      "If your torso rises with every pull, lighten the weight and keep the same hip angle."
+    ],
+    [
+      "row oneCableRow wideCableRow",
+      "A seated cable row trains a controlled pull and a slow forward reach.",
+      "Rocking backward moves the handle without much arm movement. Keep your chest steady."
+    ],
+    [
+      "pulldown narrowLat oneLat",
+      "You train a downward pull with adjustable resistance.",
+      "Avoid swinging back to finish the pull. Use less weight and guide the elbows down."
+    ],
+    [
+      "pullup narrowPull scapPull",
+      "Hanging from a bar trains grip and shoulder control under body weight.",
+      "If the legs swing, reset before pulling again. Use assistance if you cannot control the descent."
+    ],
+    [
+      "straightPull oneStraight pullover dbLatPull",
+      "Keeping the elbows nearly fixed puts the emphasis on movement at the shoulder.",
+      "If the ribs lift as the arms reach overhead, shorten the reach."
+    ],
+    [
+      "dbShrug barShrug oneShrug seatedShrug",
+      "Raising the shoulders trains the upper trapezius while the hands hold the load.",
+      "Rolling the shoulders adds unnecessary movement. Lift vertically and lower slowly."
+    ],
+    [
+      "reverseFly oneReverse altReverse rearCable facePull",
+      "Pulling the upper arms outward trains the rear shoulders and upper back.",
+      "If you thrust the chin forward, ease the resistance and keep your ears over your shoulders."
+    ],
+    [
+      "ohp seatedPress singlePress altPress",
+      "Overhead pressing develops shoulder strength as the elbows straighten.",
+      "If you lean back to finish, lighten the load and keep the ribs over the hips."
+    ],
+    [
+      "lateral cableLateral seatedSide oneSide altSide scaption bentSide",
+      "Lifting the arms away from the torso trains the shoulders without a pressing action.",
+      "If you have to swing the weight, start lighter and lower slowly."
+    ],
+    [
+      "frontRaise altFront seatFront oneFront cableFront barFront",
+      "Raising the arms forward focuses on the front of the shoulder.",
+      "If the hips drive the weight upward, pause at the bottom before lifting again."
+    ],
+    [
+      "selfCurl dbBiceps cableCurl barCurl seatCurl altCurl oneCurl oneCableCurl halfCurl zottman",
+      "Bending the elbow against resistance develops strength for pulling movements.",
+      "If your elbows travel forward, reduce the resistance and keep the upper arms near your sides."
+    ],
+    [
+      "curl altHammer seatHammer crossHammer ropeCurl",
+      "A neutral grip trains the elbow flexors while the forearm helps hold the weight.",
+      "If the wrist bends toward the thumb, keep the knuckles aligned with the forearm."
+    ],
+    [
+      "triceps ropePress onePressdown kickTriceps singleKick altKick",
+      "Straightening the elbow against resistance trains the back of the upper arm.",
+      "If the upper arm swings, reduce resistance and move only the forearm."
+    ],
+    [
+      "wallTriceps overhead seatOver singleOver floorExt benchExt",
+      "The triceps straighten the elbow with the upper arm held in a raised position.",
+      "Avoid letting the elbows drift apart. Reduce the depth if you lose control."
+    ],
+    [
+      "backSquat chair boxGoblet squat halfSquat goblet sumo sumoDB suitSquat rackSquat prisoner overSquat pauseSquat gobletHalf wallSlideSquat",
+      "Bending the knees and hips together builds strength for standing up.",
+      "If the heels lift, stop a little higher and keep the whole foot planted."
+    ],
+    [
+      "leg squatMachine",
+      "The guided path lets you train the legs with a supported torso.",
+      "Stop the descent before your pelvis curls away from the pad."
+    ],
+    [
+      "split splitSlow dbSplit freeSplit gobletSplit reverse dbReverse gobletReverse forwardLunge dbForward",
+      "A split stance trains the legs separately and challenges balance.",
+      "If you wobble, place your feet on two parallel tracks instead of one narrow line."
+    ],
+    [
+      "sideLunge gobletSide",
+      "Shifting sideways trains the loaded leg while the other leg stays long.",
+      "If the bent knee falls inward, shorten the step and align the knee with the toes."
+    ],
+    [
+      "ext oneExt freeExt",
+      "Straightening the knee while seated focuses the work on the front of the thigh.",
+      "Do not kick the leg up. Lift smoothly and control the return."
+    ],
+    [
+      "wallSit",
+      "Holding a bent knee position builds local endurance in the thighs.",
+      "If your heels lift or your knees drift inward, slide higher up the wall."
+    ],
+    [
+      "hinge rdl deadlift kickstand barRdl oneRdl balanceHinge goodMorning dbGood barStance",
+      "Pushing the hips back trains the back of the thighs and hips to control the descent.",
+      "If the spine rounds to reach lower, shorten the movement and keep the load close."
+    ],
+    [
+      "legCurl oneLegCurl proneCurl altProneCurl standCurl",
+      "Bending the knee trains the hamstrings differently from a hip hinge.",
+      "If your pelvis tips forward, stop the heel a little farther from the hip."
+    ],
+    [
+      "ham walkout longBridge heelSingle",
+      "A longer distance between heels and hips challenges the back of the thighs during the bridge.",
+      "If the pelvis drops, move your heels closer and use shorter steps."
+    ],
+    [
+      "bridge dbBridge frogBridge pulseBridge pauseBridge sideBridge dbFrog hipThrust freeThrust dbThrust",
+      "Extending the hips from a supported position trains the glutes.",
+      "If you feel your lower back arch at the top, stop when your ribs and pelvis are aligned."
+    ],
+    [
+      "oneBridge dbOneBridge oneThrust staggerBridge bridgeMarch",
+      "Uneven foot support trains the hips to resist rotation as you lift.",
+      "If one side of the pelvis drops, put both feet down and regain a level position."
+    ],
+    [
+      "kickback straightKick standKick cableBack",
+      "Moving the thigh behind the body trains hip extension without a squat.",
+      "If the pelvis turns outward, reduce the height of the kick."
+    ],
+    [
+      "hipAbduction hydrant clam standSide",
+      "Moving the thigh away from the midline trains the muscles that steady the pelvis.",
+      "If the pelvis rolls backward, stop the lift earlier."
+    ],
+    [
+      "calf dbCalf singleCalf machineCalf dbSingleCalf freeCalf calfHalf",
+      "Rising onto the balls of the feet trains the calves to lift the heels.",
+      "If the ankles roll outward, keep pressure under the bases of the big toes."
+    ],
+    [
+      "sitCalf sitDbCalf bendCalf",
+      "A bent knee shifts more of the calf work toward the soleus.",
+      "If the knees straighten during the lift, lower the heels and reset the knee angle."
+    ],
+    [
+      "crunch tabletopCrunch dbCrunch cableCrunch toeCrunch longCrunch armCrunch",
+      "Bringing the ribs toward the pelvis trains controlled trunk flexion.",
+      "If your neck leads the movement, keep space under the chin and shorten the curl."
+    ],
+    [
+      "reverseCrunch tuckCrunch",
+      "Curling the pelvis toward the ribs trains abdominal control from the hips upward.",
+      "Swinging the legs hides the pelvic movement. Pause before each curl."
+    ],
+    [
+      "bicycle crossCrunch",
+      "Turning the rib cage as you curl trains the oblique abdominal muscles.",
+      "Avoid pulling on the neck. Turn the shoulder toward the opposite hip."
+    ],
+    [
+      "deadbug heelTap legLower altLower marchCore armBug legBug",
+      "Moving the limbs while lying on your back teaches you to resist arching.",
+      "If your lower back starts to lift, shorten the reach or bend your knees."
+    ],
+    [
+      "bird birdArm birdLeg",
+      "Reaching from all fours trains balance while the trunk resists rotation.",
+      "If your hips turn as you reach, slide the hand or foot along the floor first."
+    ],
+    [
+      "plank highPlank bearHold hollow",
+      "A steady hold trains the trunk to resist sagging as you breathe.",
+      "If your back arches or your breathing stops, end the hold and shorten the next one."
+    ],
+    [
+      "kneeSide sidePlank",
+      "Side support trains the trunk to keep the pelvis from dropping sideways.",
+      "If the supporting shoulder collapses, stop and reset with the elbow under the shoulder."
+    ],
+    [
+      "shoulderTap mountain plankReach",
+      "Shifting your weight between supports trains the trunk to resist twisting.",
+      "If the hips sway, slow down and widen the distance between your feet."
+    ],
+    [
+      "suitcaseMarch pallof",
+      "An uneven load trains the trunk to stay upright without turning.",
+      "If your shoulders tilt or rotate, reduce resistance and keep your torso facing forward."
+    ]
+  ]
+}

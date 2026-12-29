@@ -1,0 +1,590 @@
+/* Weekly progress shares the calendar's touch targets and typography. */
+#progress .pgTabs {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.pgTabs svg,
+.wkButton svg,
+.wkRecordTitle svg,
+.wkStreak svg {
+  flex: none;
+}
+#pgTransfer,
+#wkClose {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  min-height: 44px;
+  flex: none;
+  margin-inline-start: auto;
+  border-radius: 50%;
+  background: #202023;
+  border: 1px solid #353538;
+}
+.pgHead #pgClose {
+  margin-inline-start: 0;
+}
+#pgTransferLink,
+.wkNotice,
+#wkCal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 14px;
+}
+#pgTransferLink,
+#wkCal {
+  color: var(--pgAccent);
+  margin: 6px auto 0;
+}
+#pgTransferLink svg {
+  width: 17px;
+}
+.wkNotice {
+  color: #a9e1bd;
+  background: #13261e;
+  border-radius: 10px;
+  padding: 10px;
+  margin-block: 5px;
+}
+.wkView .wkSwitch {
+  padding-top: 0;
+  margin-bottom: 10px;
+}
+.wkSwitch strong {
+  font-size: clamp(16px, 4.4vw, 20px);
+}
+.wkSwitch button:disabled {
+  opacity: 0.4;
+}
+.wkHero {
+  background: #161417;
+  position: relative;
+  isolation: isolate;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #453133;
+}
+.wkHero:before,
+.wkHero:after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+}
+.wkHero:before {
+  background: url(/pride.webp) right top / auto 100% no-repeat;
+}
+.wkHero:after {
+  background:
+    linear-gradient(0deg, #0d0a0b 1%, #0d0a0bcc 22%, transparent 58%),
+    linear-gradient(
+      95deg,
+      #161417 6%,
+      #161417eb 25%,
+      #16141766 58%,
+      transparent 80%
+    );
+}
+.wkHero:dir(rtl):before,
+.wkHero:dir(rtl):after {
+  transform: scaleX(-1);
+}
+.wkHeroBody {
+  padding: 3px clamp(14px, 4vw, 24px) 12px;
+  max-width: 66%;
+  color: #fff;
+  text-shadow: 0 1px 7px #000b;
+}
+#progress .wkNow {
+  font-size: 13px;
+  color: #ff776d;
+  letter-spacing: 0.01em;
+  text-align: start;
+  font-weight: 780;
+  text-shadow: inherit;
+}
+#progress .wkNow:disabled {
+  color: #f2e9e7;
+  opacity: 1;
+}
+.wkCount {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 2px 10px;
+  line-height: 1.03;
+  letter-spacing: -0.035em;
+}
+.wkCount bdi {
+  font:
+    400 clamp(58px, 15vw, 78px) / 1.1 Anton,
+    Impact,
+    sans-serif;
+  letter-spacing: -0.015em;
+}
+.wkCount strong {
+  font-size: clamp(17px, 4.7vw, 22px);
+  font-weight: 800;
+}
+.wkStreak {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-top: 10px;
+  font-size: 13px;
+  font-weight: 650;
+}
+.wkStreak svg {
+  width: 18px;
+  color: #ff594b;
+  fill: #ff594b55;
+}
+.wkTimeline {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  margin: 0 5px 10px;
+  align-items: start;
+}
+.wkDay {
+  display: grid;
+  justify-items: center;
+  gap: 5px;
+  border-radius: 10px;
+  padding-block: 3px;
+}
+.wkDay span {
+  color: #d5d2d3;
+  font-size: 12px;
+  max-width: 100%;
+}
+.wkDay b {
+  display: grid;
+  place-items: center;
+  width: clamp(30px, 8vw, 38px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  font-size: 13px;
+  background: #ffffff16;
+}
+.wkDay[data-complete] b {
+  color: #150402;
+  background: #ff584b;
+}
+.wkDay svg {
+  stroke-width: 3;
+}
+.wkDay:disabled {
+  opacity: 0.51;
+}
+.wkDay[aria-current] b {
+  outline: 1px solid #fff;
+  outline-offset: 2px;
+}
+.wkTotals {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.15fr;
+  margin-block: 19px 16px;
+  text-align: center;
+}
+.wkTotals > div {
+  padding-inline: 4px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-direction: column;
+}
+.wkTotals > div + div {
+  border-inline-start: 1px solid var(--pgLine);
+}
+.wkTotals bdi {
+  display: block;
+  direction: ltr;
+  font-size: clamp(17px, 4.85vw, 24px);
+  line-height: 1.2;
+  font-weight: 780;
+  letter-spacing: -0.04em;
+}
+.wkTotals span,
+.wkCompareNote,
+.wkInfo small {
+  font-size: 12px;
+  color: var(--pgMute);
+  line-height: 1.4;
+}
+.wkButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 48px;
+  background: #ff5144;
+  color: #160404;
+  font-size: 15px;
+  font-weight: 740;
+  line-height: 1.28;
+  text-align: center;
+  width: 100%;
+  padding: 12px;
+  border-radius: 12px;
+  overflow-wrap: anywhere;
+}
+#progress #wkCreate {
+  font-weight: 760;
+  min-height: 48px;
+}
+.wkButton:disabled {
+  opacity: 0.53;
+  cursor: default;
+}
+.wkRecordTitle {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 20px;
+  line-height: 1.2;
+  margin-top: 26px;
+  letter-spacing: -0.025em;
+}
+.wkRecordTitle svg {
+  color: var(--pgAccent);
+}
+.wkRecordTitle bdi {
+  color: #ff8277;
+  background: #36201f;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 4px 9px;
+  margin-inline-start: auto;
+}
+.wkCompareNote {
+  margin: 7px 0 13px;
+  font-size: 13px;
+}
+.wkRecords {
+  display: grid;
+  gap: 7px;
+}
+.wkRecord {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: start;
+  background: #1b1b1e;
+  border: 1px solid #303034;
+  border-radius: 12px;
+  padding: 13px 12px;
+  width: 100%;
+}
+.wkRecord img {
+  width: clamp(52px, 16vw, 76px);
+  height: auto;
+  flex: none;
+  border-radius: 8px;
+  aspect-ratio: 1.22;
+  object-fit: cover;
+}
+.wkInfo {
+  display: grid;
+  gap: 3px;
+}
+.wkInfo strong {
+  font-weight: 730;
+  font-size: 15px;
+}
+.wkInfo small {
+  font-weight: 480;
+}
+.wkCompare,
+.wkGain {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+  line-height: 1.25;
+}
+.wkCompare {
+  margin-top: 2px;
+}
+.wkCompare bdi:first-child {
+  color: #c9c7c4;
+  font-weight: 500;
+}
+.wkCompare svg {
+  width: 14px;
+  height: 14px;
+  color: #85848b;
+}
+.wkGain {
+  margin-inline-start: auto;
+  color: #ff7c6e;
+  justify-content: flex-end;
+  font-size: 14px;
+  max-width: 28%;
+}
+.wkGain bdi {
+  font-weight: 800;
+}
+.wkGain svg {
+  width: 17px;
+}
+@media (hover: hover) {
+  .wkRecord:hover,
+  #pgTransfer:hover,
+  #wkClose:hover {
+    border-color: #ff6657;
+  }
+  .wkDay:not(:disabled):hover {
+    background: #ffffff14;
+  }
+  .wkButton:not(:disabled):hover {
+    filter: brightness(1.12);
+  }
+}
+@media (max-width: 480px) {
+  #progress .pgTabs button {
+    font-size: 13px;
+    gap: 3px;
+    padding: 6px 2px;
+  }
+  #progress .pgTabs svg {
+    display: none;
+  }
+  .wkHero:before {
+    background-size: auto 90%;
+    background-position: calc(100% + 29px) top;
+  }
+  .wkHero:after {
+    background:
+      linear-gradient(0deg, #0d0a0b 6%, #0d0a0bd1 27%, transparent 63%),
+      linear-gradient(
+        95deg,
+        #161417 0%,
+        #161417e3 27%,
+        #16141766 58%,
+        transparent 90%
+      );
+  }
+  .wkRecord {
+    gap: 9px;
+    padding: 12px 10px;
+  }
+  .wkInfo strong,
+  .wkCompare {
+    font-size: 14px;
+  }
+}
+@media (max-width: 369px) {
+  .wkGain svg {
+    display: none;
+  }
+  .wkDay span,
+  .wkTotals span {
+    font-size: 11px;
+  }
+  .wkRecord {
+    gap: 7px;
+    padding-inline: 8px;
+  }
+  .wkRecord img {
+    width: 46px;
+  }
+  .wkHeroBody {
+    max-width: 76%;
+  }
+  .wkHero:before {
+    background-size: auto 81%;
+    background-position: calc(100% + 38px) top;
+  }
+}
+
+.wkModal {
+  max-width: calc(100vw - 20px);
+  width: 460px;
+  max-height: 94dvh;
+  border-radius: 18px;
+  border: 1px solid #3b3b3f;
+  background: #141416;
+  color: #f8f5f2;
+  scrollbar-width: thin;
+  scroll-padding-top: 72px;
+  overflow-wrap: anywhere;
+}
+.wkBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 15px 11px 20px;
+  position: sticky;
+  top: 0;
+  background: #141416;
+  z-index: 2;
+  border-bottom: 1px solid #323235;
+}
+#wkDialogTitle {
+  margin: 0;
+  font:
+    italic 810 23px/1.15 Inter,
+    Arial,
+    sans-serif;
+  transform: none;
+  letter-spacing: -0.025em;
+  text-transform: none;
+}
+.wkInside {
+  padding: 16px clamp(14px, 4vw, 22px) max(18px, env(safe-area-inset-bottom));
+}
+.wkInside p {
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.52;
+  color: #c9c8ce;
+}
+.wkInside section {
+  display: grid;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #323236;
+}
+.wkInside section strong {
+  font-size: 17px;
+}
+.wkFileStats {
+  font-size: 14px;
+  margin: 6px 0;
+  font-weight: 680;
+}
+#pgShareWeek {
+  margin-top: 12px;
+  color: var(--pgAccent);
+}
+#wkLatest {
+  margin: 12px auto 8px;
+  max-width: 340px;
+}
+#wkConfirm {
+  min-width: 0;
+  scroll-margin-block: 12px;
+}
+.wkFileStats:focus {
+  outline: 0;
+}
+.wkCounts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-block: 14px;
+  gap: 9px;
+}
+.wkCounts > div {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+  font-weight: 620;
+  gap: 4px;
+  padding: 12px 6px;
+  color: #cccbd1;
+  background: #212124;
+  border: 1px solid #38383c;
+  border-radius: 10px;
+  font-size: 13px;
+}
+.wkCounts bdi {
+  font-size: 26px;
+  line-height: 1.14;
+  font-weight: 790;
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+.wkCounts > div:first-child {
+  background: #312020;
+  border-color: #683330;
+  color: #ffd8d4;
+}
+#wkNewCount {
+  color: #ff786d;
+}
+#wkAdd {
+  margin: 12px 0 16px;
+}
+#wkAdd:disabled {
+  color: #ddd;
+  background: #2c2c30;
+  opacity: 0.68;
+}
+#wkMergeBox {
+  border-bottom: 1px solid #39393e;
+  margin-bottom: 14px;
+}
+#wkRestore.wkReplace {
+  background: transparent;
+  border: 1px solid #8f453f;
+  color: #ff9185;
+}
+#wkExportNote:empty {
+  display: none;
+}
+#wkExportNote {
+  font-size: 13px;
+  color: #ffb5ac;
+}
+#wkReplaceWarning,
+#wkStatus,
+#wkMessage {
+  color: #ff9b91;
+}
+#wkRestore,
+#wkStatus:not(:empty),
+#wkMessage:not(:empty) {
+  margin-top: 12px;
+}
+#wkChoose,
+#wkDownload:has(+ button:not([hidden])) {
+  background: #232326;
+  color: #fff;
+  border: 1px solid #48484c;
+}
+.wkCanvas {
+  display: grid;
+  justify-items: center;
+  place-content: center;
+  min-height: min(40dvh, 260px);
+}
+.wkCanvas canvas {
+  display: block;
+  max-width: 100%;
+  max-height: 55dvh;
+  width: auto;
+  height: auto;
+  aspect-ratio: 9/16;
+  border-radius: 10px;
+  box-shadow: 0 10px 24px #0004;
+}
+.wkPoster p {
+  text-align: center;
+  font-size: 13px;
+  margin-block: 13px;
+}
+.wkPoster p:empty {
+  display: none;
+}
+.wkActions {
+  display: flex;
+  gap: 10px;
+  align-items: stretch;
+}
+.wkActions button {
+  min-width: 0;
+  flex: 1 1 0%;
+  padding: 12px 8px;
+  font-size: 14px;
+}
+@media (max-width: 369px) {
+  .wkActions {
+    flex-direction: column;
+  }
+}

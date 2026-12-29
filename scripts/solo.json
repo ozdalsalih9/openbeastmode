@@ -1,0 +1,2642 @@
+{
+  "en": {
+    "pain": "Stop if you feel pain or lose control.",
+    "warning": "If you feel pain, stop exercising. Do not try another variation to push through pain.",
+    "setup": "Starting position",
+    "move": "Movement",
+    "check": "Form check",
+    "easy": "Easier option",
+    "switch": "Use this exercise",
+    "planOnly": "Change exercises in the plan before starting.",
+    "confirm": "I saved my recovery code in a safe place.",
+    "once": "You cannot view this code again. Without it you cannot reset a forgotten password.",
+    "old": "Your previous recovery code is no longer valid.",
+    "manual": "Automatic copying failed. Select the code and copy it manually.",
+    "explain": "How to read these numbers",
+    "days": "Active days",
+    "counts": "Each recorded strength session counts once. Two sessions on one day count as one active day. Cardio is not included.",
+    "sets": "Only recorded sets count. A session can have no set details.",
+    "missing": "Some sessions have no set details.",
+    "pr": "Your first result sets a baseline. Beating a previous week's best weight and repetitions can earn two records for one exercise. Timed exercises use seconds.",
+    "streak": "Consecutive weeks with at least one recorded workout. You have until the end of this week to keep your streak.",
+    "keep": "Record a workout this week to keep your streak.",
+    "wait": "Still reviewing. Your plan is unchanged.",
+    "slowAI": "This is taking longer than usual. You can start with your current plan.",
+    "cancel": "Cancel review",
+    "continueAI": "Start with my current plan",
+    "cancelled": "Review cancelled. Your plan is unchanged.",
+    "same": "Your plan is unchanged.",
+    "busy": "The coach is unavailable right now. Try again later.",
+    "quota": "Too many requests. Wait a minute before trying again.",
+    "offline": "Could not connect. Check your internet connection.",
+    "timeout": "The review timed out. Try again later.",
+    "wall": [
+      "Face a wall with your palms at chest height.",
+      "Bend your elbows to approach the wall, then push back.",
+      "Keep your body straight. Step closer to make it easier."
+    ],
+    "knees": [
+      "Kneel on a mat with hands just wider than your shoulders.",
+      "Lower your chest slowly, then press back up.",
+      "Keep your knees, hips and shoulders in line."
+    ],
+    "incline": [
+      "Place both hands on a fixed counter. Step back.",
+      "Lower your chest between your hands and push back up.",
+      "Keep your hips in line with your shoulders and heels."
+    ],
+    "push": [
+      "Start on hands and toes with your hands just outside shoulder width.",
+      "Bend your elbows slightly backward, lower your chest and push back up.",
+      "Keep your hips level with your torso."
+    ],
+    "slow": [
+      "Start in a high plank with hands just outside shoulder width.",
+      "Lower your chest for three seconds, pause briefly and press up.",
+      "Keep your body straight throughout."
+    ],
+    "chair": [
+      "Sit on a sturdy chair against a wall, feet flat.",
+      "Lean forward slightly, stand up, then sit down slowly.",
+      "Keep your feet flat. Use support if needed."
+    ],
+    "squat": [
+      "Stand with feet about shoulder width apart.",
+      "Bend your knees and hips, then stand up slowly.",
+      "Keep your heels down and knees pointing in the direction of your toes."
+    ],
+    "split": [
+      "Stand with one foot forward and hold a fixed support.",
+      "Bend both knees to lower straight down, then rise. Switch sides.",
+      "Keep the front heel down and stay balanced."
+    ],
+    "hinge": [
+      "Stand tall with knees slightly bent.",
+      "Push your hips back, then return to standing.",
+      "Keep your back neutral. Do not lean back at the top."
+    ],
+    "bridge": [
+      "Lie on your back with knees bent and feet flat.",
+      "Press through your heels, lift your hips and lower slowly.",
+      "Avoid arching your lower back."
+    ],
+    "calf": [
+      "Stand holding a stable support.",
+      "Lift your heels, pause, then lower slowly.",
+      "Keep your weight evenly distributed across both feet."
+    ],
+    "deadbug": [
+      "Lie on your back with arms raised and knees bent above your hips.",
+      "Slowly extend the opposite arm and leg, return and switch sides.",
+      "Keep your lower back from arching."
+    ],
+    "bird": [
+      "Start on hands and knees.",
+      "Reach forward with one arm and back with the opposite leg. Return and switch.",
+      "Keep your hips level."
+    ],
+    "plank": [
+      "Place your forearms on the floor with elbows under shoulders.",
+      "Lift your hips and hold a straight line from head to heels.",
+      "Keep breathing and avoid letting your hips drop."
+    ],
+    "towel": [
+      "Sit upright and hold one wrist with your other hand.",
+      "Pull the elbow back against light resistance from your hand. Return and switch sides.",
+      "Keep your torso still."
+    ],
+    "crunch": [
+      "Lie on your back with knees bent and feet on the floor.",
+      "Lift your shoulders slightly and lower slowly.",
+      "Do not pull on your neck."
+    ],
+    "heelTap": [
+      "Lie on your back with bent knees raised above your hips.",
+      "Lower one foot to tap the floor, return and alternate.",
+      "Keep your lower back still."
+    ],
+    "curl": [
+      "Hold dumbbells at your sides with palms facing inward.",
+      "Bend your elbows to lift the weights, then lower slowly.",
+      "Keep your elbows close without swinging your torso."
+    ],
+    "goblet": [
+      "Stand with a dumbbell close to your chest.",
+      "Bend your hips and knees, then press through your feet to stand.",
+      "Keep the weight close and your heels down."
+    ],
+    "lateral": [
+      "Stand with light dumbbells at your sides.",
+      "Lift your arms slightly forward of your sides to shoulder height, then lower.",
+      "Keep elbows slightly bent and avoid swinging."
+    ]
+  },
+  "tr": {
+    "pain": "Ağrı hissedersen veya kontrolü kaybedersen dur.",
+    "warning": "Ağrı hissediyorsan egzersizi bırak. Ağrıya rağmen devam etmek için başka bir hareket deneme.",
+    "setup": "Başlangıç",
+    "move": "Uygulama",
+    "check": "Form kontrolü",
+    "easy": "Daha kolay seçenek",
+    "switch": "Bu hareketi seç",
+    "planOnly": "Hareketi antrenmana başlamadan önce plandan değiştirebilirsin.",
+    "confirm": "Kurtarma kodumu güvenli bir yere kaydettim.",
+    "once": "Bu kodu tekrar görüntüleyemezsin. Parolanı unutursan bu kod olmadan sıfırlayamazsın.",
+    "old": "Önceki kurtarma kodun artık geçersiz.",
+    "manual": "Otomatik kopyalama başarısız oldu. Kodu seçip elle kopyala.",
+    "explain": "Bu sayılar ne anlama geliyor?",
+    "days": "Aktif gün",
+    "counts": "Kaydettiğin her kuvvet antrenmanı bir seans sayılır. Aynı gün iki seans yapsan da o gün tek aktif gün sayılır. Kardiyo bu sayılara dahil değil.",
+    "sets": "Yalnızca kaydettiğin setler sayılır. Bir seansı set ayrıntıları girmeden de tamamlayabilirsin.",
+    "missing": "Bazı seanslarda set ayrıntıları yok.",
+    "pr": "İlk sonuç başlangıç değerindir. Önceki haftaların en iyi ağırlığını ve tekrar sayısını geçersen aynı harekette iki rekor kazanabilirsin. Süreli hareketlerde saniye esas alınır.",
+    "streak": "En az bir antrenman kaydettiğin art arda haftaları gösterir. Serini sürdürmek için bu haftanın sonuna kadar vaktin var.",
+    "keep": "Serini sürdürmek için bu hafta bir antrenman kaydet.",
+    "wait": "İnceleme sürüyor. Planın değişmedi.",
+    "slowAI": "Yanıt gecikiyor. Mevcut planınla başlayabilirsin.",
+    "cancel": "İncelemeyi iptal et",
+    "continueAI": "Mevcut planımla başla",
+    "cancelled": "İnceleme iptal edildi. Planın değişmedi.",
+    "same": "Planın değişmedi.",
+    "busy": "Koça şu anda ulaşılamıyor. Daha sonra tekrar dene.",
+    "quota": "Çok fazla istek gönderildi. Bir dakika bekleyip tekrar dene.",
+    "offline": "Bağlantı kurulamadı. İnternet bağlantını kontrol et.",
+    "timeout": "İnceleme zaman aşımına uğradı. Daha sonra tekrar dene.",
+    "wall": [
+      "Duvara dön, avuçlarını göğüs hizasında duvara daya.",
+      "Dirseklerini bükerek duvara yaklaş, sonra kendini geri it.",
+      "Gövdeni düz tut. Kolaylaştırmak için duvara yaklaş."
+    ],
+    "knees": [
+      "Minderde dizlerinin üzerine çök. Ellerini omuzlarından biraz geniş aç.",
+      "Göğsünü yavaşça indir, ardından zemini iterek yüksel.",
+      "Dizlerin, kalçan ve omuzların aynı çizgide kalsın."
+    ],
+    "incline": [
+      "İki elini sabit bir tezgâha koy ve geriye adım at.",
+      "Göğsünü ellerinin arasına indir ve kendini yukarı it.",
+      "Kalçanı omuzlarınla topukların arasındaki çizgide tut."
+    ],
+    "push": [
+      "Ellerini omuzlarından biraz geniş aç, ellerin ve ayak parmakların üzerinde dur.",
+      "Dirseklerini hafifçe geriye doğru bük. Göğsünü indir ve zemini iterek yüksel.",
+      "Kalçanı gövdenle aynı hizada tut."
+    ],
+    "slow": [
+      "Ellerini omuzlarından biraz geniş açarak yüksek plank pozisyonu al.",
+      "Göğsünü üç saniyede indir, kısa bir an bekle ve yukarı it.",
+      "Hareket boyunca vücudunu düz tut."
+    ],
+    "chair": [
+      "Duvara dayalı sağlam bir sandalyeye otur. Ayaklarını yere tam bas.",
+      "Hafifçe öne eğil, ayağa kalk ve yavaşça otur.",
+      "Tabanlarını yerden kaldırma. Gerekirse destek al."
+    ],
+    "squat": [
+      "Ayaklarını yaklaşık omuz genişliğinde aç.",
+      "Dizlerini ve kalçanı bükerek alçal, ardından yavaşça doğrul.",
+      "Topukların yerde kalsın. Dizlerin ayak parmaklarınla aynı yöne baksın."
+    ],
+    "split": [
+      "Bir ayağını öne al ve sabit bir desteğe tutun.",
+      "İki dizini bükerek dikey alçal ve yüksel. Taraf değiştir.",
+      "Öndeki topuğunu yerde tut, dengeni koru."
+    ],
+    "hinge": [
+      "Dik dur ve dizlerini hafifçe bük.",
+      "Kalçanı geriye gönder ve tekrar doğrul.",
+      "Omurganın doğal duruşunu koru. Doğrulunca geriye yaslanma."
+    ],
+    "bridge": [
+      "Sırtüstü yat, dizlerini bük ve ayak tabanlarını yere bas.",
+      "Topuklarını yere bastırıp kalçanı kaldır, yavaşça indir.",
+      "Belini aşırı çukurlaştırma."
+    ],
+    "calf": [
+      "Ayakta sabit bir desteğe tutun.",
+      "Topuklarını kaldır, kısa bir an bekle ve yavaşça indir.",
+      "Ağırlığını iki ayağına eşit dağıt."
+    ],
+    "deadbug": [
+      "Sırtüstü yat. Kollarını yukarı uzat, bükülü dizlerini kalçanın üzerine getir.",
+      "Karşı kol ve bacağını yavaşça uzat, geri dön ve taraf değiştir.",
+      "Belinin yerden yükselmesine izin verme."
+    ],
+    "bird": [
+      "Ellerini ve dizlerini yere koy.",
+      "Bir kolunu öne, karşı bacağını geriye uzat. Geri dön ve taraf değiştir.",
+      "Kalçanın iki tarafını aynı yükseklikte tut."
+    ],
+    "plank": [
+      "Ön kollarını yere koy, dirseklerini omuzlarının altına getir.",
+      "Kalçanı kaldır. Başından topuklarına kadar düz bir çizgi oluştur ve koru.",
+      "Nefesini tutma, kalçanı düşürme."
+    ],
+    "towel": [
+      "Dik otur ve bir elinle diğer bileğini tut.",
+      "Elinle hafif direnç verirken dirseğini geriye çek. Geri dön ve taraf değiştir.",
+      "Gövdeni sabit tut."
+    ],
+    "crunch": [
+      "Sırtüstü yat, dizlerini bük ve ayaklarını yere bas.",
+      "Omuzlarını hafifçe kaldır ve yavaşça indir.",
+      "Boynunu çekme."
+    ],
+    "heelTap": [
+      "Sırtüstü yat, bükülü dizlerini kalçanın üzerine getir.",
+      "Bir ayağını yere hafifçe dokundur, geri getir ve taraf değiştir.",
+      "Belini sabit tut."
+    ],
+    "curl": [
+      "Dambılları iki yanında, avuçların içe bakacak şekilde tut.",
+      "Dirseklerini bükerek ağırlıkları kaldır ve yavaşça indir.",
+      "Dirseklerin gövdene yakın olsun. Gövdeni sallama."
+    ],
+    "goblet": [
+      "Ayakta bir dambılı göğsüne yakın tut.",
+      "Kalçanı ve dizlerini bükerek alçal. Ayaklarını yere bastırarak doğrul.",
+      "Ağırlığı göğsüne yakın tut, topuklarını kaldırma."
+    ],
+    "lateral": [
+      "Ayakta hafif dambılları iki yanında tut.",
+      "Kollarını hafifçe öne doğru açarak omuz hizasına kaldır, sonra indir.",
+      "Dirseklerini hafif bükülü tut ve sallanma."
+    ]
+  },
+  "ar": {
+    "pain": "توقف إذا شعرت بالألم أو فقدت السيطرة.",
+    "warning": "إذا شعرت بالألم، توقف عن ممارسة الرياضة. لا تحاول تجربة شكل آخر للتغلب على الألم.",
+    "setup": "موقف البداية",
+    "move": "الحركة",
+    "check": "تحقق من وضعيتك",
+    "easy": "خيار أسهل",
+    "switch": "استخدم هذا التمرين",
+    "planOnly": "تغيير التمارين في الخطة قبل البدء.",
+    "confirm": "لقد قمت بحفظ رمز الاسترداد الخاص بي في مكان آمن.",
+    "once": "لا يمكنك عرض هذا الرمز مرة أخرى. بدونها لا يمكنك إعادة تعيين كلمة المرور المنسية.",
+    "old": "رمز الاسترداد السابق الخاص بك لم يعد صالحًا.",
+    "manual": "فشل النسخ التلقائي. حدد الرمز وانسخه يدويًا.",
+    "explain": "كيف تقرأ هذه الأرقام",
+    "days": "أيام نشطة",
+    "counts": "يتم احتساب كل جلسة قوة مسجلة مرة واحدة. يتم احتساب جلستين في يوم واحد كيوم واحد نشط. لا يتم تضمين القلب.",
+    "sets": "يتم احتساب المجموعات المسجلة فقط. لا يمكن أن تحتوي الجلسة على تفاصيل محددة.",
+    "missing": "بعض الجلسات ليس لها تفاصيل محددة.",
+    "pr": "النتيجة الأولى تحدد خط الأساس. إن التغلب على أفضل وزن وتكرارات الأسبوع السابق يمكن أن يحقق رقمين قياسيين في تمرين واحد. تستخدم التمارين المحددة بالثواني.",
+    "streak": "أسابيع متتالية مع تمرين مسجل واحد على الأقل. لديك حتى نهاية هذا الأسبوع للحفاظ على خطك.",
+    "keep": "قم بتسجيل تمرين هذا الأسبوع للحفاظ على خطك.",
+    "wait": "لا تزال المراجعة. خطتك لم تتغير.",
+    "slowAI": "وهذا يستغرق وقتا أطول من المعتاد. يمكنك البدء بخطتك الحالية.",
+    "cancel": "إلغاء التحليل",
+    "continueAI": "ابدأ بخطتي الحالية",
+    "cancelled": "تم إلغاء المراجعة. خطتك لم تتغير.",
+    "same": "خطتك لم تتغير.",
+    "busy": "المدرب غير متوفر حاليا . حاول مرة أخرى لاحقًا.",
+    "quota": "طلبات كثيرة جدًا. انتظر دقيقة قبل المحاولة مرة أخرى.",
+    "offline": "لا يمكن الاتصال. تحقق من اتصالك بالإنترنت.",
+    "timeout": "انتهت مهلة المراجعة. حاول مرة أخرى لاحقًا.",
+    "wall": [
+      "واجه الحائط مع راحة يدك على ارتفاع الصدر.",
+      "قم بثني مرفقيك للاقتراب من الحائط، ثم ادفع للخلف.",
+      "حافظ على جسمك مستقيماً. اقترب أكثر لتسهيل الأمر."
+    ],
+    "knees": [
+      "اركع على السجادة ويداك أوسع من كتفيك.",
+      "اخفض صدرك ببطء، ثم اضغط للأعلى.",
+      "حافظ على ركبتيك ووركيك وكتفيك في خط واحد."
+    ],
+    "incline": [
+      "ضع كلتا يديك على طاولة ثابتة. تراجع.",
+      "اخفض صدرك بين يديك وادفع للأعلى.",
+      "حافظ على وركيك متوازيين مع كتفيك وكعبك."
+    ],
+    "push": [
+      "اتخذ وضعية الضغط على راحتي اليدين وأصابع القدمين، مع مباعدة اليدين أكثر قليلًا من عرض الكتفين.",
+      "اثنِ مرفقيك إلى الخلف قليلًا، ثم اخفض صدرك وادفع للأعلى.",
+      "حافظ على مستوى الوركين مع الجذع."
+    ],
+    "slow": [
+      "اتخذ وضعية الضغط على راحتي اليدين وأصابع القدمين، مع مباعدة اليدين أكثر قليلًا من عرض الكتفين.",
+      "اخفض صدرك لمدة ثلاث ثوان، توقف لفترة وجيزة واضغط لأعلى.",
+      "حافظ على جسمك مستقيماً طوال الوقت."
+    ],
+    "chair": [
+      "اجلس على كرسي قوي مقابل الحائط، وقدميك مسطحتان.",
+      "انحنِ للأمام قليلًا، ثم قف، ثم اجلس ببطء.",
+      "حافظ على قدميك مسطحة. استخدم الدعم إذا لزم الأمر."
+    ],
+    "squat": [
+      "الوقوف مع القدمين حول عرض الكتفين.",
+      "اثنِ ركبتيك ووركيك، ثم قف ببطء.",
+      "أبقِ كعبيك لأسفل وركبتيك متجهتين نحو أصابع قدميك."
+    ],
+    "split": [
+      "قف مع قدم واحدة للأمام واحتفظ بدعم ثابت.",
+      "قم بثني الركبتين للأسفل بشكل مستقيم، ثم قم بالارتفاع. تبديل الجوانب.",
+      "أبقِ الكعب الأمامي لأسفل وحافظ على توازنك."
+    ],
+    "hinge": [
+      "الوقوف طويل القامة مع ثني الركبتين قليلا.",
+      "ادفع وركيك إلى الخلف، ثم عد إلى وضعية الوقوف.",
+      "حافظ على ظهرك محايدًا. لا تتكئ إلى الأعلى."
+    ],
+    "bridge": [
+      "استلق على ظهرك مع ثني الركبتين والقدمين مسطحة.",
+      "اضغط من خلال كعبك، وارفع الوركين وانزل ببطء.",
+      "تجنب تقوس أسفل ظهرك."
+    ],
+    "calf": [
+      "الوقوف مع دعم مستقر.",
+      "ارفعي كعبيك، وتوقفي مؤقتًا، ثم انزلي ببطء.",
+      "حافظ على توزيع وزنك بالتساوي على كلا القدمين."
+    ],
+    "deadbug": [
+      "استلقي على ظهرك مع رفع الذراعين وثني الركبتين فوق الوركين.",
+      "قم بتمديد الذراع والساق المعاكسة ببطء، ثم ارجع وقم بالتبديل بين الجانبين.",
+      "حافظ على أسفل ظهرك من التقوس."
+    ],
+    "bird": [
+      "ابدأ على اليدين والركبتين.",
+      "قم بالوصول إلى الأمام بذراع واحدة وإلى الخلف بالساق المقابلة. العودة والتبديل.",
+      "حافظ على مستوى الوركين."
+    ],
+    "plank": [
+      "ضع ساعديك على الأرض مع مرفقيك تحت كتفيك.",
+      "ارفعي وركيك وحافظي على خط مستقيم من الرأس إلى الكعب.",
+      "استمر في التنفس وتجنب ترك الوركين يسقطان."
+    ],
+    "towel": [
+      "اجلس في وضع مستقيم وأمسك معصمًا واحدًا بيدك الأخرى.",
+      "اسحب المرفق للخلف ضد مقاومة الضوء من يدك. العودة والتبديل الجانبين.",
+      "حافظ على جذعك ثابتًا."
+    ],
+    "crunch": [
+      "استلقي على ظهرك مع ثني الركبتين والقدمين على الأرض.",
+      "ارفع كتفيك قليلًا ثم اخفضهما ببطء.",
+      "لا تسحب على رقبتك."
+    ],
+    "heelTap": [
+      "استلق على ظهرك مع ثني الركبتين مرفوعتين فوق الوركين.",
+      "اخفض قدمًا واحدة لتضغط على الأرض ثم تعود وتبديل.",
+      "حافظ على أسفل ظهرك ثابتًا."
+    ],
+    "curl": [
+      "أمسك الدمبل على جانبيك مع توجيه راحة اليد للداخل.",
+      "قم بثني مرفقيك لرفع الأثقال، ثم اخفضها ببطء.",
+      "أبقِ مرفقيك قريبين دون تأرجح جذعك."
+    ],
+    "goblet": [
+      "قف مع الدمبل بالقرب من صدرك.",
+      "قم بثني الوركين والركبتين، ثم اضغط على قدميك للوقوف.",
+      "أبقِ الوزن قريبًا منك وكعبك لأسفل."
+    ],
+    "lateral": [
+      "قف مع الدمبل الخفيفة على جانبيك.",
+      "ارفع ذراعيك قليلاً إلى الأمام من جانبيك حتى ارتفاع الكتف، ثم اخفضهما.",
+      "حافظ على ثني المرفقين قليلاً وتجنب التأرجح."
+    ]
+  },
+  "de": {
+    "pain": "Hören Sie auf, wenn Sie Schmerzen verspüren oder die Kontrolle verlieren.",
+    "warning": "Wenn Sie Schmerzen verspüren, hören Sie mit dem Training auf. Versuchen Sie keine andere Variante, um den Schmerz zu überwinden.",
+    "setup": "Ausgangsposition",
+    "move": "Ausführung",
+    "check": "Haltung prüfen",
+    "easy": "Einfachere Option",
+    "switch": "Nutzen Sie diese Übung",
+    "planOnly": "Ändern Sie die Übungen im Plan, bevor Sie beginnen.",
+    "confirm": "Ich habe meinen Wiederherstellungscode an einem sicheren Ort gespeichert.",
+    "once": "Sie können diesen Code nicht erneut anzeigen. Ohne sie können Sie ein vergessenes Passwort nicht zurücksetzen.",
+    "old": "Ihr bisheriger Wiederherstellungscode ist nicht mehr gültig.",
+    "manual": "Das automatische Kopieren ist fehlgeschlagen. Wählen Sie den Code aus und kopieren Sie ihn manuell.",
+    "explain": "So lesen Sie diese Zahlen",
+    "days": "Aktive Tage",
+    "counts": "Jede aufgezeichnete Krafteinheit zählt einmal. Zwei Sitzungen an einem Tag zählen als ein aktiver Tag. Cardio ist nicht inbegriffen.",
+    "sets": "Es zählen nur aufgezeichnete Sätze. Eine Sitzung kann keine festgelegten Details haben.",
+    "missing": "Für einige Sitzungen sind keine Details festgelegt.",
+    "pr": "Ihr erstes Ergebnis legt eine Basislinie fest. Durch das Übertreffen des Bestgewichts und der Wiederholungen der Vorwoche können zwei Rekorde für eine Übung erzielt werden. Zeitgesteuerte Übungen erfordern Sekunden.",
+    "streak": "Aufeinanderfolgende Wochen mit mindestens einem aufgezeichneten Training. Sie haben bis Ende dieser Woche Zeit, Ihre Erfolgsserie fortzusetzen.",
+    "keep": "Zeichnen Sie diese Woche ein Training auf, um Ihre Erfolgsserie aufrechtzuerhalten.",
+    "wait": "Analyse läuft. Dein Plan bleibt unverändert.",
+    "slowAI": "Das dauert länger als gewöhnlich. Sie können mit Ihrem aktuellen Plan beginnen.",
+    "cancel": "Analyse abbrechen",
+    "continueAI": "Beginnen Sie mit meinem aktuellen Plan",
+    "cancelled": "Rezension abgebrochen. Ihr Plan bleibt unverändert.",
+    "same": "Ihr Plan bleibt unverändert.",
+    "busy": "Der Trainer ist derzeit nicht verfügbar. Versuchen Sie es später noch einmal.",
+    "quota": "Zu viele Anfragen. Warten Sie eine Minute, bevor Sie es erneut versuchen.",
+    "offline": "Es konnte keine Verbindung hergestellt werden. Überprüfen Sie Ihre Internetverbindung.",
+    "timeout": "Die Überprüfung ist abgelaufen. Versuchen Sie es später noch einmal.",
+    "wall": [
+      "Stellen Sie sich mit den Handflächen auf Brusthöhe vor eine Wand.",
+      "Beugen Sie Ihre Ellbogen, um sich der Wand zu nähern, und drücken Sie sie dann zurück.",
+      "Halten Sie Ihren Körper gerade. Treten Sie näher heran, um es einfacher zu machen."
+    ],
+    "knees": [
+      "Knien Sie sich auf eine Matte, die Hände sind etwas breiter als Ihre Schultern.",
+      "Senken Sie Ihre Brust langsam und drücken Sie sie dann wieder nach oben.",
+      "Halten Sie Ihre Knie, Hüften und Schultern in einer Linie."
+    ],
+    "incline": [
+      "Legen Sie beide Hände auf eine feste Arbeitsfläche. Treten Sie zurück.",
+      "Senken Sie Ihre Brust zwischen Ihren Händen und drücken Sie sie wieder nach oben.",
+      "Halten Sie Ihre Hüften auf einer Linie mit Ihren Schultern und Fersen."
+    ],
+    "push": [
+      "Stütze dich auf die Handflächen und Zehenspitzen. Stelle die Hände etwas weiter als schulterbreit auf.",
+      "Beugen Sie Ihre Ellenbogen leicht nach hinten, senken Sie Ihre Brust und drücken Sie sie wieder nach oben.",
+      "Halten Sie Ihre Hüften auf gleicher Höhe mit Ihrem Oberkörper."
+    ],
+    "slow": [
+      "Stütze dich auf die Handflächen und Zehenspitzen. Stelle die Hände etwas weiter als schulterbreit auf.",
+      "Senken Sie Ihre Brust für drei Sekunden, halten Sie kurz inne und drücken Sie nach oben.",
+      "Halten Sie Ihren Körper durchgehend gerade."
+    ],
+    "chair": [
+      "Setzen Sie sich mit flachen Füßen auf einen stabilen Stuhl an einer Wand.",
+      "Lehnen Sie sich leicht nach vorne, stehen Sie auf und setzen Sie sich dann langsam hin.",
+      "Halten Sie Ihre Füße flach. Nutzen Sie bei Bedarf Unterstützung."
+    ],
+    "squat": [
+      "Stehen Sie mit etwa schulterbreit auseinander stehenden Füßen.",
+      "Beugen Sie Ihre Knie und Hüften und stehen Sie dann langsam auf.",
+      "Halten Sie Ihre Fersen unten und die Knie zeigen in Richtung Ihrer Zehen."
+    ],
+    "split": [
+      "Stehen Sie mit einem Fuß nach vorne und halten Sie sich an einer festen Stütze fest.",
+      "Beugen Sie beide Knie, um sie gerade nach unten zu senken, und heben Sie sich dann wieder auf. Seiten wechseln.",
+      "Halten Sie die vordere Ferse unten und bleiben Sie im Gleichgewicht."
+    ],
+    "hinge": [
+      "Stehen Sie aufrecht mit leicht gebeugten Knien.",
+      "Schieben Sie Ihre Hüften nach hinten und kehren Sie dann zum Stehen zurück.",
+      "Halten Sie Ihren Rücken neutral. Lehnen Sie sich oben nicht zurück."
+    ],
+    "bridge": [
+      "Legen Sie sich mit gebeugten Knien und flachen Füßen auf den Rücken.",
+      "Drücken Sie durch Ihre Fersen, heben Sie Ihre Hüften an und senken Sie sie langsam ab.",
+      "Vermeiden Sie es, Ihren unteren Rücken zu krümmen."
+    ],
+    "calf": [
+      "Stehen Sie auf einer stabilen Stütze.",
+      "Heben Sie Ihre Fersen an, halten Sie inne und senken Sie sie dann langsam ab.",
+      "Halten Sie Ihr Gewicht gleichmäßig auf beide Füße verteilt."
+    ],
+    "deadbug": [
+      "Legen Sie sich mit erhobenen Armen und gebeugten Knien über die Hüfte auf den Rücken.",
+      "Strecken Sie langsam den gegenüberliegenden Arm und das gegenüberliegende Bein aus, kehren Sie zurück und wechseln Sie die Seite.",
+      "Verhindern Sie, dass sich Ihr unterer Rücken wölbt."
+    ],
+    "bird": [
+      "Beginnen Sie auf Händen und Knien.",
+      "Greifen Sie mit einem Arm nach vorne und mit dem anderen Bein nach hinten. Zurückkehren und wechseln.",
+      "Halten Sie Ihre Hüften gerade."
+    ],
+    "plank": [
+      "Legen Sie Ihre Unterarme mit den Ellbogen unter den Schultern auf den Boden.",
+      "Heben Sie Ihre Hüften an und halten Sie eine gerade Linie vom Kopf bis zu den Fersen.",
+      "Atmen Sie weiter und lassen Sie die Hüfte nicht hängen."
+    ],
+    "towel": [
+      "Setzen Sie sich aufrecht hin und halten Sie mit der anderen Hand ein Handgelenk.",
+      "Ziehen Sie den Ellenbogen gegen den leichten Widerstand Ihrer Hand zurück. Kehren Sie zurück und wechseln Sie die Seite.",
+      "Halten Sie Ihren Oberkörper ruhig."
+    ],
+    "crunch": [
+      "Legen Sie sich auf den Rücken, die Knie sind gebeugt und die Füße stehen auf dem Boden.",
+      "Heben Sie Ihre Schultern leicht an und senken Sie sie langsam ab.",
+      "Ziehen Sie nicht am Hals."
+    ],
+    "heelTap": [
+      "Legen Sie sich auf den Rücken und heben Sie die Knie über die Hüfte.",
+      "Senken Sie einen Fuß, um den Boden zu berühren, kehren Sie zurück und wechseln Sie ab.",
+      "Halten Sie Ihren unteren Rücken ruhig."
+    ],
+    "curl": [
+      "Halten Sie die Hanteln seitlich mit den Handflächen nach innen.",
+      "Beugen Sie die Ellbogen, um die Gewichte anzuheben, und senken Sie sie dann langsam ab.",
+      "Halten Sie Ihre Ellbogen geschlossen, ohne Ihren Oberkörper zu schwingen."
+    ],
+    "goblet": [
+      "Stehen Sie mit einer Hantel nah an Ihrer Brust.",
+      "Beugen Sie Ihre Hüften und Knie und drücken Sie dann durch Ihre Füße, um aufzustehen.",
+      "Halten Sie das Gewicht nahe beieinander und die Fersen unten."
+    ],
+    "lateral": [
+      "Stehen Sie mit leichten Hanteln an Ihrer Seite.",
+      "Heben Sie Ihre Arme leicht nach vorne auf Schulterhöhe und senken Sie sie dann ab.",
+      "Halten Sie die Ellenbogen leicht gebeugt und vermeiden Sie Schwingbewegungen."
+    ]
+  },
+  "es": {
+    "pain": "Deténgase si siente dolor o pierde el control.",
+    "warning": "Si siente dolor, deje de hacer ejercicio. No intentes otra variación para superar el dolor.",
+    "setup": "Posición inicial",
+    "move": "Ejecución",
+    "check": "Revisa tu postura",
+    "easy": "Opción más fácil",
+    "switch": "Usa este ejercicio",
+    "planOnly": "Cambie los ejercicios en el plan antes de comenzar.",
+    "confirm": "Guardé mi código de recuperación en un lugar seguro.",
+    "once": "No puedes volver a ver este código. Sin él no puedes restablecer una contraseña olvidada.",
+    "old": "Su código de recuperación anterior ya no es válido.",
+    "manual": "La copia automática falló. Seleccione el código y cópielo manualmente.",
+    "explain": "Cómo leer estos números",
+    "days": "Días activos",
+    "counts": "Cada sesión de fuerza registrada cuenta una vez. Dos sesiones en un día cuentan como un día activo. Cardio no está incluido.",
+    "sets": "Sólo cuentan los conjuntos grabados. Una sesión no puede tener detalles establecidos.",
+    "missing": "Algunas sesiones no tienen detalles establecidos.",
+    "pr": "Su primer resultado establece una línea de base. Superar el mejor peso y las repeticiones de la semana anterior puede conseguir dos récords en un ejercicio. Los ejercicios cronometrados utilizan segundos.",
+    "streak": "Semanas consecutivas con al menos un entrenamiento grabado. Tienes hasta el final de esta semana para mantener tu racha.",
+    "keep": "Graba un entrenamiento esta semana para mantener tu racha.",
+    "wait": "Todavía revisando. Tu plan no ha cambiado.",
+    "slowAI": "Esto está tardando más de lo habitual. Puedes comenzar con tu plan actual.",
+    "cancel": "Cancelar análisis",
+    "continueAI": "Empezar con mi plan actual",
+    "cancelled": "Revisión cancelada. Tu plan no ha cambiado.",
+    "same": "Tu plan no ha cambiado.",
+    "busy": "El entrenador no está disponible en estos momentos. Vuelve a intentarlo más tarde.",
+    "quota": "Demasiadas solicitudes. Espere un minuto antes de volver a intentarlo.",
+    "offline": "No se pudo conectar. Verifique su conexión a Internet.",
+    "timeout": "La revisión expiró. Vuelve a intentarlo más tarde.",
+    "wall": [
+      "Mire hacia una pared con las palmas a la altura del pecho.",
+      "Doble los codos para acercarse a la pared y luego empuje hacia atrás.",
+      "Mantén tu cuerpo recto. Acércate para hacerlo más fácil."
+    ],
+    "knees": [
+      "Arrodíllate sobre una colchoneta con las manos un poco más anchas que los hombros.",
+      "Baje el pecho lentamente y luego presione hacia arriba.",
+      "Mantenga las rodillas, las caderas y los hombros alineados."
+    ],
+    "incline": [
+      "Coloque ambas manos sobre una encimera fija. Paso atrás.",
+      "Baje el pecho entre las manos y empuje hacia arriba.",
+      "Mantenga las caderas alineadas con los hombros y los talones."
+    ],
+    "push": [
+      "Apoya las palmas de las manos y las puntas de los pies en el suelo. Separa las manos un poco más que el ancho de los hombros.",
+      "Doble los codos ligeramente hacia atrás, baje el pecho y empuje hacia arriba.",
+      "Mantenga sus caderas al nivel de su torso."
+    ],
+    "slow": [
+      "Apoya las palmas de las manos y las puntas de los pies en el suelo. Separa las manos un poco más que el ancho de los hombros.",
+      "Baje el pecho durante tres segundos, haga una breve pausa y presione hacia arriba.",
+      "Mantenga su cuerpo recto en todo momento."
+    ],
+    "chair": [
+      "Siéntese en una silla resistente contra la pared, con los pies apoyados.",
+      "Inclínese ligeramente hacia adelante, levántese y luego siéntese lentamente.",
+      "Mantenga los pies planos. Utilice apoyo si es necesario."
+    ],
+    "squat": [
+      "Párese con los pies separados aproximadamente al ancho de los hombros.",
+      "Doble las rodillas y las caderas y luego levántese lentamente.",
+      "Mantenga los talones hacia abajo y las rodillas apuntando en la dirección de los dedos de los pies."
+    ],
+    "split": [
+      "Colócate con un pie adelante y sujétate a un apoyo fijo.",
+      "Doble ambas rodillas para bajar hacia abajo y luego levántese. Cambia de lado.",
+      "Mantenga el talón delantero hacia abajo y mantenga el equilibrio."
+    ],
+    "hinge": [
+      "Párese erguido con las rodillas ligeramente dobladas.",
+      "Empuja las caderas hacia atrás y luego vuelve a ponerte de pie.",
+      "Mantenga la espalda neutral. No te recuestes en la cima."
+    ],
+    "bridge": [
+      "Acuéstese boca arriba con las rodillas dobladas y los pies planos.",
+      "Presione con los talones, levante las caderas y bájelas lentamente.",
+      "Evite arquear la zona lumbar."
+    ],
+    "calf": [
+      "Párese sosteniendo un soporte estable.",
+      "Levanta los talones, haz una pausa y luego bájalos lentamente.",
+      "Mantenga su peso distribuido uniformemente en ambos pies."
+    ],
+    "deadbug": [
+      "Acuéstese boca arriba con los brazos levantados y las rodillas dobladas por encima de las caderas.",
+      "Extienda lentamente el brazo y la pierna opuestos, regrese y cambie de lado.",
+      "Evite que la zona lumbar se arquee."
+    ],
+    "bird": [
+      "Comience sobre manos y rodillas.",
+      "Estire un brazo hacia adelante y hacia atrás con la pierna opuesta. Regresar y cambiar.",
+      "Mantén tus caderas niveladas."
+    ],
+    "plank": [
+      "Coloque los antebrazos en el suelo con los codos debajo de los hombros.",
+      "Levanta las caderas y mantén una línea recta desde la cabeza hasta los talones.",
+      "Sigue respirando y evita dejar caer las caderas."
+    ],
+    "towel": [
+      "Siéntate erguido y sujeta una muñeca con la otra mano.",
+      "Tire del codo hacia atrás contra una ligera resistencia de la mano. Regrese y cambie de lado.",
+      "Mantén tu torso quieto."
+    ],
+    "crunch": [
+      "Acuéstese boca arriba con las rodillas dobladas y los pies en el suelo.",
+      "Levanta ligeramente los hombros y bájalos lentamente.",
+      "No tire del cuello."
+    ],
+    "heelTap": [
+      "Acuéstese boca arriba con las rodillas dobladas y elevadas por encima de las caderas.",
+      "Baje un pie para golpear el suelo, regrese y alterne.",
+      "Mantenga la espalda baja quieta."
+    ],
+    "curl": [
+      "Sostenga las mancuernas a los costados con las palmas hacia adentro.",
+      "Doble los codos para levantar las pesas y luego bájelas lentamente.",
+      "Mantenga los codos juntos sin balancear el torso."
+    ],
+    "goblet": [
+      "Párate con una mancuerna cerca de tu pecho.",
+      "Doble las caderas y las rodillas, luego presione con los pies para ponerse de pie.",
+      "Mantenga el peso cerca y los talones hacia abajo."
+    ],
+    "lateral": [
+      "Párese con mancuernas livianas a los costados.",
+      "Levante los brazos ligeramente hacia adelante a los costados hasta la altura de los hombros, luego bájelos.",
+      "Mantenga los codos ligeramente doblados y evite balancearse."
+    ]
+  },
+  "fa": {
+    "pain": "اگر احساس درد کردید یا کنترل خود را از دست دادید متوقف شوید.",
+    "warning": "اگر احساس درد کردید، ورزش را متوقف کنید. تغییر دیگری را برای فشار دادن به درد امتحان نکنید.",
+    "setup": "موقعیت شروع",
+    "move": "اجرای حرکت",
+    "check": "بررسی وضعیت بدن",
+    "easy": "گزینه ساده تر",
+    "switch": "از این تمرین استفاده کنید",
+    "planOnly": "قبل از شروع تمرینات را در برنامه تغییر دهید.",
+    "confirm": "من کد بازیابی خود را در مکانی امن ذخیره کردم.",
+    "once": "شما نمی توانید این کد را دوباره مشاهده کنید. بدون آن نمی توانید رمز عبور فراموش شده را بازنشانی کنید.",
+    "old": "کد بازیابی قبلی شما دیگر معتبر نیست.",
+    "manual": "کپی خودکار ناموفق بود. کد را انتخاب کرده و به صورت دستی کپی کنید.",
+    "explain": "نحوه خواندن این اعداد",
+    "days": "روزهای فعال",
+    "counts": "هر جلسه قدرت ثبت شده یک بار به حساب می آید. دو جلسه در یک روز به عنوان یک روز فعال محسوب می شود. کاردیو شامل نمی شود.",
+    "sets": "فقط ست های ضبط شده به حساب می آیند. یک جلسه نمی تواند جزئیات مشخصی داشته باشد.",
+    "missing": "برخی از جلسات جزئیات مشخصی ندارند.",
+    "pr": "اولین نتیجه شما یک خط پایه را تعیین می کند. شکست دادن بهترین وزنه و تکرارهای هفته قبل می تواند دو رکورد برای یک تمرین کسب کند. تمرینات زمان بندی شده از ثانیه استفاده می کنند.",
+    "streak": "هفته های متوالی با حداقل یک تمرین ثبت شده. تا پایان این هفته فرصت دارید تا خط خود را حفظ کنید.",
+    "keep": "این هفته یک تمرین را ثبت کنید تا خط خود را حفظ کنید.",
+    "wait": "هنوز در حال بررسی است. برنامه شما بدون تغییر است.",
+    "slowAI": "این بیشتر از حد معمول طول می کشد. می توانید با برنامه فعلی خود شروع کنید.",
+    "cancel": "لغو تحلیل",
+    "continueAI": "با برنامه فعلی من شروع کنید",
+    "cancelled": "بازبینی لغو شد. برنامه شما بدون تغییر است.",
+    "same": "برنامه شما بدون تغییر است.",
+    "busy": "مربی در حال حاضر در دسترس نیست. بعداً دوباره امتحان کنید.",
+    "quota": "درخواست های خیلی زیاد قبل از تلاش مجدد، یک دقیقه صبر کنید.",
+    "offline": "وصل نشد. اتصال اینترنت خود را بررسی کنید.",
+    "timeout": "بازبینی به پایان رسید. بعداً دوباره امتحان کنید.",
+    "wall": [
+      "با کف دست ها در ارتفاع سینه روبرو شوید.",
+      "آرنج خود را خم کنید تا به دیوار نزدیک شوید، سپس به عقب فشار دهید.",
+      "بدن خود را صاف نگه دارید. برای سهولت بیشتر به آن نزدیک شوید."
+    ],
+    "knees": [
+      "روی یک تشک زانو بزنید و دست ها کمی بیشتر از شانه هایتان بازتر باشد.",
+      "قفسه سینه خود را به آرامی پایین بیاورید، سپس به سمت بالا فشار دهید.",
+      "زانوها، باسن و شانه های خود را در یک راستا نگه دارید."
+    ],
+    "incline": [
+      "هر دو دست را روی یک پیشخوان ثابت قرار دهید. به عقب برگرد",
+      "قفسه سینه خود را بین دستان خود پایین بیاورید و به سمت بالا فشار دهید.",
+      "باسن خود را در راستای شانه ها و پاشنه پا نگه دارید."
+    ],
+    "push": [
+      "روی کف دست‌ها و پنجه‌های پا تکیه کن. دست‌ها را کمی بازتر از عرض شانه‌ها بگذار.",
+      "آرنج خود را کمی به عقب خم کنید، سینه خود را پایین بیاورید و به سمت بالا فشار دهید.",
+      "باسن خود را در سطح بالاتنه نگه دارید."
+    ],
+    "slow": [
+      "روی کف دست‌ها و پنجه‌های پا تکیه کن. دست‌ها را کمی بازتر از عرض شانه‌ها بگذار.",
+      "قفسه سینه خود را به مدت سه ثانیه پایین بیاورید، کمی مکث کنید و فشار دهید.",
+      "بدن خود را صاف نگه دارید."
+    ],
+    "chair": [
+      "روی یک صندلی محکم کنار دیوار بنشینید، پاها را صاف کنید.",
+      "کمی به جلو خم شوید، بایستید، سپس به آرامی بنشینید.",
+      "پاهای خود را صاف نگه دارید. در صورت نیاز از پشتیبانی استفاده کنید."
+    ],
+    "squat": [
+      "بایستید و پاها را به اندازه عرض شانه باز کنید.",
+      "زانوها و باسن خود را خم کنید، سپس به آرامی بایستید.",
+      "پاشنه پاها را پایین نگه دارید و زانوها را در جهت انگشتان پا قرار دهید."
+    ],
+    "split": [
+      "با یک پا به جلو بایستید و یک تکیه گاه ثابت نگه دارید.",
+      "هر دو زانو را خم کنید تا مستقیماً پایین بیایید، سپس بلند شوید. طرفین را عوض کنید.",
+      "پاشنه جلویی را پایین نگه دارید و تعادل خود را حفظ کنید."
+    ],
+    "hinge": [
+      "با زانوهای کمی خمیده بایستید.",
+      "باسن خود را به عقب فشار دهید، سپس به حالت ایستاده برگردید.",
+      "پشت خود را خنثی نگه دارید. از بالا به عقب خم نکنید."
+    ],
+    "bridge": [
+      "به پشت دراز بکشید و زانوها را خم کنید و پاها را صاف کنید.",
+      "پاشنه های خود را فشار دهید، باسن خود را بلند کرده و به آرامی پایین بیاورید.",
+      "از قوس دادن به قسمت پایین کمر خودداری کنید."
+    ],
+    "calf": [
+      "بایستید و یک تکیه گاه ثابت نگه دارید.",
+      "پاشنه های خود را بلند کنید، مکث کنید، سپس به آرامی پایین بیایید.",
+      "وزن خود را به طور مساوی بین هر دو پا تقسیم کنید."
+    ],
+    "deadbug": [
+      "به پشت دراز بکشید و دست ها را بالا ببرید و زانوها را بالای باسن خم کنید.",
+      "به آرامی دست و پای مخالف را دراز کنید، برگردید و طرف را عوض کنید.",
+      "قسمت پایین کمر خود را از قوس نگه دارید."
+    ],
+    "bird": [
+      "از دست و زانو شروع کنید.",
+      "با یک دست به جلو و با پای مخالف به عقب برسید. برگردید و تغییر دهید.",
+      "باسن خود را در سطح نگه دارید."
+    ],
+    "plank": [
+      "ساعدهای خود را با آرنج زیر شانه ها روی زمین قرار دهید.",
+      "باسن خود را بالا بیاورید و یک خط مستقیم از سر تا پاشنه نگه دارید.",
+      "به نفس کشیدن ادامه دهید و از افتادن باسن خودداری کنید."
+    ],
+    "towel": [
+      "صاف بنشینید و یک مچ دست را با دست دیگر خود بگیرید.",
+      "آرنج را در برابر مقاومت نوری دست خود به عقب بکشید. برگردید و طرف را عوض کنید.",
+      "نیم تنه خود را ثابت نگه دارید."
+    ],
+    "crunch": [
+      "به پشت دراز بکشید و زانوها را خم کنید و پاها را روی زمین بگذارید.",
+      "شانه های خود را کمی بالا بیاورید و به آرامی پایین بیاورید.",
+      "گردن خود را نکشید."
+    ],
+    "heelTap": [
+      "به پشت دراز بکشید و زانوهای خمیده را بالای باسن خود قرار دهید.",
+      "یک پا را پایین بیاورید تا به زمین ضربه بزنید، برگردید و متناوب کنید.",
+      "پایین کمر خود را ثابت نگه دارید."
+    ],
+    "curl": [
+      "دمبل ها را در دو طرف خود بگیرید و کف دست ها به سمت داخل باشد.",
+      "برای بلند کردن وزنه ها، آرنج خود را خم کنید، سپس به آرامی پایین بیاورید.",
+      "آرنج خود را بدون تکان دادن بالاتنه نزدیک نگه دارید."
+    ],
+    "goblet": [
+      "بایستید و یک دمبل به سینه نزدیک کنید.",
+      "باسن و زانوهای خود را خم کنید، سپس پاهای خود را فشار دهید تا بایستید.",
+      "وزنه را نزدیک نگه دارید و پاشنه های خود را پایین نگه دارید."
+    ],
+    "lateral": [
+      "بایستید و دمبل های سبک را در پهلوی خود قرار دهید.",
+      "بازوهای خود را کمی به سمت جلو از پهلوها تا ارتفاع شانه بلند کنید، سپس پایین بیاورید.",
+      "آرنج ها را کمی خم نگه دارید و از تاب خوردن خودداری کنید."
+    ]
+  },
+  "fr": {
+    "pain": "Arrêtez-vous si vous ressentez de la douleur ou si vous perdez le contrôle.",
+    "warning": "Si vous ressentez de la douleur, arrêtez de faire de l'exercice. N'essayez pas une autre variante pour surmonter la douleur.",
+    "setup": "Position de départ",
+    "move": "Exécution",
+    "check": "Posture à vérifier",
+    "easy": "Option plus simple",
+    "switch": "Utilisez cet exercice",
+    "planOnly": "Modifiez les exercices dans le plan avant de commencer.",
+    "confirm": "J'ai enregistré mon code de récupération dans un endroit sûr.",
+    "once": "Vous ne pouvez plus afficher ce code. Sans cela, vous ne pouvez pas réinitialiser un mot de passe oublié.",
+    "old": "Votre précédent code de récupération n'est plus valide.",
+    "manual": "La copie automatique a échoué. Sélectionnez le code et copiez-le manuellement.",
+    "explain": "Comment lire ces chiffres",
+    "days": "Journées actives",
+    "counts": "Chaque séance de musculation enregistrée compte une fois. Deux séances sur une journée comptent comme une journée active. Le cardio n'est pas inclus.",
+    "sets": "Seuls les sets enregistrés comptent. Une session ne peut avoir aucun détail défini.",
+    "missing": "Certaines sessions n'ont pas de détails définis.",
+    "pr": "Votre premier résultat définit une référence. Battre le meilleur poids et les meilleures répétitions de la semaine précédente peut rapporter deux records pour un exercice. Les exercices chronométrés utilisent des secondes.",
+    "streak": "Semaines consécutives avec au moins un entraînement enregistré. Vous avez jusqu'à la fin de cette semaine pour poursuivre votre série.",
+    "keep": "Enregistrez une séance d’entraînement cette semaine pour maintenir votre séquence.",
+    "wait": "Analyse en cours. Votre programme reste inchangé.",
+    "slowAI": "Cela prend plus de temps que d'habitude. Vous pouvez commencer avec votre forfait actuel.",
+    "cancel": "Annuler l’analyse",
+    "continueAI": "Commencer avec mon forfait actuel",
+    "cancelled": "Revue annulée. Votre forfait est inchangé.",
+    "same": "Votre forfait est inchangé.",
+    "busy": "L'entraîneur n'est pas disponible pour le moment. Réessayez plus tard.",
+    "quota": "Trop de demandes. Attendez une minute avant de réessayer.",
+    "offline": "Impossible de se connecter. Vérifiez votre connexion Internet.",
+    "timeout": "L'examen a expiré. Réessayez plus tard.",
+    "wall": [
+      "Faites face à un mur avec vos paumes à hauteur de poitrine.",
+      "Pliez vos coudes pour vous approcher du mur, puis repoussez.",
+      "Gardez votre corps droit. Rapprochez-vous pour faciliter les choses."
+    ],
+    "knees": [
+      "Agenouillez-vous sur un tapis avec les mains juste plus larges que vos épaules.",
+      "Abaissez lentement votre poitrine, puis appuyez vers le haut.",
+      "Gardez vos genoux, vos hanches et vos épaules alignés."
+    ],
+    "incline": [
+      "Placez les deux mains sur un comptoir fixe. Reculer.",
+      "Abaissez votre poitrine entre vos mains et remontez.",
+      "Gardez vos hanches alignées avec vos épaules et vos talons."
+    ],
+    "push": [
+      "Prenez appui sur les paumes et les pointes de pieds. Écartez les mains un peu plus que la largeur des épaules.",
+      "Pliez légèrement vos coudes vers l'arrière, abaissez votre poitrine et remontez.",
+      "Gardez vos hanches au niveau de votre torse."
+    ],
+    "slow": [
+      "Prenez appui sur les paumes et les pointes de pieds. Écartez les mains un peu plus que la largeur des épaules.",
+      "Abaissez votre poitrine pendant trois secondes, faites une brève pause et appuyez vers le haut.",
+      "Gardez votre corps droit partout."
+    ],
+    "chair": [
+      "Asseyez-vous sur une chaise solide contre un mur, les pieds à plat.",
+      "Penchez-vous légèrement en avant, levez-vous, puis asseyez-vous lentement.",
+      "Gardez vos pieds à plat. Utilisez l’assistance si nécessaire."
+    ],
+    "squat": [
+      "Tenez-vous debout, les pieds écartés à la largeur des épaules.",
+      "Pliez les genoux et les hanches, puis levez-vous lentement.",
+      "Gardez vos talons baissés et vos genoux pointés dans la direction de vos orteils."
+    ],
+    "split": [
+      "Tenez-vous debout avec un pied en avant et tenez un support fixe.",
+      "Pliez les deux genoux pour descendre tout droit, puis relevez-vous. Changez de côté.",
+      "Gardez le talon avant baissé et restez en équilibre."
+    ],
+    "hinge": [
+      "Tenez-vous droit, les genoux légèrement pliés.",
+      "Repoussez vos hanches, puis revenez debout.",
+      "Gardez votre dos neutre. Ne vous penchez pas en arrière au sommet."
+    ],
+    "bridge": [
+      "Allongez-vous sur le dos, les genoux pliés et les pieds à plat.",
+      "Appuyez sur vos talons, soulevez vos hanches et abaissez-les lentement.",
+      "Évitez de cambrer le bas du dos."
+    ],
+    "calf": [
+      "Tenez-vous debout en tenant un support stable.",
+      "Soulevez vos talons, faites une pause, puis abaissez-vous lentement.",
+      "Gardez votre poids réparti uniformément sur les deux pieds."
+    ],
+    "deadbug": [
+      "Allongez-vous sur le dos, les bras levés et les genoux pliés au-dessus de vos hanches.",
+      "Étendez lentement le bras et la jambe opposés, revenez et changez de côté.",
+      "Empêchez le bas de votre dos de se cambrer."
+    ],
+    "bird": [
+      "Commencez à quatre pattes.",
+      "Tendez la main vers l'avant avec un bras et vers l'arrière avec la jambe opposée. Revenez et changez.",
+      "Gardez vos hanches au niveau."
+    ],
+    "plank": [
+      "Placez vos avant-bras sur le sol avec les coudes sous les épaules.",
+      "Soulevez vos hanches et maintenez une ligne droite de la tête aux talons.",
+      "Continuez à respirer et évitez de laisser tomber vos hanches."
+    ],
+    "towel": [
+      "Asseyez-vous droit et tenez un poignet avec votre autre main.",
+      "Tirez le coude vers l'arrière contre une légère résistance de votre main. Revenez et changez de côté.",
+      "Gardez votre torse immobile."
+    ],
+    "crunch": [
+      "Allongez-vous sur le dos, les genoux pliés et les pieds au sol.",
+      "Soulevez légèrement vos épaules et abaissez-les lentement.",
+      "Ne tirez pas sur votre cou."
+    ],
+    "heelTap": [
+      "Allongez-vous sur le dos avec les genoux pliés relevés au-dessus de vos hanches.",
+      "Abaissez un pied pour taper sur le sol, revenez et alternez.",
+      "Gardez le bas du dos immobile."
+    ],
+    "curl": [
+      "Tenez les haltères à vos côtés avec les paumes tournées vers l’intérieur.",
+      "Pliez vos coudes pour soulever les poids, puis abaissez-les lentement.",
+      "Gardez vos coudes serrés sans balancer votre torse."
+    ],
+    "goblet": [
+      "Tenez-vous debout avec un haltère près de votre poitrine.",
+      "Pliez vos hanches et vos genoux, puis appuyez sur vos pieds pour vous lever.",
+      "Gardez le poids près et les talons baissés."
+    ],
+    "lateral": [
+      "Tenez-vous debout avec des haltères légers à vos côtés.",
+      "Soulevez légèrement vos bras vers l’avant de vos côtés jusqu’à la hauteur des épaules, puis abaissez-les.",
+      "Gardez les coudes légèrement pliés et évitez de vous balancer."
+    ]
+  },
+  "hi": {
+    "pain": "यदि आपको दर्द महसूस हो या आप नियंत्रण खो दें तो रुकें।",
+    "warning": "यदि आपको दर्द महसूस हो तो व्यायाम करना बंद कर दें। दर्द से राहत पाने के लिए किसी अन्य बदलाव की कोशिश न करें।",
+    "setup": "प्रारंभिक स्थिति",
+    "move": "कैसे करें",
+    "check": "मुद्रा जाँचें",
+    "easy": "आसान विकल्प",
+    "switch": "इस अभ्यास का प्रयोग करें",
+    "planOnly": "अभ्यास शुरू करने से पहले योजना में बदलाव करें।",
+    "confirm": "मैंने अपना पुनर्प्राप्ति कोड सुरक्षित स्थान पर सहेजा है।",
+    "once": "आप इस कोड को दोबारा नहीं देख सकते. इसके बिना आप भूले हुए पासवर्ड को रीसेट नहीं कर सकते।",
+    "old": "आपका पिछला पुनर्प्राप्ति कोड अब मान्य नहीं है.",
+    "manual": "स्वचालित प्रतिलिपि विफल रही. कोड का चयन करें और इसे मैन्युअल रूप से कॉपी करें।",
+    "explain": "इन नंबरों को कैसे पढ़ें",
+    "days": "सक्रिय दिन",
+    "counts": "प्रत्येक रिकॉर्ड किया गया शक्ति सत्र एक बार गिना जाता है। एक दिन में दो सत्र एक सक्रिय दिन के रूप में गिने जाते हैं। कार्डियो शामिल नहीं है.",
+    "sets": "केवल रिकॉर्ड किए गए सेट ही गिने जाते हैं। किसी सत्र में कोई सेट विवरण नहीं हो सकता.",
+    "missing": "कुछ सत्रों में कोई निर्धारित विवरण नहीं है.",
+    "pr": "आपका पहला परिणाम एक आधार रेखा निर्धारित करता है। पिछले सप्ताह के सर्वश्रेष्ठ वजन को हराकर और दोहराव करके एक व्यायाम के लिए दो रिकॉर्ड अर्जित किए जा सकते हैं। समयबद्ध अभ्यास सेकंड का उपयोग करते हैं।",
+    "streak": "कम से कम एक रिकॉर्डेड वर्कआउट के साथ लगातार सप्ताह। आपके पास अपनी लय बरकरार रखने के लिए इस सप्ताह के अंत तक का समय है।",
+    "keep": "अपना क्रम बनाए रखने के लिए इस सप्ताह एक वर्कआउट रिकॉर्ड करें।",
+    "wait": "अभी भी समीक्षा कर रहा हूं. आपकी योजना अपरिवर्तित है.",
+    "slowAI": "इसमें अपेक्षाकृत अधिक समय लग रहा है। आप अपनी वर्तमान योजना से शुरुआत कर सकते हैं.",
+    "cancel": "विश्लेषण रद्द करें",
+    "continueAI": "मेरी वर्तमान योजना से प्रारंभ करें",
+    "cancelled": "समीक्षा रद्द कर दी गई. आपकी योजना अपरिवर्तित है.",
+    "same": "आपकी योजना अपरिवर्तित है.",
+    "busy": "कोच अभी उपलब्ध नहीं है. बाद में पुन: प्रयास।",
+    "quota": "बहुत सारे अनुरोध. दोबारा प्रयास करने से पहले एक मिनट रुकें।",
+    "offline": "कनेक्ट नहीं हो सका। अपना इंटरनेट कनेक्शन जांचें.",
+    "timeout": "समीक्षा का समय समाप्त हो गया. बाद में पुन: प्रयास।",
+    "wall": [
+      "अपनी हथेलियों को छाती की ऊंचाई पर रखते हुए दीवार की ओर मुंह करें।",
+      "दीवार के पास जाने के लिए अपनी कोहनियों को मोड़ें, फिर पीछे की ओर धकेलें।",
+      "अपने शरीर को सीधा रखें. इसे आसान बनाने के लिए करीब कदम बढ़ाएं।"
+    ],
+    "knees": [
+      "हाथों को अपने कंधों से थोड़ा चौड़ा रखते हुए चटाई पर घुटनों के बल बैठें।",
+      "अपनी छाती को धीरे-धीरे नीचे करें, फिर वापस ऊपर की ओर दबाएं।",
+      "अपने घुटनों, कूल्हों और कंधों को एक सीध में रखें।"
+    ],
+    "incline": [
+      "दोनों हाथों को एक निश्चित काउंटर पर रखें। कदम पीछे खींचना।",
+      "अपनी छाती को अपने हाथों के बीच नीचे करें और वापस ऊपर की ओर धकेलें।",
+      "अपने कूल्हों को अपने कंधों और एड़ियों के अनुरूप रखें।"
+    ],
+    "push": [
+      "हथेलियों और पैर की उंगलियों पर शरीर का भार रखें। हाथों को कंधों से थोड़ा अधिक चौड़ा रखें।",
+      "अपनी कोहनियों को थोड़ा पीछे की ओर मोड़ें, अपनी छाती को नीचे करें और पीछे की ओर धकेलें।",
+      "अपने कूल्हों को अपने धड़ के साथ समतल रखें।"
+    ],
+    "slow": [
+      "हथेलियों और पैर की उंगलियों पर शरीर का भार रखें। हाथों को कंधों से थोड़ा अधिक चौड़ा रखें।",
+      "तीन सेकंड के लिए अपनी छाती को नीचे करें, थोड़ी देर रुकें और ऊपर की ओर दबाएं।",
+      "अपने शरीर को पूरे समय सीधा रखें।"
+    ],
+    "chair": [
+      "दीवार के सामने एक मजबूत कुर्सी पर बैठें, पैर सपाट।",
+      "थोड़ा आगे झुकें, खड़े हो जाएं, फिर धीरे-धीरे बैठ जाएं।",
+      "अपने पैरों को सपाट रखें. यदि आवश्यक हो तो समर्थन का प्रयोग करें."
+    ],
+    "squat": [
+      "पैरों को कंधे की चौड़ाई के बराबर अलग रखकर खड़े हो जाएं।",
+      "अपने घुटनों और कूल्हों को मोड़ें, फिर धीरे-धीरे खड़े हो जाएं।",
+      "अपनी एड़ियों को नीचे रखें और घुटनों को अपने पंजों की दिशा में रखें।"
+    ],
+    "split": [
+      "एक पैर आगे करके खड़े रहें और एक निश्चित सहारा पकड़ें।",
+      "दोनों घुटनों को मोड़कर सीधे नीचे आएँ, फिर उठें। पक्ष बदलें.",
+      "सामने की एड़ी को नीचे रखें और संतुलित रहें।"
+    ],
+    "hinge": [
+      "घुटनों को थोड़ा मोड़कर सीधे खड़े रहें।",
+      "अपने कूल्हों को पीछे धकेलें, फिर वापस खड़े हो जाएँ।",
+      "अपनी पीठ को तटस्थ रखें. शीर्ष पर पीछे की ओर न झुकें."
+    ],
+    "bridge": [
+      "घुटनों को मोड़कर और पैरों को सपाट रखते हुए अपनी पीठ के बल लेटें।",
+      "अपनी एड़ियों से दबाएँ, अपने कूल्हों को ऊपर उठाएँ और धीरे-धीरे नीचे आएँ।",
+      "अपनी पीठ के निचले हिस्से को मोड़ने से बचें।"
+    ],
+    "calf": [
+      "किसी स्थिर सहारे को पकड़कर खड़े रहें।",
+      "अपनी एड़ियाँ उठाएँ, रुकें, फिर धीरे-धीरे नीचे करें।",
+      "अपना वजन दोनों पैरों पर समान रूप से वितरित रखें।"
+    ],
+    "deadbug": [
+      "अपनी बाहों को ऊपर उठाकर और घुटनों को कूल्हों के ऊपर मोड़कर अपनी पीठ के बल लेटें।",
+      "धीरे-धीरे विपरीत हाथ और पैर को फैलाएं, वापस लौटें और करवट बदल लें।",
+      "अपनी पीठ के निचले हिस्से को झुकने से बचाएं।"
+    ],
+    "bird": [
+      "हाथों और घुटनों से शुरुआत करें।",
+      "एक हाथ से आगे और दूसरे पैर से पीछे पहुँचें। लौटें और स्विच करें.",
+      "अपने कूल्हों को समतल रखें."
+    ],
+    "plank": [
+      "अपनी कोहनियों को कंधों के नीचे रखते हुए अपने अग्रबाहुओं को फर्श पर रखें।",
+      "अपने कूल्हों को ऊपर उठाएं और सिर से एड़ी तक एक सीधी रेखा पकड़ें।",
+      "सांस लेते रहें और अपने कूल्हों को गिरने से बचाएं।"
+    ],
+    "towel": [
+      "सीधे बैठें और एक कलाई को दूसरे हाथ से पकड़ें।",
+      "अपने हाथ के हल्के प्रतिरोध के विरुद्ध कोहनी को पीछे खींचें। लौटें और पक्ष बदलें।",
+      "अपने धड़ को स्थिर रखें."
+    ],
+    "crunch": [
+      "घुटनों को मोड़कर और पैरों को फर्श पर रखकर अपनी पीठ के बल लेटें।",
+      "अपने कंधों को थोड़ा ऊपर उठाएं और धीरे-धीरे नीचे लाएं।",
+      "अपनी गर्दन मत खींचो."
+    ],
+    "heelTap": [
+      "घुटनों को मोड़कर कूल्हों से ऊपर उठाकर अपनी पीठ के बल लेटें।",
+      "फर्श को थपथपाने के लिए एक पैर नीचे करें, वापस लौटें और बारी-बारी से करें।",
+      "अपनी पीठ के निचले हिस्से को स्थिर रखें।"
+    ],
+    "curl": [
+      "हथेलियों को अंदर की ओर रखते हुए डम्बल को अपनी तरफ से पकड़ें।",
+      "वज़न उठाने के लिए अपनी कोहनियों को मोड़ें, फिर धीरे-धीरे नीचे लाएँ।",
+      "अपने धड़ को झुकाए बिना अपनी कोहनियों को पास रखें।"
+    ],
+    "goblet": [
+      "अपनी छाती के पास डम्बल लेकर खड़े रहें।",
+      "अपने कूल्हों और घुटनों को मोड़ें, फिर खड़े होने के लिए अपने पैरों को दबाएं।",
+      "वज़न पास रखें और अपनी एड़ियाँ नीचे रखें।"
+    ],
+    "lateral": [
+      "अपने किनारों पर हल्के डम्बल लेकर खड़े रहें।",
+      "अपनी भुजाओं को अपनी भुजाओं से थोड़ा आगे कंधे की ऊँचाई तक उठाएँ, फिर नीचे लाएँ।",
+      "कोहनियों को थोड़ा मोड़कर रखें और झूलने से बचें।"
+    ]
+  },
+  "id": {
+    "pain": "Hentikan jika Anda merasa sakit atau kehilangan kendali.",
+    "warning": "Jika Anda merasa sakit, berhentilah berolahraga. Jangan mencoba variasi lain untuk mengatasi rasa sakit.",
+    "setup": "Posisi awal",
+    "move": "Gerakan",
+    "check": "Periksa postur",
+    "easy": "Pilihan yang lebih mudah",
+    "switch": "Gunakan latihan ini",
+    "planOnly": "Ubah latihan dalam rencana sebelum memulai.",
+    "confirm": "Saya menyimpan kode pemulihan saya di tempat yang aman.",
+    "once": "Anda tidak dapat melihat kode ini lagi. Tanpanya Anda tidak dapat mereset kata sandi yang terlupa.",
+    "old": "Kode pemulihan Anda sebelumnya tidak valid lagi.",
+    "manual": "Penyalinan otomatis gagal. Pilih kode dan salin secara manual.",
+    "explain": "Cara membaca angka-angka ini",
+    "days": "Hari-hari aktif",
+    "counts": "Setiap sesi kekuatan yang direkam dihitung satu kali. Dua sesi dalam satu hari dihitung sebagai satu hari aktif. Kardio tidak termasuk.",
+    "sets": "Hanya set rekaman yang dihitung. Sesi tidak boleh memiliki detail yang ditetapkan.",
+    "missing": "Beberapa sesi tidak memiliki detail yang ditetapkan.",
+    "pr": "Hasil pertama Anda menetapkan garis dasar. Mengalahkan beban dan pengulangan terbaik minggu sebelumnya dapat menghasilkan dua rekor untuk satu latihan. Latihan waktunya menggunakan detik.",
+    "streak": "Minggu berturut-turut dengan setidaknya satu latihan yang tercatat. Anda memiliki waktu hingga akhir minggu ini untuk mempertahankan rekor Anda.",
+    "keep": "Rekam latihan minggu ini untuk mempertahankan rekor Anda.",
+    "wait": "Masih meninjau. Rencana Anda tidak berubah.",
+    "slowAI": "Ini memakan waktu lebih lama dari biasanya. Anda bisa mulai dengan rencana Anda saat ini.",
+    "cancel": "Batalkan analisis",
+    "continueAI": "Mulailah dengan rencana saya saat ini",
+    "cancelled": "Peninjauan dibatalkan. Rencana Anda tidak berubah.",
+    "same": "Rencana Anda tidak berubah.",
+    "busy": "Pelatih tidak tersedia saat ini. Coba lagi nanti.",
+    "quota": "Terlalu banyak permintaan. Tunggu sebentar sebelum mencoba lagi.",
+    "offline": "Tidak dapat terhubung. Periksa koneksi internet Anda.",
+    "timeout": "Waktu peninjauan telah habis. Coba lagi nanti.",
+    "wall": [
+      "Hadapi dinding dengan telapak tangan setinggi dada.",
+      "Tekuk siku hingga mendekati dinding, lalu dorong ke belakang.",
+      "Jaga agar tubuh Anda tetap lurus. Melangkah lebih dekat untuk membuatnya lebih mudah."
+    ],
+    "knees": [
+      "Berlututlah di atas matras dengan tangan lebih lebar dari bahu Anda.",
+      "Turunkan dada secara perlahan, lalu tekan kembali ke atas.",
+      "Jaga agar lutut, pinggul, dan bahu Anda sejajar."
+    ],
+    "incline": [
+      "Letakkan kedua tangan pada meja tetap. Mundur.",
+      "Turunkan dada Anda di antara kedua tangan dan dorong kembali ke atas.",
+      "Jaga pinggul Anda sejajar dengan bahu dan tumit Anda."
+    ],
+    "push": [
+      "Bertumpu pada telapak tangan dan ujung kaki. Buka tangan sedikit lebih lebar dari bahu.",
+      "Tekuk siku sedikit ke belakang, turunkan dada dan dorong kembali ke atas.",
+      "Jaga pinggul Anda sejajar dengan tubuh Anda."
+    ],
+    "slow": [
+      "Bertumpu pada telapak tangan dan ujung kaki. Buka tangan sedikit lebih lebar dari bahu.",
+      "Turunkan dada Anda selama tiga detik, jeda sebentar dan tekan ke atas.",
+      "Jaga agar tubuh Anda tetap lurus."
+    ],
+    "chair": [
+      "Duduklah di kursi kokoh menempel ke dinding, kaki rata.",
+      "Condongkan tubuh sedikit ke depan, berdiri, lalu duduk perlahan.",
+      "Jaga agar kaki Anda tetap rata. Gunakan dukungan jika diperlukan."
+    ],
+    "squat": [
+      "Berdirilah dengan kaki selebar bahu.",
+      "Tekuk lutut dan pinggul, lalu berdiri perlahan.",
+      "Jaga tumit Anda tetap di bawah dan lutut mengarah ke arah jari-jari kaki Anda."
+    ],
+    "split": [
+      "Berdirilah dengan satu kaki ke depan dan pegang penyangga tetap.",
+      "Tekuk kedua lutut hingga lurus ke bawah, lalu bangkit. Ganti sisi.",
+      "Jaga tumit depan tetap di bawah dan tetap seimbang."
+    ],
+    "hinge": [
+      "Berdiri tegak dengan lutut sedikit ditekuk.",
+      "Dorong pinggul Anda ke belakang, lalu kembali berdiri.",
+      "Jaga punggung Anda tetap netral. Jangan bersandar di bagian atas."
+    ],
+    "bridge": [
+      "Berbaring telentang dengan lutut ditekuk dan kaki rata.",
+      "Tekan tumit Anda, angkat pinggul dan turunkan perlahan.",
+      "Hindari melengkungkan punggung bawah."
+    ],
+    "calf": [
+      "Berdiri memegang dukungan yang stabil.",
+      "Angkat tumit, jeda, lalu turunkan perlahan.",
+      "Jaga agar berat badan Anda merata di kedua kaki."
+    ],
+    "deadbug": [
+      "Berbaring telentang dengan tangan terangkat dan lutut ditekuk di atas pinggul.",
+      "Perlahan rentangkan lengan dan kaki yang berlawanan, kembali dan ganti sisi.",
+      "Jaga agar punggung bawah Anda tidak melengkung."
+    ],
+    "bird": [
+      "Mulailah dengan tangan dan lutut.",
+      "Jangkau ke depan dengan satu tangan dan ke belakang dengan kaki yang berlawanan. Kembali dan beralih.",
+      "Jaga pinggul Anda tetap rata."
+    ],
+    "plank": [
+      "Letakkan lengan bawah Anda di lantai dengan siku di bawah bahu.",
+      "Angkat pinggul dan tahan garis lurus dari kepala hingga tumit.",
+      "Tetaplah bernapas dan hindari membiarkan pinggul Anda turun."
+    ],
+    "towel": [
+      "Duduk tegak dan pegang satu pergelangan tangan dengan tangan lainnya.",
+      "Tarik siku ke belakang melawan hambatan ringan dari tangan Anda. Kembali dan ganti sisi.",
+      "Jaga agar tubuh Anda tetap diam."
+    ],
+    "crunch": [
+      "Berbaring telentang dengan lutut ditekuk dan kaki di lantai.",
+      "Angkat bahu Anda sedikit dan turunkan perlahan.",
+      "Jangan menarik leher Anda."
+    ],
+    "heelTap": [
+      "Berbaring telentang dengan lutut ditekuk terangkat di atas pinggul.",
+      "Turunkan satu kaki untuk menyentuh lantai, kembali dan bergantian.",
+      "Jaga punggung bawah Anda tetap diam."
+    ],
+    "curl": [
+      "Pegang dumbel di sisi tubuh dengan telapak tangan menghadap ke dalam.",
+      "Tekuk siku untuk mengangkat beban, lalu turunkan secara perlahan.",
+      "Jaga siku Anda tetap rapat tanpa mengayunkan tubuh Anda."
+    ],
+    "goblet": [
+      "Berdirilah dengan dumbbell di dekat dada Anda.",
+      "Tekuk pinggul dan lutut Anda, lalu tekan kaki Anda untuk berdiri.",
+      "Jaga beban tetap dekat dan tumit tetap di bawah."
+    ],
+    "lateral": [
+      "Berdirilah dengan dumbel ringan di sisi tubuh Anda.",
+      "Angkat lengan Anda sedikit ke depan dari sisi tubuh hingga setinggi bahu, lalu turunkan.",
+      "Jaga siku sedikit tertekuk dan hindari mengayun."
+    ]
+  },
+  "it": {
+    "pain": "Fermati se senti dolore o perdi il controllo.",
+    "warning": "Se senti dolore, interrompi l'attività fisica. Non provare un'altra variazione per superare il dolore.",
+    "setup": "Posizione di partenza",
+    "move": "Esecuzione",
+    "check": "Controllo della postura",
+    "easy": "Opzione più semplice",
+    "switch": "Usa questo esercizio",
+    "planOnly": "Modificare gli esercizi nel piano prima di iniziare.",
+    "confirm": "Ho salvato il mio codice di ripristino in un posto sicuro.",
+    "once": "Non puoi visualizzare nuovamente questo codice. Senza di esso non è possibile reimpostare una password dimenticata.",
+    "old": "Il tuo codice di ripristino precedente non è più valido.",
+    "manual": "Copia automatica non riuscita. Seleziona il codice e copialo manualmente.",
+    "explain": "Come leggere questi numeri",
+    "days": "Giornate attive",
+    "counts": "Ogni sessione di forza registrata conta una volta. Due sessioni in un giorno contano come un giorno attivo. Il cardio non è incluso.",
+    "sets": "Contano solo i set registrati. Una sessione non può avere dettagli fissi.",
+    "missing": "Alcune sessioni non hanno dettagli fissi.",
+    "pr": "Il tuo primo risultato stabilisce una linea di base. Battere il miglior peso e le ripetizioni della settimana precedente può guadagnare due record per un esercizio. Gli esercizi a tempo utilizzano i secondi.",
+    "streak": "Settimane consecutive con almeno un allenamento registrato. Hai tempo fino alla fine di questa settimana per mantenere il tuo record.",
+    "keep": "Registra un allenamento questa settimana per mantenere il tuo record.",
+    "wait": "Sto ancora rivedendo. Il tuo piano è invariato.",
+    "slowAI": "L'operazione sta richiedendo più tempo del solito. Puoi iniziare con il tuo piano attuale.",
+    "cancel": "Annulla analisi",
+    "continueAI": "Inizia con il mio piano attuale",
+    "cancelled": "Revisione annullata. Il tuo piano è invariato.",
+    "same": "Il tuo piano è invariato.",
+    "busy": "L'allenatore non è disponibile in questo momento. Riprova più tardi.",
+    "quota": "Troppe richieste. Aspetta un minuto prima di riprovare.",
+    "offline": "Impossibile connettersi. Controlla la tua connessione Internet.",
+    "timeout": "La revisione è scaduta. Riprova più tardi.",
+    "wall": [
+      "Affronta un muro con i palmi delle mani all'altezza del petto.",
+      "Piega i gomiti per avvicinarti al muro, quindi spingi indietro.",
+      "Mantieni il corpo dritto. Avvicinati per renderlo più semplice."
+    ],
+    "knees": [
+      "Inginocchiati su un tappetino con le mani appena più larghe delle spalle.",
+      "Abbassa lentamente il petto, quindi spingilo indietro.",
+      "Mantieni le ginocchia, i fianchi e le spalle in linea."
+    ],
+    "incline": [
+      "Metti entrambe le mani su un bancone fisso. Fai un passo indietro.",
+      "Abbassa il petto tra le mani e spingiti indietro.",
+      "Mantieni i fianchi in linea con le spalle e i talloni."
+    ],
+    "push": [
+      "Appoggiati sui palmi delle mani e sulle punte dei piedi. Tieni le mani poco più larghe delle spalle.",
+      "Piega leggermente i gomiti all'indietro, abbassa il petto e spingiti indietro.",
+      "Mantieni i fianchi all'altezza del busto."
+    ],
+    "slow": [
+      "Appoggiati sui palmi delle mani e sulle punte dei piedi. Tieni le mani poco più larghe delle spalle.",
+      "Abbassa il petto per tre secondi, fai una breve pausa e premi verso l'alto.",
+      "Mantieni il corpo dritto durante tutto l'esercizio."
+    ],
+    "chair": [
+      "Sedersi su una sedia robusta contro un muro, con i piedi piatti.",
+      "Piegati leggermente in avanti, alzati e poi siediti lentamente.",
+      "Tieni i piedi piatti. Utilizzare il supporto se necessario."
+    ],
+    "squat": [
+      "Stare con i piedi divaricati alla larghezza delle spalle.",
+      "Piega le ginocchia e le anche, quindi alzati lentamente.",
+      "Tieni i talloni abbassati e le ginocchia rivolte nella direzione delle dita dei piedi."
+    ],
+    "split": [
+      "Stare con un piede in avanti e mantenere un supporto fisso.",
+      "Piegare entrambe le ginocchia per abbassarsi dritte, quindi alzarsi. Cambiare lato.",
+      "Tieni il tallone anteriore abbassato e rimani in equilibrio."
+    ],
+    "hinge": [
+      "Stai in piedi con le ginocchia leggermente piegate.",
+      "Spingi indietro i fianchi, quindi torna in piedi.",
+      "Mantieni la schiena neutra. Non appoggiarsi all'indietro in alto."
+    ],
+    "bridge": [
+      "Sdraiati sulla schiena con le ginocchia piegate e i piedi piatti.",
+      "Premi i talloni, solleva i fianchi e abbassali lentamente.",
+      "Evita di inarcare la parte bassa della schiena."
+    ],
+    "calf": [
+      "Stare in piedi tenendo un supporto stabile.",
+      "Solleva i talloni, fai una pausa, quindi abbassali lentamente.",
+      "Mantieni il peso distribuito uniformemente su entrambi i piedi."
+    ],
+    "deadbug": [
+      "Sdraiati sulla schiena con le braccia sollevate e le ginocchia piegate sopra i fianchi.",
+      "Estendi lentamente il braccio e la gamba opposti, ritorna e cambia lato.",
+      "Evita che la parte bassa della schiena si inarchi."
+    ],
+    "bird": [
+      "Inizia su mani e ginocchia.",
+      "Portarsi in avanti con un braccio e indietro con la gamba opposta. Ritorna e cambia.",
+      "Mantieni i fianchi a livello."
+    ],
+    "plank": [
+      "Appoggia gli avambracci sul pavimento con i gomiti sotto le spalle.",
+      "Solleva i fianchi e mantieni una linea retta dalla testa ai talloni.",
+      "Continua a respirare ed evita di abbassare i fianchi."
+    ],
+    "towel": [
+      "Sedersi in posizione eretta e tenere un polso con l'altra mano.",
+      "Tirare indietro il gomito incontrando una leggera resistenza da parte della mano. Ritorna e cambia lato.",
+      "Mantieni fermo il busto."
+    ],
+    "crunch": [
+      "Sdraiati sulla schiena con le ginocchia piegate e i piedi sul pavimento.",
+      "Solleva leggermente le spalle e abbassale lentamente.",
+      "Non tirare il collo."
+    ],
+    "heelTap": [
+      "Sdraiati sulla schiena con le ginocchia piegate sollevate sopra i fianchi.",
+      "Abbassare un piede per toccare il pavimento, ritornare e alternare.",
+      "Mantieni ferma la parte bassa della schiena."
+    ],
+    "curl": [
+      "Tieni i manubri lungo i fianchi con i palmi rivolti verso l'interno.",
+      "Piega i gomiti per sollevare i pesi, quindi abbassali lentamente.",
+      "Tieni i gomiti vicini senza far oscillare il busto."
+    ],
+    "goblet": [
+      "Stai con un manubrio vicino al petto.",
+      "Piega le anche e le ginocchia, quindi premi i piedi per alzarti.",
+      "Tieni il peso vicino e i talloni abbassati."
+    ],
+    "lateral": [
+      "Stai in piedi con i manubri leggeri lungo i fianchi.",
+      "Sollevare le braccia leggermente in avanti rispetto ai fianchi fino all'altezza delle spalle, quindi abbassarle.",
+      "Tieni i gomiti leggermente piegati ed evita di oscillare."
+    ]
+  },
+  "ja": {
+    "pain": "痛みを感じたり、コントロールを失ったりした場合は中止してください。",
+    "warning": "痛みを感じた場合は運動を中止してください。痛みを乗り越えるために別のバリエーションを試さないでください。",
+    "setup": "開始位置",
+    "move": "動作",
+    "check": "フォームの確認",
+    "easy": "より簡単なオプション",
+    "switch": "この種目を選択",
+    "planOnly": "開始する前に計画内の演習を変更します。",
+    "confirm": "リカバリーコードを安全な場所に保存しました。",
+    "once": "このコードを再度表示することはできません。これがないと、忘れたパスワードをリセットできません。",
+    "old": "以前のリカバリ コードはもう有効ではありません。",
+    "manual": "自動コピーに失敗しました。コードを選択して手動でコピーします。",
+    "explain": "これらの数字の見方",
+    "days": "活動的な日",
+    "counts": "記録された各筋力セッションは 1 回カウントされます。 1 日に 2 つのセッションが 1 つのアクティブな日としてカウントされます。有酸素運動は含まれていません。",
+    "sets": "記録されたセットのみがカウントされます。セッションには詳細を設定することはできません。",
+    "missing": "一部のセッションには詳細が設定されていません。",
+    "pr": "最初の結果がベースラインを設定します。前週のベスト体重を超えて反復すると、1 回のエクササイズで 2 つの記録を獲得できます。時間制限のあるエクササイズでは秒数が使用されます。",
+    "streak": "少なくとも 1 つのワークアウトが記録された連続した週。連勝記録を維持できるのは今週末までです。",
+    "keep": "今週のワークアウトを記録して、連続記録を維持しましょう。",
+    "wait": "まだ検討中です。あなたの計画は変更されていません。",
+    "slowAI": "通常より時間がかかっております。現在のプランから始めることができます。",
+    "cancel": "分析を中止",
+    "continueAI": "現在の計画から始めましょう",
+    "cancelled": "レビューはキャンセルされました。あなたの計画は変更されていません。",
+    "same": "あなたの計画は変更されていません。",
+    "busy": "コーチは現在不在です。後でもう一度試してください。",
+    "quota": "リクエストが多すぎます。もう一度試してから少し待ってください。",
+    "offline": "接続できませんでした。インターネット接続を確認してください。",
+    "timeout": "レビューがタイムアウトになりました。後でもう一度試してください。",
+    "wall": [
+      "手のひらを胸の高さで壁に向けます。",
+      "肘を曲げて壁に近づき、押し戻します。",
+      "体をまっすぐにしてください。簡単にできるように一歩近づいてください。"
+    ],
+    "knees": [
+      "肩より少し広めの手でマットの上にひざまずきます。",
+      "ゆっくりと胸を下げ、再び押し上げます。",
+      "膝、腰、肩が一直線になるようにしてください。"
+    ],
+    "incline": [
+      "固定カウンターに両手を置きます。後ずさりしてください。",
+      "両手の間に胸を下げ、押し上げます。",
+      "腰を肩とかかとと一直線に保ちます。"
+    ],
+    "push": [
+      "両手のひらとつま先で体を支えます。手は肩幅より少し広く開きます。",
+      "肘を少し後ろに曲げ、胸を下げて体を押し上げます。",
+      "腰を胴体と同じ高さに保ちます。"
+    ],
+    "slow": [
+      "両手のひらとつま先で体を支えます。手は肩幅より少し広く開きます。",
+      "胸を 3 秒間下げ、少し停止して押し上げます。",
+      "体全体をまっすぐに保ちます。"
+    ],
+    "chair": [
+      "壁に向かって頑丈な椅子に座り、足を平らにします。",
+      "軽く前かがみになって立ち上がってから、ゆっくりと座ります。",
+      "足を平らに保ちます。必要に応じてサポートを利用してください。"
+    ],
+    "squat": [
+      "足を肩幅くらいに開いて立ちます。",
+      "膝と腰を曲げ、ゆっくりと立ち上がってください。",
+      "かかとを下げ、膝をつま先の方向に向けます。"
+    ],
+    "split": [
+      "片足を前に出して立ち、固定されたサポートを持ちます。",
+      "両膝を曲げて真っすぐに下げてから立ち上がります。サイドを切り替えます。",
+      "前かかとを下げてバランスを保ちます。"
+    ],
+    "hinge": [
+      "膝を軽く曲げて背を高くして立ちます。",
+      "腰を後ろに押して立ち姿勢に戻ります。",
+      "背中を中立に保ちます。上部に寄りかかったりしないでください。"
+    ],
+    "bridge": [
+      "膝を曲げて足を平らにして仰向けに寝ます。",
+      "かかとを押して腰を上げ、ゆっくりと下げます。",
+      "腰を反らせないようにしてください。"
+    ],
+    "calf": [
+      "安定した支えを持って立ちます。",
+      "かかとを上げて一時停止し、ゆっくりと下ろします。",
+      "体重を両足に均等に分散させてください。"
+    ],
+    "deadbug": [
+      "仰向けに寝て腕を上げ、膝を腰の上で曲げます。",
+      "反対側の腕と脚をゆっくりと伸ばし、元に戻して側を切り替えます。",
+      "腰が反らないようにしてください。"
+    ],
+    "bird": [
+      "手と膝をついて始めます。",
+      "片方の腕を前に伸ばし、反対の足を後ろに伸ばします。戻って切り替えます。",
+      "腰を水平に保ちます。"
+    ],
+    "plank": [
+      "前腕を床に置き、肘を肩の下に置きます。",
+      "腰を持ち上げて、頭からかかとまでを一直線に保ちます。",
+      "呼吸を続けて、腰を落とさないようにしてください。"
+    ],
+    "towel": [
+      "直立して座り、片方の手首をもう一方の手で持ちます。",
+      "手の軽い抵抗に抗して肘を後ろに引きます。戻ってサイドを切り替えます。",
+      "胴体を動かさないようにしてください。"
+    ],
+    "crunch": [
+      "仰向けになり、膝を曲げて足を床に置きます。",
+      "肩を少し上げ、ゆっくりと下げます。",
+      "首を引っ張らないでください。"
+    ],
+    "heelTap": [
+      "仰向けに寝て、膝を曲げて腰の上に上げます。",
+      "片足を下げて床を軽くたたき、元に戻し、交互に繰り返します。",
+      "腰を動かさないようにしてください。"
+    ],
+    "curl": [
+      "手のひらを内側に向けてダンベルを体の横に持ちます。",
+      "肘を曲げてウェイトを持ち上げ、ゆっくりと下げます。",
+      "胴体を振らずに肘を閉じたままにしてください。"
+    ],
+    "goblet": [
+      "ダンベルを胸の近くに持って立ちます。",
+      "腰と膝を曲げて足を押して立ちます。",
+      "体重を近づけて、かかとを下げてください。"
+    ],
+    "lateral": [
+      "軽いダンベルを脇に置いて立ちます。",
+      "腕を体の側面より少し前に肩の高さまで上げてから下げます。",
+      "肘は軽く曲げたままにして、素振りをしないようにしましょう。"
+    ]
+  },
+  "ko": {
+    "pain": "통증을 느끼거나 통제력을 상실하면 중단하십시오.",
+    "warning": "통증이 느껴진다면 운동을 중단하세요. 고통을 극복하기 위해 다른 변형을 시도하지 마십시오.",
+    "setup": "시작 위치",
+    "move": "동작",
+    "check": "자세 확인",
+    "easy": "더 쉬운 옵션",
+    "switch": "이 운동을 활용하세요",
+    "planOnly": "시작하기 전에 계획에 있는 운동을 변경하세요.",
+    "confirm": "복구 코드를 안전한 곳에 저장했습니다.",
+    "once": "이 코드는 다시 볼 수 없습니다. 이 정보가 없으면 잊어버린 비밀번호를 재설정할 수 없습니다.",
+    "old": "이전 복구 코드는 더 이상 유효하지 않습니다.",
+    "manual": "자동 복사에 실패했습니다. 코드를 선택하고 수동으로 복사하세요.",
+    "explain": "이 숫자를 읽는 방법",
+    "days": "활동적인 날",
+    "counts": "기록된 각 근력 운동 세션은 한 번만 계산됩니다. 하루에 두 번의 세션이 1일의 활동일로 계산됩니다. 심장 강화 운동은 포함되어 있지 않습니다.",
+    "sets": "기록된 세트만 계산됩니다. 세션에는 설정된 세부정보가 있을 수 없습니다.",
+    "missing": "일부 세션에는 설정된 세부정보가 없습니다.",
+    "pr": "첫 번째 결과는 기준선을 설정합니다. 지난 주의 최고 중량 및 반복 횟수를 경신하면 한 번의 운동에 대해 두 개의 기록을 얻을 수 있습니다. 시간 제한 운동은 초를 사용합니다.",
+    "streak": "최소 한 번의 운동 기록이 연속 주에 걸쳐 이루어집니다. 이번 주 말까지 연속 기록을 유지해야 합니다.",
+    "keep": "연속 기록을 유지하려면 이번 주에 운동을 기록하세요.",
+    "wait": "아직 검토 중입니다. 귀하의 계획은 변경되지 않습니다.",
+    "slowAI": "평소보다 시간이 더 오래 걸리고 있습니다. 현재 계획으로 시작할 수 있습니다.",
+    "cancel": "분석 취소",
+    "continueAI": "현재 계획부터 시작하세요",
+    "cancelled": "검토가 취소되었습니다. 귀하의 계획은 변경되지 않습니다.",
+    "same": "귀하의 계획은 변경되지 않습니다.",
+    "busy": "지금은 코치를 이용할 수 없습니다. 나중에 다시 시도하세요.",
+    "quota": "요청이 너무 많습니다. 다시 시도하기 전에 잠시 기다리십시오.",
+    "offline": "연결할 수 없습니다. 인터넷 연결을 확인하세요.",
+    "timeout": "검토 시간이 초과되었습니다. 나중에 다시 시도하세요.",
+    "wall": [
+      "손바닥을 가슴 높이로 하여 벽을 바라보세요.",
+      "팔꿈치를 구부려 벽에 접근한 다음 뒤로 밀어냅니다.",
+      "몸을 똑바로 유지하십시오. 더 쉽게 만들려면 가까이 다가가세요."
+    ],
+    "knees": [
+      "어깨보다 약간 넓은 손으로 매트 위에 무릎을 꿇으십시오.",
+      "천천히 가슴을 내린 후 다시 위로 올리세요.",
+      "무릎, 엉덩이, 어깨를 일직선으로 유지하십시오."
+    ],
+    "incline": [
+      "고정된 카운터에 양손을 올려 놓습니다. 물러서세요.",
+      "두 손 사이로 가슴을 낮추고 다시 밀어 올리세요.",
+      "엉덩이를 어깨와 발뒤꿈치와 일직선으로 유지하세요."
+    ],
+    "push": [
+      "손바닥과 발끝으로 몸을 지탱하세요. 양손은 어깨너비보다 조금 넓게 벌리세요.",
+      "팔꿈치를 약간 뒤로 구부리고, 가슴을 낮추고 다시 밀어 올리세요.",
+      "몸통과 엉덩이의 높이를 유지하십시오."
+    ],
+    "slow": [
+      "손바닥과 발끝으로 몸을 지탱하세요. 양손은 어깨너비보다 조금 넓게 벌리세요.",
+      "3초간 가슴을 내리고 잠시 멈췄다가 위로 누르세요.",
+      "몸 전체를 곧게 유지하세요."
+    ],
+    "chair": [
+      "벽에 기대어 튼튼한 의자에 앉으세요. 발은 편평합니다.",
+      "앞으로 살짝 몸을 기울여 일어섰다가 천천히 앉으세요.",
+      "발을 평평하게 유지하십시오. 필요한 경우 지원을 사용하십시오."
+    ],
+    "squat": [
+      "어깨 너비만큼 발을 벌리고 서십시오.",
+      "무릎과 엉덩이를 구부린 후 천천히 일어납니다.",
+      "발뒤꿈치를 아래로 유지하고 무릎이 발가락 방향을 향하게 하세요."
+    ],
+    "split": [
+      "한 발을 앞으로 내밀고 고정 지지대를 잡습니다.",
+      "양쪽 무릎을 구부려 수직으로 낮추었다가 일어납니다. 측면을 전환하십시오.",
+      "앞쪽 발뒤꿈치를 아래로 유지하고 균형을 유지하세요."
+    ],
+    "hinge": [
+      "무릎을 약간 구부린 채 똑바로 서세요.",
+      "엉덩이를 뒤로 밀었다가 다시 선 자세로 돌아옵니다.",
+      "등을 중립으로 유지하십시오. 상단에 뒤로 기대지 마십시오."
+    ],
+    "bridge": [
+      "무릎을 구부리고 발을 편평하게 대고 등을 대고 눕습니다.",
+      "발뒤꿈치를 누르고 엉덩이를 들어 올린 다음 천천히 내립니다.",
+      "허리를 구부리지 마십시오."
+    ],
+    "calf": [
+      "안정적인 지지대를 잡고 서세요.",
+      "발뒤꿈치를 들었다가 잠시 멈췄다가 천천히 내립니다.",
+      "체중을 양쪽 발에 고르게 분산시키세요."
+    ],
+    "deadbug": [
+      "팔을 올리고 무릎을 엉덩이 위로 구부린 채 등을 대고 눕습니다.",
+      "반대쪽 팔과 다리를 천천히 쭉 뻗었다가 돌아서 방향을 전환합니다.",
+      "허리가 아치형이 되지 않도록 유지하세요."
+    ],
+    "bird": [
+      "손과 무릎부터 시작하세요.",
+      "한쪽 팔은 앞으로 뻗고 반대쪽 다리는 뒤로 뻗습니다. 반환하고 전환하십시오.",
+      "엉덩이를 수평으로 유지하십시오."
+    ],
+    "plank": [
+      "팔뚝을 바닥에 놓고 팔꿈치를 어깨 아래에 놓습니다.",
+      "엉덩이를 들어 올리고 머리부터 발뒤꿈치까지 일직선을 유지하세요.",
+      "숨을 계속 쉬면서 엉덩이가 떨어지지 않도록 하세요."
+    ],
+    "towel": [
+      "똑바로 앉아서 다른 손으로 한쪽 손목을 잡습니다.",
+      "손의 가벼운 저항에 맞서 팔꿈치를 뒤로 당깁니다. 돌아가서 측면을 전환하십시오.",
+      "몸통을 가만히 유지하세요."
+    ],
+    "crunch": [
+      "무릎을 구부리고 발을 바닥에 대고 등을 대고 눕습니다.",
+      "어깨를 약간 들어 올렸다가 천천히 내립니다.",
+      "목을 당기지 마십시오."
+    ],
+    "heelTap": [
+      "등을 대고 누워 무릎을 구부려 엉덩이 위로 올립니다.",
+      "한 발을 내려 바닥을 두드린 다음 되돌아오고 번갈아 가며 사용하세요.",
+      "허리를 가만히 유지하세요."
+    ],
+    "curl": [
+      "손바닥이 안쪽을 향하게 하여 덤벨을 옆구리에 잡습니다.",
+      "팔꿈치를 구부려 웨이트를 들어 올린 다음 천천히 내립니다.",
+      "몸통을 흔들지 말고 팔꿈치를 가까이 유지하십시오."
+    ],
+    "goblet": [
+      "가슴 가까이에 덤벨을 들고 서세요.",
+      "엉덩이와 무릎을 구부린 다음 발을 눌러 서십시오.",
+      "체중을 가깝게 유지하고 발뒤꿈치를 아래로 내리세요."
+    ],
+    "lateral": [
+      "가벼운 덤벨을 옆구리에 들고 서세요.",
+      "팔을 옆구리에서 약간 앞으로 들어 어깨 높이까지 올렸다가 내립니다.",
+      "팔꿈치는 살짝 구부리고 흔들리지 않도록 하세요."
+    ]
+  },
+  "nl": {
+    "pain": "Stop als u pijn voelt of de controle verliest.",
+    "warning": "Als u pijn voelt, stop dan met trainen. Probeer geen andere variant om de pijn te doorstaan.",
+    "setup": "Uitgangspositie",
+    "move": "Uitvoering",
+    "check": "Let op je houding",
+    "easy": "Gemakkelijkere optie",
+    "switch": "Gebruik deze oefening",
+    "planOnly": "Wijzig oefeningen in het plan voordat u begint.",
+    "confirm": "Ik heb mijn herstelcode op een veilige plaats bewaard.",
+    "once": "U kunt deze code niet nogmaals bekijken. Zonder dit kunt u een vergeten wachtwoord niet opnieuw instellen.",
+    "old": "Uw vorige herstelcode is niet langer geldig.",
+    "manual": "Automatisch kopiëren mislukt. Selecteer de code en kopieer deze handmatig.",
+    "explain": "Hoe deze cijfers te lezen",
+    "days": "Actieve dagen",
+    "counts": "Elke geregistreerde krachtsessie telt één keer. Twee sessies op één dag tellen als één actieve dag. Cardio is niet inbegrepen.",
+    "sets": "Alleen opgenomen sets tellen. Een sessie kan geen vaste details hebben.",
+    "missing": "Sommige sessies hebben geen vaste details.",
+    "pr": "Uw eerste resultaat vormt een basislijn. Het verslaan van het beste gewicht en de herhalingen van de vorige week kan twee records opleveren voor één oefening. Getimede oefeningen gebruiken seconden.",
+    "streak": "Opeenvolgende weken met minstens één geregistreerde training. Je hebt tot eind deze week de tijd om je streak te behouden.",
+    "keep": "Neem deze week een training op om je streak te behouden.",
+    "wait": "Nog steeds aan het reviewen. Uw plan is ongewijzigd.",
+    "slowAI": "Dit duurt langer dan normaal. U kunt beginnen met uw huidige abonnement.",
+    "cancel": "Analyse annuleren",
+    "continueAI": "Begin met mijn huidige plan",
+    "cancelled": "Beoordeling geannuleerd. Uw plan is ongewijzigd.",
+    "same": "Uw plan is ongewijzigd.",
+    "busy": "De coach is momenteel niet beschikbaar. Probeer het later opnieuw.",
+    "quota": "Te veel verzoeken. Wacht een minuut voordat u het opnieuw probeert.",
+    "offline": "Kan geen verbinding maken. Controleer uw internetverbinding.",
+    "timeout": "Er is een time-out opgetreden voor de beoordeling. Probeer het later opnieuw.",
+    "wall": [
+      "Kijk naar een muur met je handpalmen op borsthoogte.",
+      "Buig je ellebogen om de muur te naderen en duw dan terug.",
+      "Houd je lichaam recht. Stap dichterbij om het gemakkelijker te maken."
+    ],
+    "knees": [
+      "Kniel op een mat met je handen net iets breder dan je schouders.",
+      "Laat uw borst langzaam zakken en druk vervolgens weer omhoog.",
+      "Houd uw knieën, heupen en schouders op één lijn."
+    ],
+    "incline": [
+      "Plaats beide handen op een vast aanrecht. Stap terug.",
+      "Laat je borst tussen je handen zakken en duw jezelf weer omhoog.",
+      "Houd uw heupen in lijn met uw schouders en hielen."
+    ],
+    "push": [
+      "Steun op je handpalmen en tenen. Zet je handen iets breder dan schouderbreedte.",
+      "Buig uw ellebogen iets naar achteren, laat uw borst zakken en duw weer omhoog.",
+      "Houd uw heupen op gelijke hoogte met uw romp."
+    ],
+    "slow": [
+      "Steun op je handpalmen en tenen. Zet je handen iets breder dan schouderbreedte.",
+      "Laat uw borst drie seconden zakken, pauzeer even en druk omhoog.",
+      "Houd uw lichaam de hele tijd recht."
+    ],
+    "chair": [
+      "Ga op een stevige stoel tegen een muur zitten, met de voeten plat.",
+      "Leun iets naar voren, sta op en ga dan langzaam zitten.",
+      "Houd uw voeten plat. Maak indien nodig gebruik van ondersteuning."
+    ],
+    "squat": [
+      "Ga met de voeten ongeveer op schouderbreedte uit elkaar staan.",
+      "Buig je knieën en heupen en sta dan langzaam op.",
+      "Houd je hielen naar beneden en je knieën wijzen in de richting van je tenen."
+    ],
+    "split": [
+      "Ga met één voet naar voren staan ​​en houd een vaste steun vast.",
+      "Buig beide knieën om recht naar beneden te zakken en kom dan weer omhoog. Wissel van kant.",
+      "Houd de voorste hiel laag en blijf in balans."
+    ],
+    "hinge": [
+      "Sta rechtop met de knieën licht gebogen.",
+      "Duw je heupen naar achteren en ga dan weer staan.",
+      "Houd uw rug neutraal. Leun niet achterover aan de bovenkant."
+    ],
+    "bridge": [
+      "Ga op je rug liggen met gebogen knieën en platte voeten.",
+      "Druk door je hielen, til je heupen op en laat ze langzaam zakken.",
+      "Vermijd het buigen van uw onderrug."
+    ],
+    "calf": [
+      "Sta met een stabiele steun.",
+      "Til je hielen op, pauzeer en laat dan langzaam zakken.",
+      "Houd uw gewicht gelijkmatig verdeeld over beide voeten."
+    ],
+    "deadbug": [
+      "Ga op je rug liggen met je armen omhoog en je knieën gebogen boven je heupen.",
+      "Strek langzaam de tegenovergestelde arm en been, keer terug en wissel van kant.",
+      "Zorg ervoor dat uw onderrug niet buigt."
+    ],
+    "bird": [
+      "Begin op handen en knieën.",
+      "Reik met één arm naar voren en met het andere been naar achteren. Terugkeren en overstappen.",
+      "Houd je heupen waterpas."
+    ],
+    "plank": [
+      "Plaats uw onderarmen op de grond met de ellebogen onder de schouders.",
+      "Til je heupen op en houd een rechte lijn van top tot teen.",
+      "Blijf ademen en zorg ervoor dat je heupen niet naar beneden vallen."
+    ],
+    "towel": [
+      "Ga rechtop zitten en houd met uw andere hand één pols vast.",
+      "Trek de elleboog naar achteren tegen lichte weerstand van uw hand. Keer terug en wissel van kant.",
+      "Houd je romp stil."
+    ],
+    "crunch": [
+      "Ga op je rug liggen met gebogen knieën en voeten op de grond.",
+      "Til uw schouders iets op en laat ze langzaam zakken.",
+      "Trek niet aan uw nek."
+    ],
+    "heelTap": [
+      "Ga op je rug liggen met gebogen knieën boven je heupen.",
+      "Laat één voet zakken om op de vloer te tikken, keer terug en wissel af.",
+      "Houd uw onderrug stil."
+    ],
+    "curl": [
+      "Houd dumbbells langs uw lichaam vast met de handpalmen naar binnen gericht.",
+      "Buig je ellebogen om de gewichten op te tillen en laat ze vervolgens langzaam zakken.",
+      "Houd uw ellebogen dichtbij zonder uw romp te zwaaien."
+    ],
+    "goblet": [
+      "Ga met een halter dicht bij je borst staan.",
+      "Buig je heupen en knieën en druk dan door je voeten om te gaan staan.",
+      "Houd het gewicht dichtbij en uw hielen laag."
+    ],
+    "lateral": [
+      "Ga met lichte dumbbells naast je staan.",
+      "Til uw armen iets naar voren langs uw lichaam tot schouderhoogte en laat ze vervolgens zakken.",
+      "Houd de ellebogen licht gebogen en vermijd slingeren."
+    ]
+  },
+  "pl": {
+    "pain": "Zatrzymaj się, jeśli poczujesz ból lub stracisz kontrolę.",
+    "warning": "Jeśli poczujesz ból, przestań ćwiczyć. Nie próbuj innej odmiany, aby przeforsować ból.",
+    "setup": "Pozycja wyjściowa",
+    "move": "Wykonanie",
+    "check": "Sprawdź technikę",
+    "easy": "Łatwiejsza opcja",
+    "switch": "Skorzystaj z tego ćwiczenia",
+    "planOnly": "Zmień ćwiczenia w planie przed rozpoczęciem.",
+    "confirm": "Zapisałem kod odzyskiwania w bezpiecznym miejscu.",
+    "once": "Nie możesz ponownie wyświetlić tego kodu. Bez tego nie można zresetować zapomnianego hasła.",
+    "old": "Twój poprzedni kod odzyskiwania nie jest już ważny.",
+    "manual": "Automatyczne kopiowanie nie powiodło się. Wybierz kod i skopiuj go ręcznie.",
+    "explain": "Jak czytać te liczby",
+    "days": "Aktywne dni",
+    "counts": "Każda zarejestrowana sesja siłowa liczy się raz. Dwie sesje jednego dnia liczą się jako jeden aktywny dzień. Kardio nie jest wliczone w cenę.",
+    "sets": "Liczą się tylko zarejestrowane sety. Sesja nie może mieć ustalonych szczegółów.",
+    "missing": "Niektóre sesje nie mają ustalonych szczegółów.",
+    "pr": "Twój pierwszy wynik wyznacza punkt odniesienia. Pobicie najlepszego ciężaru i liczby powtórzeń z poprzedniego tygodnia może skutkować dwoma rekordami w jednym ćwiczeniu. Ćwiczenia na czas wykorzystują sekundy.",
+    "streak": "Kolejne tygodnie z co najmniej jednym zarejestrowanym treningiem. Na podtrzymanie passy masz czas do końca tygodnia.",
+    "keep": "Nagraj trening w tym tygodniu, aby utrzymać dobrą passę.",
+    "wait": "Wciąż przeglądam. Twój plan pozostaje niezmieniony.",
+    "slowAI": "To trwa dłużej niż zwykle. Możesz zacząć od obecnego planu.",
+    "cancel": "Anuluj analizę",
+    "continueAI": "Zacznij od mojego obecnego planu",
+    "cancelled": "Recenzja anulowana. Twój plan pozostaje niezmieniony.",
+    "same": "Twój plan pozostaje niezmieniony.",
+    "busy": "Trener jest obecnie niedostępny. Spróbuj ponownie później.",
+    "quota": "Zbyt wiele żądań. Poczekaj minutę, zanim spróbujesz ponownie.",
+    "offline": "Nie udało się połączyć. Sprawdź swoje połączenie internetowe.",
+    "timeout": "Upłynął limit czasu recenzji. Spróbuj ponownie później.",
+    "wall": [
+      "Stań twarzą do ściany z dłońmi na wysokości klatki piersiowej.",
+      "Zegnij łokcie, aby zbliżyć się do ściany, a następnie odepchnij się.",
+      "Trzymaj ciało prosto. Podejdź bliżej, żeby było łatwiej."
+    ],
+    "knees": [
+      "Uklęknij na macie z rękami nieco szerszymi niż ramiona.",
+      "Powoli opuść klatkę piersiową, a następnie unieś ją do góry.",
+      "Trzymaj kolana, biodra i ramiona w jednej linii."
+    ],
+    "incline": [
+      "Połóż obie ręce na stałym blacie. Cofać się.",
+      "Opuść klatkę piersiową między dłonie i wypchnij ją z powrotem do góry.",
+      "Trzymaj biodra w jednej linii z ramionami i piętami."
+    ],
+    "push": [
+      "Oprzyj się na dłoniach i palcach stóp. Ustaw dłonie nieco szerzej niż barki.",
+      "Zegnij łokcie lekko do tyłu, opuść klatkę piersiową i wypchnij się z powrotem do góry.",
+      "Trzymaj biodra na poziomie tułowia."
+    ],
+    "slow": [
+      "Oprzyj się na dłoniach i palcach stóp. Ustaw dłonie nieco szerzej niż barki.",
+      "Opuść klatkę piersiową na trzy sekundy, zatrzymaj się na chwilę i naciśnij w górę.",
+      "Trzymaj ciało prosto przez cały czas."
+    ],
+    "chair": [
+      "Usiądź na solidnym krześle opartym o ścianę, stopy płasko.",
+      "Pochyl się lekko do przodu, wstań, a następnie powoli usiądź.",
+      "Trzymaj stopy płasko. W razie potrzeby skorzystaj ze wsparcia."
+    ],
+    "squat": [
+      "Stań ze stopami rozstawionymi na szerokość barków.",
+      "Zegnij kolana i biodra, a następnie powoli wstań.",
+      "Trzymaj pięty opuszczone i kolana skierowane w stronę palców u nóg."
+    ],
+    "split": [
+      "Stań jedną nogą do przodu i przytrzymaj stałą podpórkę.",
+      "Zegnij oba kolana, aby opuścić je prosto w dół, a następnie podnieś. Zmień strony.",
+      "Trzymaj piętę z przodu w dół i zachowaj równowagę."
+    ],
+    "hinge": [
+      "Stań prosto z lekko ugiętymi kolanami.",
+      "Wypchnij biodra do tyłu, a następnie wróć do pozycji stojącej.",
+      "Trzymaj plecy neutralnie. Nie odchylaj się do tyłu u góry."
+    ],
+    "bridge": [
+      "Połóż się na plecach z ugiętymi kolanami i płaskimi stopami.",
+      "Naciśnij pięty, unieś biodra i powoli opuść.",
+      "Unikaj wyginania dolnej części pleców."
+    ],
+    "calf": [
+      "Stań trzymając stabilną podporę.",
+      "Podnieś pięty, zatrzymaj się, a następnie powoli opuść.",
+      "Utrzymuj ciężar równomiernie rozłożony na obie stopy."
+    ],
+    "deadbug": [
+      "Połóż się na plecach z uniesionymi ramionami i kolanami ugiętymi nad biodrami.",
+      "Powoli wyprostuj przeciwne ramię i nogę, wróć i zmień strony.",
+      "Staraj się, aby dolna część pleców nie wyginała się w łuk."
+    ],
+    "bird": [
+      "Zacznij od rąk i kolan.",
+      "Sięgnij do przodu jedną ręką i do tyłu drugą nogą. Wróć i zmień.",
+      "Utrzymuj biodra na poziomie."
+    ],
+    "plank": [
+      "Połóż przedramiona na podłodze, łokcie pod barkami.",
+      "Podnieś biodra i trzymaj linię prostą od głowy do pięt.",
+      "Oddychaj i nie opuszczaj bioder."
+    ],
+    "towel": [
+      "Usiądź prosto i przytrzymaj jeden nadgarstek drugą ręką.",
+      "Odciągnij łokieć do tyłu, pokonując lekki opór dłoni. Wróć i zmień strony.",
+      "Trzymaj tułów nieruchomo."
+    ],
+    "crunch": [
+      "Połóż się na plecach z ugiętymi kolanami i stopami na podłodze.",
+      "Unieś lekko ramiona i powoli je opuść.",
+      "Nie ciągnij za szyję."
+    ],
+    "heelTap": [
+      "Połóż się na plecach z ugiętymi kolanami uniesionymi nad biodra.",
+      "Opuść jedną stopę, aby dotknąć podłogi, wróć i na zmianę.",
+      "Trzymaj dolną część pleców nieruchomo."
+    ],
+    "curl": [
+      "Trzymaj hantle po bokach dłońmi skierowanymi do wewnątrz.",
+      "Zegnij łokcie, aby podnieść ciężary, a następnie powoli je opuść.",
+      "Trzymaj łokcie blisko siebie, nie kołysząc tułowiem."
+    ],
+    "goblet": [
+      "Stań z hantlem blisko klatki piersiowej.",
+      "Zegnij biodra i kolana, a następnie wypchnij stopy, aby wstać.",
+      "Trzymaj ciężar blisko, a pięty opuszczone."
+    ],
+    "lateral": [
+      "Stań z lekkimi hantlami po bokach.",
+      "Unieś ramiona lekko do przodu, na wysokość ramion, a następnie opuść.",
+      "Trzymaj łokcie lekko ugięte i unikaj kołysania."
+    ]
+  },
+  "pt": {
+    "pain": "Pare se sentir dor ou perder o controle.",
+    "warning": "Se você sentir dor, pare de se exercitar. Não tente outra variação para superar a dor.",
+    "setup": "Posição inicial",
+    "move": "Execução",
+    "check": "Verifique a postura",
+    "easy": "Opção mais fácil",
+    "switch": "Utilize este exercício",
+    "planOnly": "Mude os exercícios do plano antes de começar.",
+    "confirm": "Salvei meu código de recuperação em um local seguro.",
+    "once": "Você não pode visualizar este código novamente. Sem ele você não pode redefinir uma senha esquecida.",
+    "old": "Seu código de recuperação anterior não é mais válido.",
+    "manual": "A cópia automática falhou. Selecione o código e copie-o manualmente.",
+    "explain": "Como ler esses números",
+    "days": "Dias ativos",
+    "counts": "Cada sessão de força gravada conta uma vez. Duas sessões em um dia contam como um dia ativo. Cardio não está incluído.",
+    "sets": "Apenas os conjuntos gravados contam. Uma sessão não pode ter detalhes definidos.",
+    "missing": "Algumas sessões não têm detalhes definidos.",
+    "pr": "Seu primeiro resultado define uma linha de base. Superar o melhor peso e repetições da semana anterior pode gerar dois recordes para um exercício. Os exercícios cronometrados usam segundos.",
+    "streak": "Semanas consecutivas com pelo menos um treino gravado. Você tem até o final desta semana para manter sua sequência.",
+    "keep": "Grave um treino esta semana para manter sua sequência.",
+    "wait": "Ainda revisando. Seu plano permanece inalterado.",
+    "slowAI": "Isso está demorando mais que o normal. Você pode começar com seu plano atual.",
+    "cancel": "Cancelar análise",
+    "continueAI": "Começar com meu plano atual",
+    "cancelled": "Revisão cancelada. Seu plano permanece inalterado.",
+    "same": "Seu plano permanece inalterado.",
+    "busy": "O treinador não está disponível no momento. Tente novamente mais tarde.",
+    "quota": "Muitos pedidos. Espere um minuto antes de tentar novamente.",
+    "offline": "Não foi possível conectar. Verifique sua conexão com a Internet.",
+    "timeout": "A revisão expirou. Tente novamente mais tarde.",
+    "wall": [
+      "Fique de frente para uma parede com as palmas das mãos na altura do peito.",
+      "Dobre os cotovelos para se aproximar da parede e empurre para trás.",
+      "Mantenha seu corpo reto. Aproxime-se para facilitar."
+    ],
+    "knees": [
+      "Ajoelhe-se em um tapete com as mãos um pouco mais largas que os ombros.",
+      "Abaixe o peito lentamente e pressione novamente.",
+      "Mantenha os joelhos, quadris e ombros alinhados."
+    ],
+    "incline": [
+      "Coloque ambas as mãos em um balcão fixo. Dê um passo para trás.",
+      "Abaixe o peito entre as mãos e empurre para cima.",
+      "Mantenha os quadris alinhados com os ombros e calcanhares."
+    ],
+    "push": [
+      "Apoie as palmas das mãos e as pontas dos pés no chão. Afaste as mãos um pouco além da largura dos ombros.",
+      "Dobre os cotovelos ligeiramente para trás, abaixe o peito e empurre para cima.",
+      "Mantenha os quadris nivelados com o tronco."
+    ],
+    "slow": [
+      "Apoie as palmas das mãos e as pontas dos pés no chão. Afaste as mãos um pouco além da largura dos ombros.",
+      "Abaixe o peito por três segundos, faça uma breve pausa e pressione para cima.",
+      "Mantenha seu corpo reto o tempo todo."
+    ],
+    "chair": [
+      "Sente-se em uma cadeira resistente contra a parede, com os pés apoiados.",
+      "Incline-se ligeiramente para a frente, levante-se e sente-se lentamente.",
+      "Mantenha os pés apoiados. Use suporte se necessário."
+    ],
+    "squat": [
+      "Fique em pé com os pés afastados na largura dos ombros.",
+      "Dobre os joelhos e quadris e levante-se lentamente.",
+      "Mantenha os calcanhares abaixados e os joelhos apontando na direção dos dedos dos pés."
+    ],
+    "split": [
+      "Fique com um pé à frente e segure um suporte fixo.",
+      "Dobre os dois joelhos para abaixar e depois suba. Troque de lado.",
+      "Mantenha o calcanhar dianteiro abaixado e mantenha o equilíbrio."
+    ],
+    "hinge": [
+      "Fique em pé com os joelhos ligeiramente flexionados.",
+      "Empurre os quadris para trás e depois volte a ficar em pé.",
+      "Mantenha as costas neutras. Não se incline para trás no topo."
+    ],
+    "bridge": [
+      "Deite-se de costas com os joelhos dobrados e os pés apoiados.",
+      "Pressione os calcanhares, levante os quadris e abaixe lentamente.",
+      "Evite arquear a região lombar."
+    ],
+    "calf": [
+      "Fique segurando um suporte estável.",
+      "Levante os calcanhares, faça uma pausa e abaixe lentamente.",
+      "Mantenha o peso distribuído uniformemente pelos dois pés."
+    ],
+    "deadbug": [
+      "Deite-se de costas com os braços levantados e os joelhos dobrados acima dos quadris.",
+      "Estenda lentamente o braço e a perna opostos, retorne e troque de lado.",
+      "Evite arquear a parte inferior das costas."
+    ],
+    "bird": [
+      "Comece com as mãos e os joelhos.",
+      "Estenda um braço para frente e para trás com a perna oposta. Retorne e troque.",
+      "Mantenha os quadris nivelados."
+    ],
+    "plank": [
+      "Coloque os antebraços no chão com os cotovelos sob os ombros.",
+      "Levante os quadris e mantenha uma linha reta da cabeça aos calcanhares.",
+      "Continue respirando e evite deixar os quadris caírem."
+    ],
+    "towel": [
+      "Sente-se ereto e segure um pulso com a outra mão.",
+      "Puxe o cotovelo para trás contra a leve resistência da sua mão. Retorne e troque de lado.",
+      "Mantenha seu tronco imóvel."
+    ],
+    "crunch": [
+      "Deite-se de costas com os joelhos dobrados e os pés no chão.",
+      "Levante ligeiramente os ombros e abaixe lentamente.",
+      "Não puxe seu pescoço."
+    ],
+    "heelTap": [
+      "Deite-se de costas com os joelhos dobrados e levantados acima dos quadris.",
+      "Abaixe um pé para bater no chão, volte e alterne.",
+      "Mantenha a parte inferior das costas imóvel."
+    ],
+    "curl": [
+      "Segure halteres ao lado do corpo com as palmas voltadas para dentro.",
+      "Dobre os cotovelos para levantar os pesos e abaixe lentamente.",
+      "Mantenha os cotovelos próximos sem balançar o tronco."
+    ],
+    "goblet": [
+      "Fique em pé com um haltere próximo ao peito.",
+      "Dobre os quadris e os joelhos e pressione os pés para ficar de pé.",
+      "Mantenha o peso próximo e os calcanhares abaixados."
+    ],
+    "lateral": [
+      "Fique em pé com halteres leves ao lado do corpo.",
+      "Levante os braços ligeiramente à frente dos lados, até a altura dos ombros, e depois abaixe.",
+      "Mantenha os cotovelos ligeiramente flexionados e evite balançar."
+    ]
+  },
+  "ro": {
+    "pain": "Opriți dacă simțiți durere sau pierdeți controlul.",
+    "warning": "Dacă simțiți durere, opriți exercițiile. Nu încercați o altă variantă pentru a trece prin durere.",
+    "setup": "Poziția de pornire",
+    "move": "Execuție",
+    "check": "Verifică postura",
+    "easy": "Opțiune mai ușoară",
+    "switch": "Folosește acest exercițiu",
+    "planOnly": "Schimbați exercițiile din plan înainte de a începe.",
+    "confirm": "Mi-am salvat codul de recuperare într-un loc sigur.",
+    "once": "Nu puteți vizualiza din nou acest cod. Fără acesta nu puteți reseta o parolă uitată.",
+    "old": "Codul dvs. de recuperare anterior nu mai este valid.",
+    "manual": "Copierea automată a eșuat. Selectați codul și copiați-l manual.",
+    "explain": "Cum să citești aceste numere",
+    "days": "Zile active",
+    "counts": "Fiecare sesiune de forță înregistrată contează o dată. Două sesiuni într-o zi sunt considerate o zi activă. Cardio nu este inclus.",
+    "sets": "Numai seturile înregistrate contează. O sesiune nu poate avea detalii setate.",
+    "missing": "Unele sesiuni nu au detalii setate.",
+    "pr": "Primul rezultat stabilește o linie de bază. Depășirea celei mai bune greutăți din săptămâna anterioară și repetări poate câștiga două recorduri pentru un exercițiu. Exercițiile cronometrate folosesc secunde.",
+    "streak": "Săptămâni consecutive cu cel puțin un antrenament înregistrat. Aveți timp până la sfârșitul acestei săptămâni pentru a vă păstra streak.",
+    "keep": "Înregistrați un antrenament săptămâna aceasta pentru a vă păstra succesul.",
+    "wait": "Încă revizuind. Planul dvs. este neschimbat.",
+    "slowAI": "Acest lucru durează mai mult decât de obicei. Puteți începe cu planul actual.",
+    "cancel": "Anulează analiza",
+    "continueAI": "Începeți cu planul meu actual",
+    "cancelled": "Revizuirea a fost anulată. Planul dvs. este neschimbat.",
+    "same": "Planul dvs. este neschimbat.",
+    "busy": "Antrenorul nu este disponibil momentan. Încercați din nou mai târziu.",
+    "quota": "Prea multe cereri. Așteptați un minut înainte de a încerca din nou.",
+    "offline": "Nu s-a putut conecta. Verificați-vă conexiunea la internet.",
+    "timeout": "Revizuirea a expirat. Încercați din nou mai târziu.",
+    "wall": [
+      "Înfruntați un perete cu palmele la înălțimea pieptului.",
+      "Îndoiți coatele pentru a vă apropia de perete, apoi împingeți înapoi.",
+      "Ține-ți corpul drept. Apropie-te pentru a fi mai ușor."
+    ],
+    "knees": [
+      "Îngenuncheați pe un covoraș cu mâinile mai late decât umerii.",
+      "Coborâți pieptul încet, apoi apăsați înapoi în sus.",
+      "Țineți genunchii, șoldurile și umerii în linie."
+    ],
+    "incline": [
+      "Puneți ambele mâini pe un blat fix. Faceți un pas înapoi.",
+      "Coborâți pieptul între mâini și împingeți înapoi în sus.",
+      "Păstrați șoldurile în linie cu umerii și călcâiele."
+    ],
+    "push": [
+      "Sprijină-te pe palme și pe vârfurile picioarelor. Așază palmele puțin mai larg decât umerii.",
+      "Îndoaie coatele ușor înapoi, coboară pieptul și împinge înapoi în sus.",
+      "Ține-ți șoldurile la nivelul trunchiului."
+    ],
+    "slow": [
+      "Sprijină-te pe palme și pe vârfurile picioarelor. Așază palmele puțin mai larg decât umerii.",
+      "Coborâți pieptul timp de trei secunde, faceți o pauză scurtă și apăsați în sus.",
+      "Ține-ți corpul drept pe tot parcursul."
+    ],
+    "chair": [
+      "Așezați-vă pe un scaun solid, lângă un perete, cu picioarele drepte.",
+      "Aplecați-vă ușor înainte, ridicați-vă, apoi așezați-vă încet.",
+      "Ține-ți picioarele plate. Folosiți suport dacă este necesar."
+    ],
+    "squat": [
+      "Stați cu picioarele depărtate la aproximativ lățimea umerilor.",
+      "Îndoiți genunchii și șoldurile, apoi ridicați-vă încet.",
+      "Ține-ți călcâiele în jos și genunchii îndreptați în direcția degetelor de la picioare."
+    ],
+    "split": [
+      "Stați cu un picior înainte și țineți un suport fix.",
+      "Îndoiți ambii genunchi pentru a coborî drept, apoi ridicați-vă. Schimbați părțile.",
+      "Țineți călcâiul din față în jos și mențineți echilibrul."
+    ],
+    "hinge": [
+      "Stai in picioare cu genunchii usor indoiti.",
+      "Împingeți șoldurile înapoi, apoi reveniți în picioare.",
+      "Păstrează-ți spatele neutru. Nu vă aplecați pe spate în partea de sus."
+    ],
+    "bridge": [
+      "Întinde-te pe spate cu genunchii îndoiți și picioarele plate.",
+      "Apasă pe călcâie, ridică șoldurile și coboară încet.",
+      "Evitați arcuirea spatelui inferior."
+    ],
+    "calf": [
+      "Stați ținând un suport stabil.",
+      "Ridicați călcâiele, faceți o pauză, apoi coborâți încet.",
+      "Mențineți greutatea distribuită uniform pe ambele picioare."
+    ],
+    "deadbug": [
+      "Întinde-te pe spate cu brațele ridicate și genunchii îndoiți deasupra șoldurilor.",
+      "Întindeți încet brațul și piciorul opus, întoarceți-vă și schimbați partea.",
+      "Evitați arcuirea spatelui inferior."
+    ],
+    "bird": [
+      "Începeți pe mâini și genunchi.",
+      "Întindeți-vă înainte cu un braț și înapoi cu piciorul opus. Întoarceți-vă și comutați.",
+      "Ține-ți șoldurile la nivel."
+    ],
+    "plank": [
+      "Puneți antebrațele pe podea cu coatele sub umeri.",
+      "Ridicați șoldurile și țineți o linie dreaptă de la cap până la călcâie.",
+      "Continuați să respirați și evitați să vă lăsați șoldurile să cadă."
+    ],
+    "towel": [
+      "Stați în poziție verticală și țineți o încheietură cu cealaltă mână.",
+      "Trageți cotul înapoi împotriva rezistenței ușoare a mâinii. Reveniți și schimbați partea.",
+      "Ține-ți trunchiul nemișcat."
+    ],
+    "crunch": [
+      "Întinde-te pe spate cu genunchii îndoiți și picioarele pe podea.",
+      "Ridicați ușor umerii și coborâți încet.",
+      "Nu trageți de gât."
+    ],
+    "heelTap": [
+      "Întinde-te pe spate cu genunchii îndoiți ridicați deasupra șoldurilor.",
+      "Coborâți un picior pentru a atinge podeaua, întoarceți-vă și alternați.",
+      "Ține-ți spatele nemișcat."
+    ],
+    "curl": [
+      "Țineți ganterele în lateral, cu palmele îndreptate spre interior.",
+      "Îndoiți coatele pentru a ridica greutățile, apoi coborâți încet.",
+      "Ține-ți coatele aproape fără a-ți balansa trunchiul."
+    ],
+    "goblet": [
+      "Stai cu o gantere aproape de piept.",
+      "Îndoiți șoldurile și genunchii, apoi apăsați prin picioare pentru a sta în picioare.",
+      "Ține greutatea aproape și călcâiele jos."
+    ],
+    "lateral": [
+      "Stați cu gantere ușoare în lateral.",
+      "Ridicați brațele ușor înainte de părțile laterale până la înălțimea umerilor, apoi coborâți.",
+      "Țineți coatele ușor îndoite și evitați balansarea."
+    ]
+  },
+  "ru": {
+    "pain": "Остановитесь, если почувствуете боль или потеряете контроль.",
+    "warning": "Если вы чувствуете боль, прекратите тренировку. Не пробуйте другой вариант, чтобы преодолеть боль.",
+    "setup": "Исходное положение",
+    "move": "Выполнение",
+    "check": "Контроль техники",
+    "easy": "Более простой вариант",
+    "switch": "Используйте это упражнение",
+    "planOnly": "Перед началом меняйте упражнения в плане.",
+    "confirm": "Я сохранил свой код восстановления в надежном месте.",
+    "once": "Вы не сможете просмотреть этот код еще раз. Без него вы не сможете сбросить забытый пароль.",
+    "old": "Ваш предыдущий код восстановления больше не действителен.",
+    "manual": "Автоматическое копирование не удалось. Выберите код и скопируйте его вручную.",
+    "explain": "Как читать эти цифры",
+    "days": "Активные дни",
+    "counts": "Каждая записанная силовая сессия засчитывается один раз. Две сессии в один день считаются за один активный день. Кардио не включено.",
+    "sets": "Учитываются только записанные сеты. Сеанс не может иметь заданных деталей.",
+    "missing": "Некоторые сеансы не имеют определенных подробностей.",
+    "pr": "Ваш первый результат устанавливает базовый уровень. Побив лучший вес и количество повторений предыдущей недели, можно заработать два рекорда за одно упражнение. В упражнениях на время используются секунды.",
+    "streak": "Недели подряд, по крайней мере, с одной записанной тренировкой. У вас есть время до конца этой недели, чтобы сохранить свою серию.",
+    "keep": "Запишите тренировку на этой неделе, чтобы сохранить свою серию.",
+    "wait": "Все еще пересматриваю. Ваш план не изменился.",
+    "slowAI": "Это занимает больше времени, чем обычно. Вы можете начать со своего текущего плана.",
+    "cancel": "Отменить анализ",
+    "continueAI": "Начать с моего текущего плана",
+    "cancelled": "Обзор отменен. Ваш план не изменился.",
+    "same": "Ваш план не изменился.",
+    "busy": "Тренер сейчас недоступен. Повторите попытку позже.",
+    "quota": "Слишком много запросов. Подождите минуту, прежде чем повторить попытку.",
+    "offline": "Не удалось подключиться. Проверьте подключение к Интернету.",
+    "timeout": "Срок рассмотрения истек. Повторите попытку позже.",
+    "wall": [
+      "Встаньте лицом к стене, ладони на уровне груди.",
+      "Согните локти, чтобы приблизиться к стене, затем оттолкнитесь назад.",
+      "Держите тело прямо. Подойдите ближе, чтобы было легче."
+    ],
+    "knees": [
+      "Встаньте на колени на коврик, руки чуть шире плеч.",
+      "Медленно опустите грудь, затем снова поднимите ее.",
+      "Держите колени, бедра и плечи на одной линии."
+    ],
+    "incline": [
+      "Положите обе руки на фиксированную стойку. Отойдите назад.",
+      "Опустите грудь между руками и поднимите обратно.",
+      "Держите бедра на одной линии с плечами и пятками."
+    ],
+    "push": [
+      "Обопритесь на ладони и носки стоп. Поставьте ладони чуть шире плеч.",
+      "Слегка согните локти назад, опустите грудь и снова поднимитесь.",
+      "Держите бедра на одном уровне с туловищем."
+    ],
+    "slow": [
+      "Обопритесь на ладони и носки стоп. Поставьте ладони чуть шире плеч.",
+      "Опустите грудь на три секунды, сделайте короткую паузу и нажмите вверх.",
+      "Держите тело прямо во время всего упражнения."
+    ],
+    "chair": [
+      "Сядьте на прочный стул у стены, поставив ноги на пол.",
+      "Слегка наклонитесь вперед, встаньте, затем медленно сядьте.",
+      "Держите ноги ровно. При необходимости воспользуйтесь поддержкой."
+    ],
+    "squat": [
+      "Встаньте, расставив ноги примерно на ширине плеч.",
+      "Согните колени и бедра, затем медленно встаньте.",
+      "Держите пятки опущенными, а колени направлены в сторону пальцев ног."
+    ],
+    "split": [
+      "Встаньте одной ногой вперед и возьмитесь за фиксированную опору.",
+      "Согните оба колена, чтобы опуститься вниз, затем поднимитесь. Поменяйте стороны.",
+      "Держите переднюю пятку опущенной и сохраняйте равновесие."
+    ],
+    "hinge": [
+      "Встаньте прямо, слегка согнув колени.",
+      "Отведите бедра назад, затем вернитесь в положение стоя.",
+      "Держите спину нейтральной. Не откидывайтесь назад в верхней точке."
+    ],
+    "bridge": [
+      "Лягте на спину, согнув колени и вытянув ступни.",
+      "Надавите на пятки, поднимите бедра и медленно опуститесь.",
+      "Избегайте выгибания поясницы."
+    ],
+    "calf": [
+      "Встаньте, держась за устойчивую опору.",
+      "Поднимите пятки, сделайте паузу, затем медленно опуститесь.",
+      "Распределяйте вес равномерно на обе ноги."
+    ],
+    "deadbug": [
+      "Лягте на спину, поднимите руки и согните колени над бедрами.",
+      "Медленно вытяните противоположные руку и ногу, вернитесь и поменяйте сторону.",
+      "Следите за тем, чтобы поясница не выгибалась."
+    ],
+    "bird": [
+      "Начните с рук и коленей.",
+      "Вытяните вперед одну руку и назад противоположную ногу. Вернитесь и переключитесь.",
+      "Держите бедра ровно."
+    ],
+    "plank": [
+      "Положите предплечья на пол, локти под плечами.",
+      "Поднимите бедра и удерживайте прямую линию от головы до пяток.",
+      "Продолжайте дышать и не позволяйте бедрам опускаться."
+    ],
+    "towel": [
+      "Сядьте прямо и возьмитесь за одно запястье другой рукой.",
+      "Отведите локоть назад, преодолевая легкое сопротивление руки. Вернитесь и поменяйте сторону.",
+      "Держите туловище неподвижно."
+    ],
+    "crunch": [
+      "Лягте на спину, согнув колени и поставив ступни на пол.",
+      "Слегка поднимите плечи и медленно опустите.",
+      "Не тяните за шею."
+    ],
+    "heelTap": [
+      "Лягте на спину, подняв согнутые колени над бедрами.",
+      "Опустите одну ногу, чтобы коснуться пола, вернитесь и поочередно.",
+      "Держите поясницу неподвижно."
+    ],
+    "curl": [
+      "Держите гантели по бокам ладонями внутрь.",
+      "Согните локти, чтобы поднять вес, затем медленно опустите.",
+      "Держите локти близко друг к другу, не раскачивая туловище."
+    ],
+    "goblet": [
+      "Встаньте с гантелью близко к груди.",
+      "Согните бедра и колени, затем надавите на ступни, чтобы встать.",
+      "Держите вес близко, а пятки опустите вниз."
+    ],
+    "lateral": [
+      "Встаньте, положив легкие гантели по бокам.",
+      "Поднимите руки немного вперед по бокам до уровня плеч, затем опустите.",
+      "Держите локти слегка согнутыми и избегайте раскачиваний."
+    ]
+  },
+  "uk": {
+    "pain": "Зупиніться, якщо відчуєте біль або втратите контроль.",
+    "warning": "Якщо ви відчуваєте біль, припиніть тренування. Не пробуйте інші варіанти, щоб подолати біль.",
+    "setup": "Початкове положення",
+    "move": "Виконання",
+    "check": "Контроль техніки",
+    "easy": "Простіший варіант",
+    "switch": "Використовуйте цю вправу",
+    "planOnly": "Змініть вправи в плані перед початком.",
+    "confirm": "Я зберіг свій код відновлення в безпечному місці.",
+    "once": "Ви не можете знову переглянути цей код. Без нього ви не зможете скинути забутий пароль.",
+    "old": "Ваш попередній код відновлення більше не дійсний.",
+    "manual": "Помилка автоматичного копіювання. Виберіть код і скопіюйте його вручну.",
+    "explain": "Як читати ці цифри",
+    "days": "Активні дні",
+    "counts": "Кожен записаний тренінг зараховується один раз. Дві сесії в один день вважаються одним активним днем. Кардіо не входить.",
+    "sets": "Враховуються лише записані набори. Сеанс не може мати встановлених деталей.",
+    "missing": "Деякі сеанси не мають налаштованих деталей.",
+    "pr": "Ваш перший результат встановлює базову лінію. Побиття найкращої ваги за попередній тиждень і кількість повторень може отримати два рекорди за одну вправу. У вправах на час використовуються секунди.",
+    "streak": "Послідовні тижні з принаймні одним записаним тренуванням. У вас є час до кінця цього тижня, щоб зберегти свою серію.",
+    "keep": "Запишіть тренування цього тижня, щоб зберегти свою серію.",
+    "wait": "Ще переглядаю. Ваш план не змінився.",
+    "slowAI": "Це займає більше часу, ніж зазвичай. Ви можете почати зі свого поточного плану.",
+    "cancel": "Скасувати аналіз",
+    "continueAI": "Почніть з мого поточного плану",
+    "cancelled": "Огляд скасовано. Ваш план не змінився.",
+    "same": "Ваш план не змінився.",
+    "busy": "Тренер зараз недоступний. Повторіть спробу пізніше.",
+    "quota": "Забагато запитів. Зачекайте хвилину, перш ніж спробувати знову.",
+    "offline": "Не вдалося підключитися. Перевірте підключення до Інтернету.",
+    "timeout": "Час перевірки минув. Повторіть спробу пізніше.",
+    "wall": [
+      "Станьте обличчям до стіни, долоні на висоті грудей.",
+      "Зігніть лікті, щоб наблизитися до стіни, потім відштовхніться назад.",
+      "Тримайте тіло прямо. Підійдіть ближче, щоб було легше."
+    ],
+    "knees": [
+      "Встаньте на коліна на килимок, руки трохи ширше плечей.",
+      "Повільно опустіть груди, потім натисніть назад.",
+      "Тримайте коліна, стегна і плечі на одній лінії."
+    ],
+    "incline": [
+      "Покладіть обидві руки на нерухому стійку. Крок назад.",
+      "Опустіть грудну клітку між руками і відштовхніться назад.",
+      "Тримайте стегна на одній лінії з плечима та п’ятами."
+    ],
+    "push": [
+      "Зіпріться на долоні та носки стоп. Поставте долоні трохи ширше за плечі.",
+      "Зігніть лікті злегка назад, опустіть грудну клітку і підніміть назад.",
+      "Тримайте стегна на одному рівні з тулубом."
+    ],
+    "slow": [
+      "Зіпріться на долоні та носки стоп. Поставте долоні трохи ширше за плечі.",
+      "Опустіть груди на три секунди, зробіть коротку паузу і натисніть вгору.",
+      "Тримайте тіло рівно протягом усього часу."
+    ],
+    "chair": [
+      "Сядьте на міцний стілець біля стіни, ноги притисніть.",
+      "Злегка нахиліться вперед, встаньте, потім повільно сядьте.",
+      "Тримайте ноги рівно. За потреби скористайтеся підтримкою."
+    ],
+    "squat": [
+      "Встаньте, розставивши ноги на ширині плечей.",
+      "Зігніть коліна та стегна, потім повільно встаньте.",
+      "Тримайте п’яти вниз, а коліна спрямовані в напрямку пальців ніг."
+    ],
+    "split": [
+      "Встаньте однією ногою вперед і тримайтеся за нерухому опору.",
+      "Зігніть обидва коліна, щоб опуститися прямо вниз, а потім підніміться. Поміняйтеся сторонами.",
+      "Тримайте передню п’яту вниз і зберігайте рівновагу."
+    ],
+    "hinge": [
+      "Встаньте прямо, злегка зігнувши коліна.",
+      "Відведіть стегна назад, потім поверніться в положення стоячи.",
+      "Тримайте спину нейтрально. Не відкидайтеся зверху."
+    ],
+    "bridge": [
+      "Ляжте на спину, зігніть коліна та розставте стопи.",
+      "Натисніть на п’яти, підніміть стегна і повільно опустіть.",
+      "Уникайте вигинання нижньої частини спини."
+    ],
+    "calf": [
+      "Встаньте, тримаючись за стійку опору.",
+      "Підніміть п’яти, зробіть паузу, потім повільно опустіть.",
+      "Тримайте свою вагу рівномірно на обох ногах."
+    ],
+    "deadbug": [
+      "Ляжте на спину, піднявши руки та зігніть коліна над стегнами.",
+      "Повільно витягніть протилежну руку і ногу, поверніться і поміняйте сторону.",
+      "Утримуйте нижню частину спини від вигину."
+    ],
+    "bird": [
+      "Почніть з рук і колін.",
+      "Потягніться вперед однією рукою і назад протилежною ногою. Повернення та перемикання.",
+      "Тримайте стегна рівно."
+    ],
+    "plank": [
+      "Поставте передпліччя на підлогу ліктями під плечима.",
+      "Підніміть стегна і проведіть пряму лінію від голови до п’ят.",
+      "Продовжуйте дихати і не опускайте стегна."
+    ],
+    "towel": [
+      "Сядьте прямо і тримайте одне зап'ястя іншою рукою.",
+      "Потягніть лікоть назад проти легкого опору вашої руки. Поверніться і поміняйтеся сторонами.",
+      "Тримайте тулуб нерухомо."
+    ],
+    "crunch": [
+      "Ляжте на спину, зігніть коліна і ступні на підлозі.",
+      "Трохи підніміть плечі і повільно опустіть.",
+      "Не тягніть за шию."
+    ],
+    "heelTap": [
+      "Ляжте на спину, піднявши зігнуті коліна над стегнами.",
+      "Опустіть одну ногу, щоб постукати об підлогу, поверніться та чергуйте.",
+      "Тримайте поперек нерухомо."
+    ],
+    "curl": [
+      "Тримайте гантелі з боків долонями всередину.",
+      "Зігніть лікті, щоб підняти вагу, а потім повільно опустіть.",
+      "Тримайте лікті близько, не розгойдуючи тулуб."
+    ],
+    "goblet": [
+      "Встаньте з гантеллю біля грудей.",
+      "Зігніть стегна та коліна, потім натисніть на ступні, щоб встати.",
+      "Тримайте вагу близько, а п’яти опустіть."
+    ],
+    "lateral": [
+      "Встаньте з легкими гантелями з боків.",
+      "Трохи підніміть руки вперед з боків на висоту плечей, потім опустіть.",
+      "Тримайте лікті злегка зігнутими і уникайте розмахів."
+    ]
+  },
+  "vi": {
+    "pain": "Dừng lại nếu bạn cảm thấy đau hoặc mất kiểm soát.",
+    "warning": "Nếu bạn cảm thấy đau, hãy ngừng tập thể dục. Đừng thử một biến thể khác để vượt qua nỗi đau.",
+    "setup": "Vị trí bắt đầu",
+    "move": "Cách thực hiện",
+    "check": "Kiểm tra tư thế",
+    "easy": "Tùy chọn dễ dàng hơn",
+    "switch": "Sử dụng bài tập này",
+    "planOnly": "Thay đổi bài tập trong kế hoạch trước khi bắt đầu.",
+    "confirm": "Tôi đã lưu mã khôi phục của mình ở nơi an toàn.",
+    "once": "Bạn không thể xem lại mã này. Không có nó, bạn không thể đặt lại mật khẩu đã quên.",
+    "old": "Mã khôi phục trước đó của bạn không còn hợp lệ.",
+    "manual": "Sao chép tự động không thành công. Chọn mã và sao chép thủ công.",
+    "explain": "Cách đọc những con số này",
+    "days": "Ngày hoạt động",
+    "counts": "Mỗi phiên cường độ được ghi lại sẽ được tính một lần. Hai buổi trong một ngày được tính là một ngày hoạt động. Cardio không được bao gồm.",
+    "sets": "Chỉ tính các bộ đã ghi. Một phiên có thể không có chi tiết được thiết lập.",
+    "missing": "Một số phiên không có chi tiết thiết lập.",
+    "pr": "Kết quả đầu tiên của bạn đặt ra đường cơ sở. Đánh bại mức tạ và số lần lặp lại tốt nhất của tuần trước có thể giành được hai kỷ lục cho một bài tập. Bài tập tính giờ sử dụng giây.",
+    "streak": "Nhiều tuần liên tiếp có ít nhất một buổi tập được ghi lại. Bạn có thời gian đến cuối tuần này để duy trì thành tích của mình.",
+    "keep": "Ghi lại một buổi tập luyện trong tuần này để duy trì thành tích của bạn.",
+    "wait": "Vẫn đang xem xét. Kế hoạch của bạn không thay đổi.",
+    "slowAI": "Quá trình này mất nhiều thời gian hơn bình thường. Bạn có thể bắt đầu với kế hoạch hiện tại của mình.",
+    "cancel": "Hủy phân tích",
+    "continueAI": "Bắt đầu với kế hoạch hiện tại của tôi",
+    "cancelled": "Đã hủy đánh giá. Kế hoạch của bạn không thay đổi.",
+    "same": "Kế hoạch của bạn không thay đổi.",
+    "busy": "Huấn luyện viên hiện không có mặt. Hãy thử lại sau.",
+    "quota": "Quá nhiều yêu cầu. Đợi một phút trước khi thử lại.",
+    "offline": "Không thể kết nối. Kiểm tra kết nối internet của bạn.",
+    "timeout": "Quá trình xem xét đã hết thời gian. Hãy thử lại sau.",
+    "wall": [
+      "Đối mặt với bức tường với lòng bàn tay ngang ngực.",
+      "Cong khuỷu tay của bạn để tiếp cận bức tường, sau đó đẩy lùi.",
+      "Giữ cơ thể của bạn thẳng. Bước lại gần để dễ dàng hơn."
+    ],
+    "knees": [
+      "Quỳ trên thảm, tay chỉ rộng hơn vai.",
+      "Hạ ngực xuống từ từ, sau đó ấn ngược lên.",
+      "Giữ đầu gối, hông và vai của bạn thẳng hàng."
+    ],
+    "incline": [
+      "Đặt cả hai tay lên một quầy cố định. Bước lại.",
+      "Hạ ngực xuống giữa hai tay và đẩy lên.",
+      "Giữ hông thẳng hàng với vai và gót chân."
+    ],
+    "push": [
+      "Chống hai lòng bàn tay và mũi chân xuống sàn. Đặt hai tay rộng hơn vai một chút.",
+      "Cong khuỷu tay của bạn một chút về phía sau, hạ thấp ngực và đẩy ngược lên.",
+      "Giữ hông ngang bằng với thân mình."
+    ],
+    "slow": [
+      "Chống hai lòng bàn tay và mũi chân xuống sàn. Đặt hai tay rộng hơn vai một chút.",
+      "Hạ ngực xuống trong ba giây, tạm dừng một lúc và ấn lên.",
+      "Giữ cơ thể của bạn thẳng trong suốt."
+    ],
+    "chair": [
+      "Ngồi trên một chiếc ghế chắc chắn dựa vào tường, chân phẳng.",
+      "Nghiêng người về phía trước một chút, đứng lên rồi từ từ ngồi xuống.",
+      "Giữ bàn chân của bạn bằng phẳng. Sử dụng hỗ trợ nếu cần thiết."
+    ],
+    "squat": [
+      "Đứng hai chân rộng bằng vai.",
+      "Cong đầu gối và hông của bạn, sau đó đứng lên từ từ.",
+      "Giữ gót chân của bạn xuống và đầu gối hướng về phía ngón chân của bạn."
+    ],
+    "split": [
+      "Đứng một chân về phía trước và giữ một giá đỡ cố định.",
+      "Cong cả hai đầu gối để hạ thẳng xuống rồi nâng lên. Đổi bên.",
+      "Giữ gót chân phía trước xuống và giữ thăng bằng."
+    ],
+    "hinge": [
+      "Đứng thẳng với đầu gối hơi cong.",
+      "Đẩy hông ra sau, sau đó quay lại tư thế đứng.",
+      "Giữ lưng của bạn trung lập. Đừng tựa lưng vào phía trên."
+    ],
+    "bridge": [
+      "Nằm ngửa với đầu gối cong và bàn chân phẳng.",
+      "Nhấn qua gót chân, nâng hông và hạ xuống từ từ.",
+      "Tránh cong lưng dưới của bạn."
+    ],
+    "calf": [
+      "Đứng giữ một sự hỗ trợ ổn định.",
+      "Nhấc gót chân lên, tạm dừng rồi hạ xuống từ từ.",
+      "Giữ trọng lượng của bạn phân bố đều trên cả hai chân."
+    ],
+    "deadbug": [
+      "Nằm ngửa, giơ hai tay lên và gập đầu gối phía trên hông.",
+      "Từ từ mở rộng cánh tay và chân đối diện, quay trở lại và đổi bên.",
+      "Giữ cho lưng dưới của bạn không bị cong."
+    ],
+    "bird": [
+      "Bắt đầu trên tay và đầu gối.",
+      "Vươn về phía trước bằng một cánh tay và quay lại bằng chân đối diện. Trở lại và chuyển đổi.",
+      "Giữ mức hông của bạn."
+    ],
+    "plank": [
+      "Đặt cẳng tay của bạn trên sàn với khuỷu tay dưới vai.",
+      "Nâng hông lên và giữ một đường thẳng từ đầu đến gót chân.",
+      "Tiếp tục thở và tránh để hông tụt xuống."
+    ],
+    "towel": [
+      "Ngồi thẳng và giữ một cổ tay bằng tay kia.",
+      "Kéo khuỷu tay về phía sau để tránh lực cản nhẹ từ bàn tay của bạn. Trở lại và đổi bên.",
+      "Giữ thân mình cố định."
+    ],
+    "crunch": [
+      "Nằm ngửa với đầu gối cong và bàn chân đặt trên sàn.",
+      "Nâng vai lên một chút và hạ xuống từ từ.",
+      "Đừng kéo cổ của bạn."
+    ],
+    "heelTap": [
+      "Nằm ngửa với đầu gối cong nâng lên trên hông.",
+      "Hạ một chân xuống chạm sàn, quay lại và luân phiên.",
+      "Giữ yên lưng dưới của bạn."
+    ],
+    "curl": [
+      "Giữ tạ ở hai bên với lòng bàn tay hướng vào trong.",
+      "Cong khuỷu tay của bạn để nâng tạ lên, sau đó hạ xuống từ từ.",
+      "Giữ khuỷu tay của bạn gần mà không đung đưa thân mình."
+    ],
+    "goblet": [
+      "Đứng với một quả tạ gần ngực.",
+      "Cong hông và đầu gối của bạn, sau đó ấn qua bàn chân để đứng.",
+      "Giữ trọng lượng gần và gót chân của bạn xuống."
+    ],
+    "lateral": [
+      "Đứng với quả tạ nhẹ ở hai bên.",
+      "Nâng cánh tay của bạn lên một chút về phía trước ngang với chiều cao của vai, sau đó hạ xuống.",
+      "Giữ khuỷu tay hơi cong và tránh đung đưa."
+    ]
+  },
+  "zh": {
+    "pain": "如果您感到疼痛或失去控制，请停止。",
+    "warning": "如果您感到疼痛，请停止锻炼。不要尝试其他变化来克服疼痛。",
+    "setup": "起始位置",
+    "move": "动作步骤",
+    "check": "动作要点",
+    "easy": "更简单的选择",
+    "switch": "改用这个动作",
+    "planOnly": "在开始之前改变计划中的练习。",
+    "confirm": "我将恢复代码保存在安全的地方。",
+    "once": "您无法再次查看此代码。如果没有它，您将无法重置忘记的密码。",
+    "old": "您之前的恢复代码不再有效。",
+    "manual": "自动复制失败。选择代码并手动复制。",
+    "explain": "如何读取这些数字",
+    "days": "活跃天数",
+    "counts": "每次记录的力量训练都算一次。一天两次会话算作 1 个活跃日。有氧运动不包括在内。",
+    "sets": "仅记录的集数。会话可以没有设置的详细信息。",
+    "missing": "有些会议没有固定的细节。",
+    "pr": "您的第一个结果设定了基线。击败前一周的最佳体重和重复次数可以为一项锻炼赢得两项记录。定时练习需要几秒钟。",
+    "streak": "连续几周至少记录一次锻炼。你必须在本周末之前保持你的连胜。",
+    "keep": "记录本周的锻炼以保持连续记录。",
+    "wait": "还在审核中。你的计划没有改变。",
+    "slowAI": "这比平常需要更长的时间。您可以从当前的计划开始。",
+    "cancel": "取消分析",
+    "continueAI": "从我目前的计划开始",
+    "cancelled": "审核已取消。你的计划没有改变。",
+    "same": "你的计划没有改变。",
+    "busy": "教练现在没空。稍后再试。",
+    "quota": "请求太多。请稍等一下，然后重试。",
+    "offline": "无法连接。检查您的互联网连接。",
+    "timeout": "审核超时。稍后再试。",
+    "wall": [
+      "面向墙壁，手掌与胸部同高。",
+      "弯曲肘部靠近墙壁，然后向后推。",
+      "保持身体挺直。走近一点，让事情变得更容易。"
+    ],
+    "knees": [
+      "跪在垫子上，双手略宽于肩膀。",
+      "慢慢降低胸部，然后向上推。",
+      "保持膝盖、臀部和肩膀在一条线上。"
+    ],
+    "incline": [
+      "将双手放在固定的柜台上。退后一步。",
+      "将胸部放在双手之间，然后向上推。",
+      "保持臀部与肩膀和脚跟在一条直线上。"
+    ],
+    "push": [
+      "用双手手掌和脚尖支撑身体，双手间距略宽于双肩。",
+      "肘部稍微向后弯曲，降低胸部并向上推。",
+      "保持臀部与躯干水平。"
+    ],
+    "slow": [
+      "用双手手掌和脚尖支撑身体，双手间距略宽于双肩。",
+      "降低胸部三秒钟，短暂停顿并向上推。",
+      "整个过程中保持身体挺直。"
+    ],
+    "chair": [
+      "坐在靠墙的坚固椅子上，双脚平放。",
+      "稍微向前倾，站起来，然后慢慢坐下。",
+      "保持双脚平放。如果需要，请使用支持。"
+    ],
+    "squat": [
+      "双脚分开与肩同宽站立。",
+      "弯曲膝盖和臀部，然后慢慢站起来。",
+      "保持脚后跟向下，膝盖指向脚趾方向。"
+    ],
+    "split": [
+      "一只脚向前站立并握住固定支撑物。",
+      "弯曲双膝，垂直下降，然后站起。换边。",
+      "保持前脚跟向下并保持平衡。"
+    ],
+    "hinge": [
+      "站直，膝盖稍微弯曲。",
+      "将臀部向后推，然后恢复站立状态。",
+      "保持背部中立。到达顶部时不要向后倾斜。"
+    ],
+    "bridge": [
+      "仰卧，膝盖弯曲，双脚平放。",
+      "压紧脚后跟，抬起臀部，然后慢慢降低。",
+      "避免拱起下背部。"
+    ],
+    "calf": [
+      "握住稳定的支撑物站立。",
+      "抬起脚后跟，暂停，然后慢慢放下。",
+      "保持体重均匀分布在双脚上。"
+    ],
+    "deadbug": [
+      "仰卧，双臂举起，膝盖弯曲至臀部上方。",
+      "慢慢伸展另一侧的手臂和腿，返回并换边。",
+      "防止下背部拱起。"
+    ],
+    "bird": [
+      "从手和膝盖开始。",
+      "一只手臂向前伸，另一条腿向后伸。返回并切换。",
+      "保持臀部水平。"
+    ],
+    "plank": [
+      "将前臂放在地板上，肘部位于肩膀下方。",
+      "抬起臀部，从头到脚跟保持一条直线。",
+      "保持呼吸，避免臀部下垂。"
+    ],
+    "towel": [
+      "坐直，用另一只手握住一只手腕。",
+      "克服手部的轻微阻力，将肘部向后拉。返回并换边。",
+      "保持躯干静止。"
+    ],
+    "crunch": [
+      "仰卧，膝盖弯曲，双脚放在地板上。",
+      "稍微抬起肩膀，然后慢慢放下。",
+      "不要拉扯脖子。"
+    ],
+    "heelTap": [
+      "仰卧，弯曲膝盖，高于臀部。",
+      "放下一只脚敲击地板，返回并交替。",
+      "保持下背部不动。"
+    ],
+    "curl": [
+      "将哑铃放在身体两侧，手掌朝内。",
+      "弯曲肘部举起重物，然后慢慢放下。",
+      "保持肘部靠近，不要摆动躯干。"
+    ],
+    "goblet": [
+      "站立，将哑铃靠近胸部。",
+      "弯曲臀部和膝盖，然后用力双脚站立。",
+      "保持重量靠近并且脚后跟向下。"
+    ],
+    "lateral": [
+      "站立，轻哑铃放在身体两侧。",
+      "将手臂稍微向前举至肩部高度，然后放下。",
+      "保持肘部稍微弯曲并避免摆动。"
+    ]
+  }
+}

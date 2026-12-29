@@ -7,11 +7,19 @@ openbeastmode.com {
     encode zstd gzip
     header {
         -Server
-        Content-Security-Policy "default-src 'self'; connect-src 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
         X-Content-Type-Options nosniff
         Referrer-Policy no-referrer
-        Permissions-Policy "camera=(), microphone=(), geolocation=()"
         Strict-Transport-Security "max-age=31536000"
+    }
+    @duel path /duels/ /*/duels/ /duels/index.html /*/duels/index.html
+    @standard not path /duels/ /*/duels/ /duels/index.html /*/duels/index.html
+    header @standard {
+        Content-Security-Policy "default-src 'self'; connect-src 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+        Permissions-Policy "camera=(), microphone=(), geolocation=()"
+    }
+    header @duel {
+        Content-Security-Policy "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+        Permissions-Policy "camera=(self), microphone=(), geolocation=()"
     }
     # Legacy shared links. Only allow known, fixed local destinations.
     @old_en {
@@ -118,10 +126,66 @@ openbeastmode.com {
     redir /en / permanent
     @static path *.webp *.woff2 *.svg *.jpg
     header @static Cache-Control "public, max-age=604800"
+    @manifest path /manifest.webmanifest
+    header @manifest Content-Type "application/manifest+json"
+    @visitorWrite {
+        method POST
+        path /api/visitors
+    }
+    @measure path /api/measure
+    handle @measure {
+        request_body {
+            max_size 1024
+        }
+        reverse_proxy 127.0.0.1:9192 {
+            header_up X-OBM-Pass {http.request.cookie.__Host-obmcheck}
+            header_up X-Real-IP {remote_host}
+            header_up -Cookie
+            header_up -Authorization
+        }
+    }
+    @privateStats path /admin /admin/*
+    handle @privateStats {
+        header X-Robots-Tag "noindex, nofollow"
+        header Cache-Control "no-store"
+        basic_auth {
+            import /etc/caddy/obm-admin.auth
+        }
+        reverse_proxy 127.0.0.1:9192 {
+            header_up -Cookie
+            header_up -Authorization
+        }
+    }
+    @reminders path /api/reminders/*
+    handle @reminders {
+        request_body {
+            max_size 4096
+        }
+        reverse_proxy 127.0.0.1:9190 {
+            header_up X-Real-IP {remote_host}
+            header_up -Cookie
+        }
+    }
+    @members path /api/account/*
+    handle @members {
+        request_body {
+            max_size 4202496
+        }
+        reverse_proxy 127.0.0.1:9188 {
+            header_up X-Real-IP {remote_host}
+        }
+    }
     @planner path /api/coach /api/review /api/visitors
     handle @planner {
         request_body {
             max_size 768
+        }
+        forward_auth @visitorWrite 127.0.0.1:9192 {
+            uri /internal/visitor
+            header_up X-Real-IP {remote_host}
+            header_up X-OBM-Pass {http.request.cookie.__Host-obmcheck}
+            header_up -Cookie
+            header_up -Authorization
         }
         reverse_proxy 127.0.0.1:9187 {
             header_up X-Real-IP {remote_host}

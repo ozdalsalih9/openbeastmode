@@ -1,0 +1,19 @@
+[Unit]
+Description=Notify IndexNow of Open Beast Mode sitemap changes
+Wants=network-online.target
+After=network-online.target
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 -I /srv/obm-indexnow/indexnow.py
+DynamicUser=yes
+StateDirectory=obm-indexnow
+StateDirectoryMode=0700
+UMask=0077
+ProtectHome=true
+ProtectSystem=strict
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateTmp=yes
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+MemoryMax=160M
+TimeoutStartSec=180

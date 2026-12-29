@@ -1,0 +1,398 @@
+/* The schedule stays usable before the interactive planner has loaded. */
+.guideSummary {
+  margin-block-end: clamp(32px, 4vw, 56px);
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
+}
+.guideHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  padding-block-end: 14px;
+  border-block-end: 2px solid;
+}
+.guideSummary .guideHeading h2 {
+  font: var(--compact);
+  font-size: clamp(23px, 2.4vw, 36px);
+  line-height: 1.18;
+  transform: none;
+  letter-spacing: 0;
+}
+.guideHeading span {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.guideHeading bdi {
+  font:
+    800 clamp(24px, 2.6vw, 34px) / 1 Inter,
+    Arial,
+    sans-serif;
+  color: #bb2118;
+}
+.guideDay {
+  display: grid;
+  grid-template-columns:
+    minmax(8rem, 1fr) minmax(0, 3fr) minmax(6rem, 0.7fr)
+    20px;
+  grid-template-areas: "day moves sets jump";
+  align-items: center;
+  gap: 5px 18px;
+  padding-block: 15px;
+  border-block-end: 1px solid #24211e45;
+  line-height: 1.4;
+}
+.guideDay strong {
+  grid-area: day;
+  font-size: 17px;
+  font-weight: 780;
+}
+.guideMoves {
+  grid-area: moves;
+  font-size: 15px;
+  color: #464139;
+}
+.guideSets {
+  grid-area: sets;
+  font-size: 14px;
+  text-align: end;
+  font-weight: 680;
+}
+.guideDay img {
+  grid-area: jump;
+  filter: brightness(0);
+  transform: rotate(90deg);
+}
+.guideDay:is(:hover, :focus-visible) strong {
+  color: #ac1b12;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.guideSummary > p {
+  margin-block-start: 20px;
+  padding-inline-start: 14px;
+  border-inline-start: 3px solid #cb251a;
+  max-width: 76ch;
+  font-size: 15px;
+}
+.dayCard[id] {
+  scroll-margin-block-start: clamp(24px, 5vw, 72px);
+}
+.dayCard:target {
+  outline: 3px solid #bf2016;
+  outline-offset: 4px;
+}
+
+/* Five guides on the home page, four related guides on a plan. */
+.examples .exampleLinks {
+  display: flex;
+  flex-flow: row wrap;
+  gap: clamp(12px, 1.3vw, 20px);
+}
+.examples .exampleLinks a {
+  flex: 1 1 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 19px;
+  grid-template-rows: auto 1fr;
+  align-items: start;
+  gap: 7px;
+  background: #15130e09;
+  padding: 14px;
+}
+.examples .exampleLinks strong {
+  grid-column: 1 / -1;
+  font-size: clamp(18px, 1.4vw, 22px);
+  text-wrap: pretty;
+}
+.examples .exampleLinks small {
+  line-height: 1.45;
+}
+.examples .exampleLinks img {
+  position: static;
+  grid-area: 1 / 2;
+}
+[dir="rtl"] .examples .exampleLinks img {
+  transform: scaleX(-1);
+}
+.progression .examples .exampleLinks a {
+  background: #ffffff0f;
+}
+.examples .exampleLinks a:is(:hover, :focus-visible) {
+  color: #a42119;
+}
+.progression .examples .exampleLinks a:is(:hover, :focus-visible) {
+  color: #ff8175;
+}
+@media (max-width: 1220px) {
+  .paper .examples .exampleLinks a {
+    flex-basis: 28%;
+  }
+}
+@media (max-width: 960px) {
+  .progression .examples .exampleLinks a {
+    flex-basis: 44%;
+  }
+}
+@media (max-width: 780px) {
+  .guideDay {
+    grid-template-columns: minmax(0, 1fr) minmax(5rem, 34%) 20px;
+    grid-template-areas:
+      "day sets jump"
+      "moves moves moves";
+    column-gap: 9px;
+    padding-block: 12px;
+  }
+  .guideMoves {
+    font-size: 14px;
+  }
+  .paper .examples .exampleLinks a {
+    flex-basis: 44%;
+  }
+}
+@media (max-width: 540px) {
+  .examples .exampleLinks {
+    flex-direction: column;
+  }
+  .examples .exampleLinks a {
+    padding: 11px 14px;
+    gap: 4px 8px;
+  }
+}
+.guide .dayCard .guideAlt {
+  margin: 8px 0 16px;
+  padding: 0 12px;
+  border: 1px solid #494646;
+  border-radius: 8px;
+  background: #222124;
+}
+.guide .guideAlt summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  font-size: 14px;
+  padding: 9px 0;
+  cursor: pointer;
+}
+.guide .guideAlt summary small {
+  margin: 0 0 4px;
+  color: #ff8377;
+}
+.guide .guideAlt p {
+  font-size: 13px;
+  margin-block: 0 12px;
+}
+.guide .guideMethod {
+  margin-top: 24px;
+  padding-block: 8px;
+  border-block: 1px solid #393837;
+}
+.guide .guideMethod summary {
+  font:
+    700 clamp(18px, 2vw, 24px) / 1.25 Inter,
+    sans-serif;
+  padding: 14px 0;
+  text-align: start;
+}
+.guide .guideMethod p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin-block: 0 14px;
+  max-width: 80ch;
+}
+.guide .guideMethod a {
+  color: #ff9186;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  padding-block: 5px;
+}
+.guide .guideMethod a[title] {
+  display: inline-block;
+  margin-inline-end: 8px;
+}
+.guide .guideMethod a:hover {
+  color: white;
+}
+
+.videoDirectory a,
+.videoLink {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-weight: 700;
+  min-height: 44px;
+  padding-block: 10px;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.videoDirectory a {
+  background: linear-gradient(115deg, #341210, #151516 60%);
+  color: var(--paper);
+  border-inline-start: 4px solid var(--red);
+  font: var(--compact);
+  font-size: clamp(20px, 2vw, 28px);
+  padding: 17px 20px;
+  width: 100%;
+  margin-block-start: 28px;
+}
+.videoDirectory a img {
+  margin-inline-start: auto;
+  filter: brightness(0) invert(1);
+}
+.videoDirectory a:hover {
+  background: #471713;
+}
+.videoIcon {
+  width: 0;
+  height: 0;
+  border-block: 8px solid transparent;
+  border-left: 13px solid #ff5546;
+}
+.movement a.videoLink {
+  font-size: 14px;
+  color: #ff8176;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.movement a.videoLink:hover {
+  color: white;
+}
+[dir="rtl"] .videoDirectory img {
+  transform: scaleX(-1);
+}
+@media print {
+  .videoDirectory,
+  .videoLink {
+    display: none;
+  }
+}
+
+@media (scripting: none) {
+  .opening,
+  #training .grid,
+  #training .startHint,
+  .guide .sampleActions,
+  #language,
+  #progressNav,
+  .menu,
+  #links a[href$="#library"] {
+    display: none;
+  }
+  .examples {
+    margin-top: 0;
+  }
+}
+
+/* Screen-only layout for the standalone sample programs. Keep the printable plan intact. */
+@media screen {
+  body#top.guide main {background:var(--night);color:#fafafa}
+  body#top.guide main .sampleTop {padding:32px 0 40px;background:none}
+  body#top.guide main .sampleTop .wrap {
+    display:grid;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+    grid-template-rows:1fr auto auto auto auto auto 1fr;
+    gap:0 40px;
+  }
+  body#top.guide main .sampleTop .wrap > * {grid-column:1}
+  body#top.guide main .sampleTop .wrap::after {
+    content:"";
+    grid-area:1/2/8/3;
+    background:#181818 url(/training-day.webp) 55% 35%/cover no-repeat;
+    border-radius:16px;
+    min-height:320px;
+  }
+  body#top.guide main .sampleTop .trail {grid-row:2;font:var(--button-sm);text-transform:none;color:var(--lib-quiet,#bbb);letter-spacing:0}
+  body#top.guide main .sampleTop .trail a {display:inline-flex;align-items:center;min-height:44px;color:#ff897c;text-decoration:none}
+  body#top.guide main .sampleTop .trail a:hover {text-decoration:underline}
+  body#top.guide main .sampleTop h1 {
+    grid-row:3;
+    max-width:680px;
+    margin:8px 0 16px;
+    font:600 48px/52px var(--ui);
+    letter-spacing:-.045em;
+    hyphens:manual;
+    color:#fafafa;
+  }
+  body#top.guide main .sampleTop p {grid-row:4}
+  body#top.guide main .sampleTop .sampleActions {grid-row:5}
+  body#top.guide main #sampleError {grid-row:6}
+  body#top.guide main .sampleTop p,body#top.guide main .paper .startHint {max-width:64ch;font:var(--body-2);color:#c8c8c8}
+  body#top.guide main .sampleActions {margin-top:24px;gap:12px;flex-wrap:wrap}
+  body#top.guide main .sampleActions button {
+    font:var(--button-md);
+    min-height:48px;
+    max-width:100%;
+    margin:0;
+    border-radius:12px;
+    padding:12px 24px;
+    text-wrap:balance;
+    justify-content:center;
+    height:auto;
+  }
+  body#top.guide main .sampleActions .cta {background:#ff4537;color:#000}
+  body#top.guide main .sampleActions .secondary {background:var(--surface);color:white;border:1px solid var(--line)}
+  body#top.guide main .sampleActions .cta:hover {background:#ff7669}
+  body#top.guide main .sampleActions .secondary:hover {background:#272727}
+  body#top.guide main .paper {background:none;color:#fafafa;padding:24px 0 0}
+  body#top.guide main .paper::before,body#top.guide main .paper::after {content:none}
+  body#top.guide main .guideSummary {margin:0 0 40px}
+  body#top.guide main .guideHeading {border-color:var(--line);border-width:1px;gap:8px;padding:0 0 16px}
+  body#top.guide main h2 {font:var(--heading-5);color:#fafafa;margin:0}
+  body#top.guide main .guideHeading span {font:var(--button-sm);color:#ccc}
+  body#top.guide main .guideHeading bdi {font:var(--heading-6);color:#ff897c}
+  body#top.guide main .guideDay {color:#fafafa;border-color:var(--line);border-radius:0;background:none;padding-block:16px}
+  body#top.guide main .guideDay strong {font:var(--button-md)}
+  body#top.guide main .guideDay img {filter:brightness(0) invert(1)}
+  body#top.guide main .guideDay:is(:hover,:focus-visible) strong {color:#ff897c}
+  body#top.guide main .guideMoves {color:#bcbcbc;font:var(--body-5)}
+  body#top.guide main .guideSets {font:var(--button-sm)}
+  body#top.guide main .guideSummary > p {padding:0;border:0;color:#d4d4d4;font:var(--body-5)}
+  body#top.guide main .paper .startHint {margin-top:12px}
+  body#top.guide main .dayGrid {gap:16px;margin:24px 0 0}
+  body#top.guide main .dayCard {
+    background:var(--surface);
+    color:#fafafa;
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:0 16px 4px;
+  }
+  body#top.guide main .dayCard:target {outline:2px solid #ff7163;outline-offset:2px}
+  body#top.guide main .dayCard h3 {margin:0;padding:16px 0;font:var(--heading-6);background:none}
+  body#top.guide main .dayCard h3 span {font:var(--button-sm);color:#ff897c;letter-spacing:0}
+  body#top.guide main .dayCard .movement > summary {font:var(--button-sm);color:white}
+  body#top.guide main .dayCard .movement > summary strong {font:var(--button-sm);color:#eee;font-variant-numeric:tabular-nums}
+  body#top.guide main .dayCard .movement > summary small {font:var(--caption-3);color:#bcbcbc}
+  body#top.guide main .dayCard details p {font:var(--body-5);color:#d4d4d4}
+  body#top.guide main .dayCard .guideAlt {border-color:#414141;background:var(--night);border-radius:12px}
+  body#top.guide main .dayCard .guideAlt summary {min-height:44px}
+  body#top.guide main .progression {padding-block:40px 48px}
+  body#top.guide main .progression p {font:var(--body-2);color:#c8c8c8}
+  body#top.guide main .progression li:before {font:var(--heading-6)}
+  body#top.guide main .videoDirectory a {font:var(--button-md);padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+  body#top.guide main .videoDirectory a:hover {background:#272727}
+  body#top.guide main :is(h1,h2,h3):is(:lang(ar),:lang(fa),:lang(hi),:lang(vi),:lang(zh),:lang(ja),:lang(ko)) {letter-spacing:0;line-height:1.35}
+}
+@media screen and (max-width:1000px) {
+  body#top.guide main .sampleTop .wrap {gap:0 24px}
+  body#top.guide main .sampleTop h1 {font:var(--heading-3)}
+  body#top.guide main .sampleActions button {padding:12px 16px;font:var(--button-sm)}
+}
+@media screen and (max-width:760px) {
+  body#top.guide main .sampleTop {padding:16px 0 32px}
+  body#top.guide main .sampleTop .wrap {grid-template-columns:minmax(0,1fr);grid-template-rows:none}
+  body#top.guide main .sampleTop .wrap::after {grid-area:1/1;min-height:0;aspect-ratio:2.5;margin-bottom:8px;background-position:55% 29%}
+  body#top.guide main .sampleTop .trail {font:var(--caption-3)}
+  body#top.guide main .sampleTop h1 {font:600 30px/36px var(--ui);margin:0 0 12px}
+  body#top.guide main .sampleTop p,body#top.guide main .paper .startHint {font:var(--body-5)}
+  body#top.guide main .sampleActions {margin:16px 0 0;gap:8px}
+  body#top.guide main .sampleActions button {flex:1 1 120px;padding-inline:8px}
+  body#top.guide main .guideSummary {margin-bottom:24px}
+  body#top.guide main .dayGrid {margin-top:16px}
+  body#top.guide main .progression {padding-block:24px 32px}
+}

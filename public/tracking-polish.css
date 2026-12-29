@@ -1,0 +1,491 @@
+/* Training history and account use the same controls and type scale.
+   Scope the overrides to the dialogs so they do not alter the plan or PDF. */
+#progress,
+#memberPanel,
+dialog.wkModal {
+  --ink: #0b0b0d;
+  --inkRaised: #18181b;
+  --edge: #ffffff21;
+  --flame: #ff493d;
+  --highlight: #ff8073;
+  --stat: 700 28px/1.12 Barlow, Inter, sans-serif;
+  color: #f7f3ed;
+  background: var(--ink);
+  border-color: var(--edge);
+  scrollbar-color: #4c4c52 transparent;
+  scrollbar-width: thin;
+  box-shadow: 0 28px 96px #000b;
+}
+#progress {
+  --pgInk: var(--ink);
+  --pgPanel: var(--inkRaised);
+  --pgLine: var(--edge);
+  --pgMute: #c5c4c7;
+  --pgAccent: var(--highlight);
+}
+#memberPanel {
+  --tile: var(--inkRaised);
+  --stroke: var(--edge);
+  --accent: var(--flame);
+  scroll-padding-top: 76px;
+}
+:is(#memberPanel,#progress,.wkModal) :is(button,summary):focus-visible {
+  outline: 2px solid #fff0ce;
+  outline-offset: -3px;
+}
+:is(#memberPanel,#progress,.wkModal) button {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+#progress .pgSticky {
+  margin-inline: calc(-1 * var(--pgSpace));
+  padding: max(10px, env(safe-area-inset-top)) var(--pgSpace) 0;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--edge);
+}
+#memberPanel .mbTop, .wkModal .wkBar { background: #101012; }
+#progress #pgTitle, #memberPanel #mbTitle, .wkModal #wkDialogTitle {
+  font: 700 clamp(23px,6vw,28px)/1.1 Barlow,Inter,sans-serif;
+  letter-spacing: .015em;
+  text-transform: uppercase;
+}
+#progress .pgHead { padding-bottom: 4px; }
+#memberPanel .mbMini, #progress :is(#pgClose,#pgTransfer), .wkModal #wkClose {
+  border-radius: 50%;
+  background: #1c1c20;
+  border: 1px solid var(--edge);
+}
+#progress .pgTabs {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  gap: 0;
+}
+#progress .pgTabs button {
+  min-height: 48px;
+  border-radius: 0;
+  color: #bdbdc2;
+  padding-block: 10px 12px;
+  position: relative;
+}
+#progress .pgTabs button[aria-pressed=true] {
+  background: linear-gradient(0deg,#ff382d15,transparent 80%);
+  color: #fff;
+  box-shadow: none;
+}
+#progress .pgTabs button[aria-pressed=true] svg { color: var(--highlight); }
+#progress .pgTabs button[aria-pressed=true]::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 3px;
+  background: #ff382d;
+  border-radius: 3px;
+}
+#progress .pgNote { color: #bcbac0; padding-top: 20px; }
+#progress .pgMonth { padding-top: 0; }
+#progress .pgMonth strong {
+  font: 700 clamp(21px,5.6vw,26px)/1.15 Barlow,Inter,sans-serif;
+  letter-spacing: 0;
+}
+#progress :is(.pgMonth,.trendRead) button {
+  background: var(--inkRaised);
+  border-color: var(--edge);
+  border-radius: 13px;
+}
+#progress :is(.pgMonth,.trendRead) button:disabled {
+  background: transparent;
+  opacity: .6;
+  color: #aaa9ae;
+}
+#progress :is(.pgCounts,.pgDateHead) b { font-weight: 760; }
+#progress .pgGrid {
+  padding-top: 3px;
+  gap: clamp(2px,1vw,5px);
+  border: 0;
+}
+#progress .pgWeekday {
+  color: var(--pgMute);
+  font-weight: 650;
+}
+#progress .pgDay {
+  background: #171719;
+  border-radius: 12px;
+  font-weight: 580;
+  color: #f4f1eb;
+}
+#progress .pgDay:disabled {
+  background: transparent;
+  color: #85858d;
+  opacity: 1;
+  font-weight: 480;
+}
+#progress .pgDay.pgTrained {
+  background: #381c1a;
+  color: #ffa194;
+  border-color: #ff63543b;
+  font-weight: 740;
+}
+#progress .pgDay[aria-current] { border-color: var(--highlight); }
+#progress .pgDay[aria-pressed=true] {
+  background: var(--flame);
+  border-color: transparent;
+  color: #150704;
+  font-weight: 820;
+}
+#progress .pgDateHead {
+  border-top: 1px solid var(--edge);
+  padding-block: 15px 12px;
+}
+#progress :is(.pgDateHead strong,.wkRecordTitle strong) {
+  font: 700 21px/1.18 Barlow,Inter,sans-serif;
+  letter-spacing: 0;
+}
+#progress .pgEmpty {
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  background: var(--inkRaised);
+  padding: 25px 15px;
+  text-wrap: pretty;
+}
+#progress .pgEmpty p { color: var(--pgMute); margin: 5px 0 0; }
+#progress .pgWorkout { background: #161618; }
+#progress .pgEdit {
+  border-radius: 12px;
+  background: #ffffff09;
+}
+#progress .pgSets span { color: #eeece9; background: #ffffff0e; font-weight: 570; }
+#progress .pgLift img, #progress .pgChoice img, #progress .wkRecord img {
+  outline: 1px solid #ffffff12;
+  outline-offset: -1px;
+  border-radius: 10px;
+}
+#progress :is(input,#pgExercise) {
+  border-radius: 12px;
+  min-height: 48px;
+  background-color: var(--inkRaised);
+  font-size: 16px;
+}
+#progress .pgChoice { margin-top: 0; }
+#progress :is(.pgSwitch,.pgPeriod) button {
+  border-radius: 11px;
+  color: #cfced3;
+}
+#progress :is(.pgSwitch,.pgPeriod) [aria-pressed=true] {
+  background: #341d1c;
+  color: #ff9b8e;
+  border-color: #ff6c5caa;
+}
+#progress #pgCurve:not(:has(.pgEmpty)) {
+  background: linear-gradient(155deg,#202024,#141416 65%);
+  border-color: var(--edge);
+  border-radius: 16px;
+  padding-block: 14px;
+}
+#progress .trendRead time { color: #d2d1d5; }
+#progress .trendValue bdi:first-child {
+  font: 700 clamp(29px,9cqi,36px)/1.1 Barlow,Inter,sans-serif;
+  letter-spacing: 0;
+}
+#progress .trendGrid line { stroke: #ffffff21; stroke-dasharray: 4 4; }
+#progress .trendLine { stroke: #ff6151; stroke-width: 3; }
+#progress .trendDots circle { stroke: #ff897a; }
+#progress #pgStats:not(:empty),
+#progress .wkTotals {
+  background: var(--inkRaised);
+  border: 1px solid var(--edge);
+  border-radius: 14px;
+  padding-block: 12px;
+}
+#progress #pgStats div { padding: 0 4px; background: none; }
+#progress #pgStats div + div { border-inline-start: 1px solid var(--edge); }
+#progress #pgStats bdi, #progress .wkTotals bdi, #memberPanel .mbMetrics b,
+.wkModal .wkCounts bdi {
+  font: var(--stat);
+  font-size: clamp(23px,6.5vw,30px);
+  letter-spacing: 0;
+}
+#progress .wkTotals { margin-block: 13px; }
+#progress .wkTimeline {
+  background: linear-gradient(transparent,#0b0b0ddb 54%,#0b0b0d);
+  margin: 0;
+  padding: 8px 5px 12px;
+}
+#progress .wkDay b, #memberPanel .mbDays b { background: #2b2b31; }
+#progress .wkDay[data-complete] b, #memberPanel .mbDays .mbDone b {
+  background: var(--flame);
+  color: #150604;
+}
+#progress .wkDay:disabled { opacity: .69; }
+#progress .wkGain { color: #b9e3b8; }
+#progress .wkRecord { background: var(--inkRaised); border-color: var(--edge); }
+#progress .obmWeekEnergy {
+  border: 1px solid #ff75632b;
+  border-radius: 14px;
+  background: #221715;
+  padding-inline: 13px;
+}
+#progress .pgView {
+  border-color: var(--edge);
+  background: #202024;
+  border-radius: 12px;
+}
+#progress :is(.pgStart,#wkCreate,#wkLatest), #memberPanel .mbHot,
+.wkModal :is(#wkExport,#wkShare) {
+  background: var(--flame);
+  color: #100805;
+  font-weight: 760;
+  min-height: 50px;
+  border-radius: 12px;
+}
+#memberPanel .mbBanner button {
+  min-height: 44px;
+  padding-inline-end: 8px;
+}
+#memberPanel .mbInvite:has(+ [data-mb="build"]) .mbHot {
+  color: #ff9588;
+  background: #351c1a;
+  border-color: #ff756567;
+}
+#memberPanel .mbNext {
+  background: linear-gradient(110deg,#291816,#19191c 70%);
+  border-color: #fc756240;
+}
+#memberPanel .mbNext > svg {
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  border-radius: 50%;
+  color: #130504;
+  background: var(--flame);
+}
+#memberPanel .mbNext strong {
+  font-size: clamp(22px,5.8vw,27px);
+}
+#memberPanel .mbNext em, #memberPanel .mbMetrics span { color: #cdcbce; }
+#memberPanel .mbRow strong {
+  font: 700 20px/1.14 Barlow,Inter,sans-serif;
+}
+#memberPanel .mbRow b { color: #ff9489; }
+#memberPanel .mbDays .mbNow b { box-shadow: 0 0 0 2px var(--highlight); }
+#memberPanel .mbDays .mbNow.mbDone b { box-shadow: 0 0 0 2px var(--tile),0 0 0 3px #fff; }
+#memberPanel .mbBars svg { color: #898991; }
+#memberPanel .mbBars span:last-child svg { color: var(--flame); }
+#memberPanel .mbTrend { min-width: 0; }
+#memberPanel .mbGrid .mbBtn { background: #141416; }
+#memberPanel .mbGrid .mbBtn svg { color: #ff7063; }
+#memberPanel .mbFooter { border-top: 1px solid var(--edge); padding-top: 6px; }
+#memberPanel .mbInfo { border-inline-start-color: var(--highlight); }
+#memberPanel #mbForm input { border-color: #58585e; }
+#memberPanel #mbForm input:focus { border-color: var(--highlight); }
+@media (max-width:365px) {
+  #memberPanel .mbNext > svg { width: 28px; height: 28px; padding: 5px; }
+  #memberPanel .mbRow strong { font-size: 18px; }
+  #progress .wkTotals bdi { font-size: 21px; }
+}
+@media (hover:hover) {
+  #progress :is(.wkRecord,.pgMonth button,.trendRead button,.pgView,.pgEdit,.pgDay):hover:not(:disabled),
+  #memberPanel :is(.mbBtn,.mbMini,.mbNext,.mbTrend):hover,
+  .wkModal #wkClose:hover {
+    border-color: #ff7365a8;
+    filter: brightness(1.14);
+  }
+  #memberPanel .mbGrid .mbBtn:hover { background: #242428; }
+  #progress .pgTabs button:hover { color: white; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  :is(#memberPanel,#progress,.wkModal) button {
+    transition: filter .15s,background-color .15s,border-color .15s,color .15s;
+  }
+}
+:is(#memberPanel,#progress,.wkModal) button:active:not(:disabled) { filter: brightness(1.22); }
+
+/* Wider screens keep the selected session visible beside its calendar.
+   The mobile document order stays intact for touch and keyboard users. */
+@media (min-width:920px) {
+  #progress {
+    width: min(94vw,970px);
+    height: fit-content;
+    margin-block: 3dvh auto;
+    border-radius: 20px;
+  }
+  #progress .pgShell { min-height: 0; }
+  #progress .pgNote {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-align: start;
+    padding-top: 12px;
+    margin-top: 16px;
+    border-top: 1px solid var(--edge);
+  }
+  #progress #pgTransferLink {
+    margin: 0;
+    margin-inline-start: auto;
+    flex-shrink: 0;
+  }
+  #progress .pgTabs button { font-size: 15px; }
+  #progress .pgSticky { margin-bottom: 22px; }
+  #progress #pgMain:has(> .pgGrid) {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) minmax(0,1.08fr);
+    grid-template-rows: auto auto auto 1fr auto;
+    column-gap: 28px;
+    align-items: start;
+  }
+  #progress #pgMain > :is(.pgMonth,.pgCounts,.pgGrid,#pgOld) { grid-column: 1; }
+  #progress #pgSelected {
+    grid-column: 2;
+    grid-row: 1 / 5;
+  }
+  #progress #pgShareWeek { grid-column: 2; grid-row: 5; }
+  #progress .pgDateHead { padding-top: 9px; border-top: 0; }
+  #progress .pgGrid { padding-bottom: 0; }
+  #progress .pgDay { height: clamp(46px,6.6dvh,58px); }
+  #progress #pgMain:has(> #pgToCalendar) {
+    width: min(100%,540px);
+    margin: 34px auto;
+  }
+  #progress #pgMain:has(> .pgChoice) {
+    display: grid;
+    grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+    column-gap: 24px;
+    grid-template-rows: auto auto auto 1fr auto;
+    align-items: start;
+  }
+  #progress :is(.pgChoice,.pgSwitch,#pgStats,.pgCaption,#pgDayLink) { grid-column: 1; }
+  #progress #pgCurve { grid-column: 2; grid-row: 1 / 5; margin: 0 0 12px; }
+  #progress .pgPeriod { grid-column: 2; grid-row: 5; margin-top: 0; }
+  #progress .pgCaption { padding-top: 14px; }
+  #progress #pgCurve .trendScrub { height: 210px; }
+  #progress #pgCurve .pgEmpty { margin: 0; }
+  #progress .wkView {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    grid-template-rows: auto auto 1fr auto;
+    column-gap: 24px;
+    align-items: center;
+  }
+  #progress .wkView > * { grid-column: 1/-1; }
+  #progress .wkSwitch { justify-self: center; width: min(100%,485px); margin-bottom: 16px; }
+  #progress .wkHero {
+    grid-column: 1;
+    grid-row: 2 / 5;
+    align-self: stretch;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  #progress .wkView > .pgEmpty { padding-block: 13px; margin-top: 12px; }
+  #progress .wkView > :is(.wkTotals,.obmWeekEnergy,#wkCreate,.pgEmpty,.pgStart) { grid-column: 2; }
+  #progress .wkTotals { margin: 0; }
+  #progress .obmWeekEnergy { margin-block: 10px; }
+  #progress .wkView:has(#wkCreate):not(:has(.obmWeekEnergy)) .wkTotals {
+    grid-row: 2 / 4;
+    grid-template-columns: 1fr;
+    padding: 0 18px;
+    align-self: stretch;
+    margin-bottom: 12px;
+  }
+  #progress .wkView:has(#wkCreate):not(:has(.obmWeekEnergy)) .wkTotals > div {
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    padding-block: 8px;
+    border-inline-start: 0;
+  }
+  #progress .wkView:has(#wkCreate):not(:has(.obmWeekEnergy)) .wkTotals > div + div {
+    border-top: 1px solid var(--edge);
+  }
+  #progress .wkView:has(#wkCreate):not(:has(.obmWeekEnergy)) .wkTotals span {
+    font-size: 14px;
+  }
+  #progress #wkCreate { grid-row: 4; }
+  #progress .wkRecords { grid-template-columns: repeat(2,minmax(0,1fr));gap: 10px; }
+  #progress .wkRecordTitle { padding-top: 20px; border-top: 1px solid var(--edge); }
+  #progress .wkRecordTitle bdi { margin-inline-start: 0; }
+  #memberPanel:has(.mbBanner) { width: min(94vw,850px); }
+  #memberPanel .mbBody:has(.mbBanner) { grid-template-columns: minmax(0,1.18fr) minmax(0,1fr); }
+  #memberPanel .mbBody:has(.mbBanner) > * { grid-column: 1/-1; }
+  #memberPanel .mbBody:has(.mbBanner) > .mbWeek { grid-column: 1; }
+  #memberPanel .mbBody:has(.mbBanner) > .mbGrid { grid-column: 2; }
+  #memberPanel .mbBanner:before { background-size: auto 202%; background-position: right 29%; }
+  #memberPanel .mbBanner::after {
+    background: linear-gradient(90deg,#150d0d 25%,#1e0e0eeb 47%,transparent 87%),
+      linear-gradient(0deg,#100e10,transparent 44%);
+  }
+  #memberPanel .mbInvite {
+    align-items: center;
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
+  }
+  #memberPanel .mbGrid .mbBtn { justify-content: center; text-align: center; flex-direction: column; }
+  #memberPanel .mbGrid svg { width: 25px; height: 25px; }
+  #memberPanel .mbBars svg { width: 34px; height: 38px; }
+  #memberPanel .mbFooter { grid-template-columns: auto auto; justify-content: space-between; }
+}
+
+/* Member and workout history dialogs share the planner's typography. */
+@media screen {
+  body#top :is(#progress,#memberPanel,.wkModal) {
+    --ink:#0c0c0c;
+    --inkRaised:#181818;
+    --edge:#333;
+    --highlight:#ff826e;
+    --flame:#ff543c;
+    --stat:700 28px/1.15 var(--ui);
+    color:#fafafa;
+    font-variant-numeric:tabular-nums;
+    overscroll-behavior:contain;
+  }
+  body#top :is(#progress #pgTitle,#memberPanel #mbTitle,.wkModal #wkDialogTitle) {
+    text-transform:none;
+    font:var(--heading-5);
+    letter-spacing:-.035em;
+    overflow-wrap:anywhere;
+  }
+  body#top #memberPanel .mbBanner {
+    background:black;
+    border-bottom:1px solid #303030;
+    min-height:152px;
+    padding-block:20px;
+  }
+  body#top #memberPanel .mbBanner:before {
+    background:black url("/strike-small.webp") right 30% / auto 112% no-repeat;
+    width:46%;
+    inset-inline-start:auto;
+    inset-inline-end:0;
+  }
+  body#top #memberPanel .mbBanner:after {display:none}
+  body#top #memberPanel .mbBanner>div {max-width:54%;gap:8px;overflow-wrap:anywhere}
+  body#top #memberPanel .mbBanner bdi {letter-spacing:-.04em;font-size:clamp(24px,6.5vw,36px)}
+  body#top #memberPanel .mbInvite {gap:12px}
+  body#top #memberPanel .mbInvite strong {font:var(--button-sm)}
+  body#top #memberPanel .mbWeek {padding:16px;background:#171717}
+  body#top #memberPanel .mbWeek h3 {font:var(--heading-6)}
+  body#top #memberPanel .mbGrid .mbBtn {border-radius:12px;border-color:#303030;gap:12px;background:#181818}
+  body#top #memberPanel .mbGrid .mbBtn:hover {background:#242424}
+  body#top #memberPanel .mbBtn {font:var(--button-md);min-height:48px;overflow-wrap:anywhere}
+  body#top #memberPanel #mbForm input {font:var(--body-2);min-height:48px;background:#171717;border-radius:8px}
+  body#top #memberPanel #mbForm label {gap:8px;color:#ddd}
+  body#top :is(#memberPanel .mbMini,#progress #pgClose,#progress #pgTransfer) {background:#1f1f1f;border-color:#333}
+  body#top #progress .pgTabs {gap:4px;padding:4px;margin:8px 0 12px;background:#1b1b1b;border-radius:12px}
+  body#top #progress .pgTabs button {padding:8px 4px;border-radius:8px;line-height:1.3;overflow-wrap:anywhere;min-height:44px;color:#c6c6c6}
+  body#top #progress .pgTabs button[aria-pressed=true] {color:white;background:#393939}
+  body#top #progress .pgTabs button[aria-pressed=true]::after {content:none}
+  body#top #progress .pgDay {border-radius:8px;font-weight:600}
+  body#top #progress .pgDay[aria-pressed=true] {background:var(--flame);color:black;border-color:transparent}
+  body#top #progress .pgDay:disabled {color:#858585}
+  body#top #progress .pgEmpty {background:#181818;border:1px solid var(--edge);border-radius:12px;padding:16px}
+  body#top #progress .pgEmpty p {font:var(--body-5)}
+  body#top #progress .bcAnalysis {background:#181818;color:white;border-color:#333;margin-top:0}
+  @media(max-width:760px) {
+    body#top #memberPanel .mbBanner {min-height:124px;padding-block:16px}
+    body#top #memberPanel .mbBanner:before {background-position:center;background-size:contain}
+    body#top #memberPanel .mbWeek {padding:12px}
+    body#top #memberPanel .mbGrid .mbBtn {font:var(--button-sm);gap:8px}
+    body#top :is(#progress #pgTitle,#memberPanel #mbTitle,.wkModal #wkDialogTitle) {font:var(--heading-6)}
+  }
+  @media(max-width:360px){
+    body#top #memberPanel .mbBtn {font:var(--button-sm)}
+    body#top #progress .pgTabs button {font:var(--caption-3)}
+  }
+}

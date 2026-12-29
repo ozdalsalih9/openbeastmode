@@ -1,0 +1,442 @@
+{
+  "en": {
+    "paths": [
+      "3-day-bodyweight-workout-plan",
+      "3-day-glute-workout-gym",
+      "3-day-upper-body-dumbbell-workout"
+    ],
+    "bodyweight": [
+      "3-day full-body workout at home without equipment",
+      "An intermediate bodyweight plan with split squats, push-ups and core work. Follow three sessions a week for four weeks with videos and a free PDF.",
+      "Log Monday’s paused push-ups separately from Wednesday’s regular push-ups. Compare the same variation each week."
+    ],
+    "glutes": [
+      "3-day glute workout plan for the gym",
+      "A four-week gym routine with hip thrusts, Romanian deadlifts and reverse lunges. See the sets, reps and rest periods for each full-body session.",
+      "Note your bench height for Monday’s hip thrusts and repeat it on Wednesday. On Friday, record reverse lunges per leg."
+    ],
+    "upper": [
+      "3-day upper body dumbbell workout plan",
+      "Build a stronger chest, back, shoulders and arms with three weekly dumbbell workouts. Get exercise videos, sets, reps, rest times and a free four-week PDF.",
+      "Start with presses on Monday and rows on Wednesday. Keep a separate record for each variation. Each day includes one lower body exercise."
+    ]
+  },
+  "tr": {
+    "paths": [
+      "evde-3-gunluk-ekipmansiz-full-body-programi",
+      "salonda-3-gunluk-kalca-antrenman-programi",
+      "3-gunluk-dambilla-ust-vucut-antrenmani"
+    ],
+    "bodyweight": [
+      "Evde 3 günlük ekipmansız full body antrenman programı",
+      "Orta seviye için 4 haftalık vücut ağırlığı programı. Haftada üç gün split squat, şınav ve karın hareketleriyle çalış. Videoları izle, ücretsiz PDF indir.",
+      "Pazartesi duraklamalı şınavı, çarşamba standart şınavı ayrı kaydet. Her hafta aynı şınav türünün tekrarlarını karşılaştır."
+    ],
+    "glutes": [
+      "Salonda 3 günlük kalça odaklı antrenman programı",
+      "Hip thrust, Romanian deadlift ve geriye lunge ile 4 haftalık kalça odaklı salon programı. Günlük set, tekrar ve dinlenme sürelerini incele, PDF indir.",
+      "Pazartesi hip thrust için kullandığın sehpanın yüksekliğini not et. Çarşamba aynı yüksekliği kullan. Cuma geriye lunge tekrarlarını her bacak için ayrı kaydet."
+    ],
+    "upper": [
+      "3 günlük dambılla üst vücut antrenman programı",
+      "Dambılla göğüs, sırt, omuz ve kollarını haftada üç gün çalıştır. Videolar, setler, tekrarlar, dinlenme süreleri ve dört haftalık ücretsiz PDF burada.",
+      "Pazartesi presle, çarşamba kürek çekişiyle başla. Her hareket çeşidini ayrı kaydet. Her gün alt vücut için bir hareket var."
+    ]
+  },
+  "es": {
+    "paths": [
+      "rutina-cuerpo-completo-casa-3-dias-sin-material",
+      "rutina-gluteos-gimnasio-3-dias",
+      "rutina-tren-superior-mancuernas-3-dias"
+    ],
+    "bodyweight": [
+      "Rutina de cuerpo completo en casa sin material, 3 días",
+      "Plan intermedio de cuatro semanas con sentadillas en zancada, flexiones y abdominales. Tres sesiones por semana con vídeos y PDF gratuito.",
+      "Registra por separado las flexiones con pausa del lunes y las normales del miércoles. Compara la misma variante cada semana."
+    ],
+    "glutes": [
+      "Rutina de glúteos de 3 días en el gimnasio",
+      "Cuatro semanas con hip thrust, peso muerto rumano y zancadas hacia atrás. Consulta las series, repeticiones y descansos de cada sesión.",
+      "Anota la altura del banco del hip thrust del lunes y repítela el miércoles. El viernes registra las zancadas por pierna."
+    ],
+    "upper": [
+      "Plan de entrenamiento con mancuernas para la parte superior del cuerpo de 3 días",
+      "Desarrolle un pecho, espalda, hombros y brazos más fuertes con tres entrenamientos semanales con mancuernas. Obtenga videos de ejercicios, series, repeticiones, tiempos de descanso y un PDF gratuito de cuatro semanas.",
+      "Empieza con un press el lunes y con remo el miércoles. Registra cada variante por separado. Cada sesión incluye un ejercicio de piernas."
+    ]
+  },
+  "pt": {
+    "paths": [
+      "treino-corpo-inteiro-casa-3-dias-sem-equipamento",
+      "treino-gluteos-academia-3-dias",
+      "treino-superiores-halteres-3-dias"
+    ],
+    "bodyweight": [
+      "Treino de corpo inteiro em casa sem equipamento, 3 dias",
+      "Plano intermediário de quatro semanas com agachamento dividido, flexões e abdominais. Três treinos semanais com vídeos e PDF grátis.",
+      "Registre separadamente as flexões pausadas de segunda e as comuns de quarta. Compare a mesma variação a cada semana."
+    ],
+    "glutes": [
+      "Treino de glúteos na academia 3 vezes por semana",
+      "Quatro semanas com elevação pélvica, levantamento terra romeno e afundo reverso. Confira séries, repetições e descanso de cada dia.",
+      "Anote a altura do banco na elevação pélvica de segunda e repita na quarta. Na sexta, registre o afundo por perna."
+    ],
+    "upper": [
+      "Plano de treino de 3 dias com halteres para a parte superior do corpo",
+      "Construa um peito, costas, ombros e braços mais fortes com três treinos semanais com halteres. Obtenha vídeos de exercícios, séries, repetições, tempos de descanso e um PDF gratuito de quatro semanas.",
+      "Comece com supino na segunda e remada na quarta. Registre cada variação separadamente. Cada treino inclui um exercício para os membros inferiores."
+    ]
+  },
+  "fr": {
+    "paths": [
+      "programme-full-body-maison-3-jours-sans-materiel",
+      "programme-fessiers-salle-3-jours",
+      "programme-haut-du-corps-halteres-3-jours"
+    ],
+    "bodyweight": [
+      "Programme full body maison sans matériel sur 3 jours",
+      "Quatre semaines de niveau intermédiaire avec fentes statiques, pompes et abdos. Trois séances par semaine avec vidéos et PDF gratuit.",
+      "Note séparément les pompes avec pause du lundi et les pompes classiques du mercredi. Compare la même variante chaque semaine."
+    ],
+    "glutes": [
+      "Programme fessiers en salle sur 3 jours",
+      "Quatre semaines avec hip thrust, soulevé de terre roumain et fentes arrière. Consulte les séries, répétitions et temps de repos de chaque séance.",
+      "Note la hauteur du banc pour le hip thrust du lundi et garde-la mercredi. Vendredi, compte les fentes par jambe."
+    ],
+    "upper": [
+      "Plan d'entraînement avec haltères du haut du corps sur 3 jours",
+      "Renforcez votre poitrine, votre dos, vos épaules et vos bras avec trois entraînements hebdomadaires avec haltères. Obtenez des vidéos d'exercices, des séries, des répétitions, des temps de repos et un PDF gratuit de quatre semaines.",
+      "Commencez par un développé le lundi et un tirage le mercredi. Notez chaque variante séparément. Chaque séance comprend un exercice pour le bas du corps."
+    ]
+  },
+  "de": {
+    "paths": [
+      "ganzkoerpertraining-zuhause-ohne-geraete-3-tage",
+      "po-training-fitnessstudio-3-tage",
+      "oberkoerper-training-kurzhanteln-3-tage"
+    ],
+    "bodyweight": [
+      "Ganzkörpertraining zu Hause ohne Geräte an 3 Tagen",
+      "Vier Wochen für Fortgeschrittene mit Split Squats, Liegestützen und Rumpfübungen. Drei Einheiten pro Woche mit Videos und kostenlosem PDF.",
+      "Notiere die Liegestütze mit Pause am Montag getrennt von den normalen am Mittwoch. Vergleiche wöchentlich dieselbe Variante."
+    ],
+    "glutes": [
+      "3-Tage-Trainingsplan für den Po im Fitnessstudio",
+      "Vier Wochen mit Hip Thrusts, rumänischem Kreuzheben und Ausfallschritten rückwärts. Alle Sätze, Wiederholungen und Pausen pro Einheit.",
+      "Notiere montags die Bankhöhe für Hip Thrusts und verwende mittwochs dieselbe Höhe. Zähle freitags die Ausfallschritte pro Bein."
+    ],
+    "upper": [
+      "3-tägiger Hantel-Trainingsplan für den Oberkörper",
+      "Bauen Sie mit drei wöchentlichen Hanteltrainingseinheiten eine stärkere Brust, Rücken, Schultern und Arme auf. Erhalten Sie Übungsvideos, Sätze, Wiederholungen, Ruhezeiten und ein kostenloses Vier-Wochen-PDF.",
+      "Starte montags mit Drücken und mittwochs mit Rudern. Notiere jede Variante separat. Jede Einheit enthält eine Übung für den Unterkörper."
+    ]
+  },
+  "it": {
+    "paths": [
+      "scheda-corpo-libero-casa-3-giorni",
+      "scheda-glutei-palestra-3-giorni",
+      "scheda-parte-superiore-manubri-3-giorni"
+    ],
+    "bodyweight": [
+      "Scheda full body a casa a corpo libero su 3 giorni",
+      "Quattro settimane di livello intermedio con split squat, piegamenti e addominali. Tre sedute a settimana con video e PDF gratuito.",
+      "Registra separatamente i piegamenti con pausa del lunedì e quelli normali del mercoledì. Confronta la stessa variante ogni settimana."
+    ],
+    "glutes": [
+      "Scheda glutei in palestra su 3 giorni",
+      "Quattro settimane di hip thrust, stacchi rumeni e affondi indietro. Scopri serie, ripetizioni e recupero di ogni seduta.",
+      "Annota l’altezza della panca per gli hip thrust del lunedì e ripetila mercoledì. Venerdì conta gli affondi per gamba."
+    ],
+    "upper": [
+      "Piano di allenamento con manubri per la parte superiore del corpo di 3 giorni",
+      "Costruisci petto, schiena, spalle e braccia più forti con tre allenamenti settimanali con manubri. Ottieni video di esercizi, serie, ripetizioni, tempi di riposo e un PDF gratuito di quattro settimane.",
+      "Inizia con le distensioni il lunedì e il rematore il mercoledì. Registra ogni variante separatamente. Ogni seduta include un esercizio per le gambe."
+    ]
+  },
+  "nl": {
+    "paths": [
+      "thuis-full-body-zonder-apparaten-3-dagen",
+      "billen-trainen-sportschool-3-dagen",
+      "bovenlichaam-dumbbells-3-dagen"
+    ],
+    "bodyweight": [
+      "3 dagen full-body trainen thuis zonder apparaten",
+      "Vier weken voor gevorderden met split squats, push-ups en rompoefeningen. Drie trainingen per week met video’s en gratis pdf.",
+      "Houd de push-ups met pauze op maandag apart van de gewone op woensdag. Vergelijk elke week dezelfde variant."
+    ],
+    "glutes": [
+      "3-daags schema voor billen trainen in de sportschool",
+      "Vier weken met hip thrusts, Roemeense deadlifts en achterwaartse lunges. Bekijk sets, herhalingen en rust per training.",
+      "Noteer maandag de bankhoogte voor hip thrusts en gebruik woensdag dezelfde hoogte. Tel vrijdag de lunges per been."
+    ],
+    "upper": [
+      "3-daags trainingsplan voor het bovenlichaam met dumbbells",
+      "Bouw een sterkere borst, rug, schouders en armen met drie wekelijkse haltertrainingen. Ontvang trainingsvideo's, sets, herhalingen, rusttijden en een gratis pdf van vier weken.",
+      "Begin maandag met een drukbeweging en woensdag met roeien. Houd elke variant apart bij. Elke training bevat één oefening voor het onderlichaam."
+    ]
+  },
+  "pl": {
+    "paths": [
+      "trening-fbw-w-domu-bez-sprzetu-3-dni",
+      "trening-posladkow-silownia-3-dni",
+      "trening-gory-ciala-hantle-3-dni"
+    ],
+    "bodyweight": [
+      "Trening FBW w domu bez sprzętu na 3 dni",
+      "Cztery tygodnie dla średnio zaawansowanych. Przysiady wykroczne, pompki i ćwiczenia brzucha trzy razy w tygodniu. Filmy i bezpłatny PDF.",
+      "Osobno zapisuj pompki z pauzą w poniedziałek i klasyczne w środę. Co tydzień porównuj ten sam wariant."
+    ],
+    "glutes": [
+      "Trening pośladków na siłowni na 3 dni",
+      "Cztery tygodnie z hip thrustem, rumuńskim martwym ciągiem i zakrokami. Sprawdź serie, powtórzenia i przerwy na każdy dzień.",
+      "Zapisz wysokość ławki do hip thrustu w poniedziałek i powtórz ją w środę. W piątek licz zakroki na każdą nogę."
+    ],
+    "upper": [
+      "3-dniowy plan ćwiczeń z hantlami górnej części ciała",
+      "Zbuduj silniejszą klatkę piersiową, plecy, ramiona i ramiona dzięki trzem cotygodniowym treningom z hantlami. Uzyskaj filmy z ćwiczeniami, serie, powtórzenia, czasy odpoczynku i bezpłatny czterotygodniowy plik PDF.",
+      "W poniedziałek zacznij od wyciskania, a w środę od wiosłowania. Zapisuj każdy wariant osobno. Każdy trening zawiera jedno ćwiczenie na nogi."
+    ]
+  },
+  "ro": {
+    "paths": [
+      "antrenament-acasa-fara-echipament-3-zile",
+      "antrenament-fesieri-sala-3-zile",
+      "antrenament-trunchi-gantere-3-zile"
+    ],
+    "bodyweight": [
+      "Antrenament full body acasă fără echipament, 3 zile",
+      "Patru săptămâni pentru nivel intermediar cu fandări statice, flotări și abdomen. Trei ședințe pe săptămână cu videoclipuri și PDF gratuit.",
+      "Notează separat flotările cu pauză de luni și flotările clasice de miercuri. Compară aceeași variantă săptămânal."
+    ],
+    "glutes": [
+      "Program de 3 zile pentru fesieri la sală",
+      "Patru săptămâni cu hip thrust, îndreptări românești și fandări înapoi. Vezi seriile, repetările și pauzele fiecărei ședințe.",
+      "Notează luni înălțimea băncii pentru hip thrust și folosește-o miercuri. Vineri numără fandările pe fiecare picior."
+    ],
+    "upper": [
+      "Plan de antrenament de 3 zile cu gantere pentru partea superioară a corpului",
+      "Construiește un piept, spate, umerii și brațe mai puternice cu trei antrenamente săptămânale cu gantere. Obțineți videoclipuri cu exerciții, seturi, repetări, timpi de odihnă și un PDF gratuit de patru săptămâni.",
+      "Începe luni cu împins și miercuri cu ramat. Notează separat fiecare variantă. Fiecare ședință include un exercițiu pentru picioare."
+    ]
+  },
+  "ru": {
+    "paths": [
+      "trenirovka-doma-bez-inventarya-3-dnya",
+      "trenirovka-yagodits-v-zale-3-dnya",
+      "3-day-upper-body-dumbbell-workout"
+    ],
+    "bodyweight": [
+      "Тренировки на всё тело дома без инвентаря на 3 дня",
+      "Четыре недели для среднего уровня. Сплит-приседания, отжимания и упражнения на пресс трижды в неделю. Видео и бесплатный PDF.",
+      "Записывайте отжимания с паузой в понедельник отдельно от обычных в среду. Сравнивайте одинаковые варианты каждую неделю."
+    ],
+    "glutes": [
+      "Программа тренировок на ягодицы в зале на 3 дня",
+      "Четыре недели с ягодичным мостом на скамье, румынской тягой и выпадами назад. Подходы, повторения и отдых на каждый день.",
+      "Запишите высоту скамьи для подъёма таза в понедельник и используйте её в среду. В пятницу считайте выпады на каждую ногу."
+    ],
+    "upper": [
+      "Трехдневный план тренировки с гантелями для верхней части тела",
+      "Укрепите грудь, спину, плечи и руки с помощью трех тренировок с гантелями в неделю. Получите видео с упражнениями, подходами, повторениями, временем отдыха и бесплатный четырехнедельный PDF-файл.",
+      "Начните в понедельник с жима, а в среду с тяги. Записывайте результаты каждого варианта отдельно. В каждой тренировке есть одно упражнение на ноги."
+    ]
+  },
+  "uk": {
+    "paths": [
+      "trenuvannia-vdoma-bez-obladnannia-3-dni",
+      "trenuvannia-sidnyts-zal-3-dni",
+      "3-day-upper-body-dumbbell-workout"
+    ],
+    "bodyweight": [
+      "Тренування на все тіло вдома без обладнання на 3 дні",
+      "Чотири тижні для середнього рівня. Спліт-присідання, віджимання та вправи на прес тричі на тиждень. Відео й безкоштовний PDF.",
+      "Записуйте віджимання з паузою в понеділок окремо від звичайних у середу. Щотижня порівнюйте однакові варіанти."
+    ],
+    "glutes": [
+      "План тренувань сідниць у залі на 3 дні",
+      "Чотири тижні з підйомами таза на лаві, румунською тягою та випадами назад. Підходи, повторення й відпочинок для кожного заняття.",
+      "Запишіть висоту лави для підйому таза в понеділок і використайте її в середу. У п’ятницю рахуйте випади на кожну ногу."
+    ],
+    "upper": [
+      "3-денний план тренувань з гантелями для верхньої частини тіла",
+      "Побудуйте сильніші груди, спину, плечі та руки за допомогою трьох щотижневих тренувань з гантелями. Отримайте відео вправ, підходи, повторення, час відпочинку та безкоштовний чотиритижневий PDF-файл.",
+      "У понеділок почніть із жиму, а в середу з тяги. Записуйте кожен варіант окремо. На кожному тренуванні є одна вправа для ніг."
+    ]
+  },
+  "ar": {
+    "paths": [
+      "tamareen-manzil-3-ayam",
+      "tamareen-moakhera-gym-3-ayam",
+      "3-day-upper-body-dumbbell-workout"
+    ],
+    "bodyweight": [
+      "جدول تمارين لكامل الجسم في المنزل بدون معدات 3 أيام",
+      "خطة متوسطة لأربعة أسابيع تشمل القرفصاء المنقسمة والضغط وتمارين البطن. ثلاث حصص أسبوعيًا مع فيديو وملف PDF مجاني.",
+      "سجّل الضغط مع التوقف يوم الاثنين منفصلًا عن الضغط العادي يوم الأربعاء وقارن النوع نفسه كل أسبوع."
+    ],
+    "glutes": [
+      "جدول تمارين المؤخرة في الجيم 3 أيام",
+      "أربعة أسابيع من دفع الورك والرفعة الرومانية والاندفاع الخلفي. تعرّف على المجموعات والتكرارات والراحة لكل حصة.",
+      "دوّن ارتفاع المقعد لدفع الورك يوم الاثنين واستخدم الارتفاع نفسه الأربعاء. احسب اندفاعات الجمعة لكل ساق."
+    ],
+    "upper": [
+      "خطة تجريب الدمبل للجزء العلوي من الجسم لمدة 3 أيام",
+      "قم ببناء صدر وظهر وكتفين وذراعين أقوى من خلال ثلاثة تمارين دمبل أسبوعية. احصل على مقاطع فيديو للتمارين والمجموعات والتكرارات وأوقات الراحة وملف PDF مجاني لمدة أربعة أسابيع.",
+      "ابدأ بتمرين الضغط يوم الاثنين والتجديف يوم الأربعاء. سجّل كل نوع على حدة. تتضمن كل حصة تمرينًا واحدًا للجزء السفلي من الجسم."
+    ]
+  },
+  "fa": {
+    "paths": [
+      "tamrin-khane-3-rooz",
+      "tamrin-basan-bashgah-3-rooz",
+      "3-day-upper-body-dumbbell-workout"
+    ],
+    "bodyweight": [
+      "برنامه سه روزه تمرین کل بدن در خانه بدون تجهیزات",
+      "چهار هفته برای سطح متوسط با اسکوات تک‌پا در حالت گام، شنا و حرکات شکم. سه جلسه در هفته با ویدیو و PDF رایگان.",
+      "شنای مکث‌دار دوشنبه و شنای معمولی چهارشنبه را جدا ثبت کنید. هر هفته یک نوع یکسان را مقایسه کنید."
+    ],
+    "glutes": [
+      "برنامه سه روزه تمرین باسن در باشگاه",
+      "چهار هفته با هیپ تراست، ددلیفت رومانیایی و لانج معکوس. تعداد ست، تکرار و استراحت هر جلسه را ببینید.",
+      "ارتفاع نیمکت هیپ تراست دوشنبه را یادداشت و چهارشنبه همان ارتفاع را استفاده کنید. جمعه لانج را برای هر پا بشمارید."
+    ],
+    "upper": [
+      "برنامه تمرینی 3 روزه با دمبل بالاتنه",
+      "با سه تمرین هفتگی دمبل، سینه، پشت، شانه ها و بازوهای قوی تری بسازید. فیلم‌های تمرین، ست‌ها، تکرارها، زمان‌های استراحت و یک PDF چهار هفته‌ای رایگان دریافت کنید.",
+      "دوشنبه با پرس و چهارشنبه با زیربغل قایقی شروع کنید. هر نوع حرکت را جداگانه ثبت کنید. هر جلسه شامل یک حرکت پایین‌تنه است."
+    ]
+  },
+  "hi": {
+    "paths": [
+      "ghar-par-full-body-workout-3-din",
+      "gym-glutes-workout-3-din",
+      "3-day-upper-body-dumbbell-workout"
+    ],
+    "bodyweight": [
+      "घर पर बिना उपकरण 3 दिन का फुल बॉडी वर्कआउट",
+      "मध्यम स्तर के लिए चार हफ़्ते का प्लान। स्प्लिट स्क्वाट, पुश-अप और कोर एक्सरसाइज़ हफ़्ते में तीन दिन। वीडियो और मुफ़्त PDF।",
+      "सोमवार के पॉज़ पुश-अप और बुधवार के सामान्य पुश-अप अलग दर्ज करें। हर हफ़्ते एक ही प्रकार की तुलना करें।"
+    ],
+    "glutes": [
+      "जिम में 3 दिन का ग्लूट्स वर्कआउट प्लान",
+      "चार हफ़्तों का प्लान जिसमें हिप थ्रस्ट, रोमानियन डेडलिफ्ट और रिवर्स लंज हैं। हर दिन के सेट, रेप और ब्रेक देखें।",
+      "सोमवार के हिप थ्रस्ट में बेंच की ऊँचाई नोट करें और बुधवार को वही रखें। शुक्रवार को हर पैर के लंज अलग गिनें।"
+    ],
+    "upper": [
+      "3 दिवसीय ऊपरी शरीर डम्बल कसरत योजना",
+      "तीन साप्ताहिक डम्बल वर्कआउट के साथ मजबूत छाती, पीठ, कंधे और भुजाओं का निर्माण करें। व्यायाम वीडियो, सेट, प्रतिनिधि, आराम का समय और चार सप्ताह की निःशुल्क पीडीएफ प्राप्त करें।",
+      "सोमवार को प्रेस और बुधवार को डंबल रो से शुरू करें। हर प्रकार का रिकॉर्ड अलग रखें। हर सत्र में निचले शरीर के लिए एक व्यायाम है।"
+    ]
+  },
+  "id": {
+    "paths": [
+      "latihan-seluruh-tubuh-rumah-3-hari",
+      "latihan-bokong-gym-3-hari",
+      "latihan-tubuh-atas-dumbbell-3-hari"
+    ],
+    "bodyweight": [
+      "Latihan seluruh tubuh di rumah tanpa alat 3 hari",
+      "Empat minggu tingkat menengah dengan split squat, push-up dan latihan inti. Tiga sesi per minggu dengan video dan PDF gratis.",
+      "Catat push-up dengan jeda hari Senin terpisah dari push-up biasa hari Rabu. Bandingkan jenis yang sama tiap minggu."
+    ],
+    "glutes": [
+      "Program latihan bokong di gym 3 hari",
+      "Empat minggu hip thrust, Romanian deadlift dan reverse lunge. Lihat set, repetisi dan waktu istirahat per sesi.",
+      "Catat tinggi bangku hip thrust hari Senin dan gunakan tinggi yang sama hari Rabu. Hari Jumat hitung lunge per kaki."
+    ],
+    "upper": [
+      "Rencana latihan dumbbell tubuh bagian atas selama 3 hari",
+      "Bangun dada, punggung, bahu, dan lengan yang lebih kuat dengan tiga latihan dumbbell mingguan. Dapatkan video latihan, set, repetisi, waktu istirahat, dan PDF empat minggu gratis.",
+      "Mulai dengan dumbbell press pada Senin dan dumbbell row pada Rabu. Catat setiap variasi secara terpisah. Setiap sesi mencakup satu latihan tubuh bagian bawah."
+    ]
+  },
+  "vi": {
+    "paths": [
+      "tap-toan-than-tai-nha-3-buoi",
+      "tap-mong-phong-gym-3-buoi",
+      "lich-tap-than-tren-ta-don-3-buoi"
+    ],
+    "bodyweight": [
+      "Lịch tập toàn thân tại nhà 3 buổi không dụng cụ",
+      "Bốn tuần trình độ trung cấp với squat chân trước chân sau, chống đẩy và bài tập bụng. Ba buổi mỗi tuần kèm video và PDF miễn phí.",
+      "Ghi riêng chống đẩy có dừng vào thứ Hai và chống đẩy thường vào thứ Tư. So sánh cùng một kiểu mỗi tuần."
+    ],
+    "glutes": [
+      "Lịch tập mông tại phòng gym 3 buổi mỗi tuần",
+      "Bốn tuần với hip thrust, Romanian deadlift và lunge lùi. Xem số hiệp, số lần và thời gian nghỉ từng buổi.",
+      "Ghi lại chiều cao ghế hip thrust thứ Hai và dùng cùng độ cao vào thứ Tư. Thứ Sáu đếm lunge từng chân."
+    ],
+    "upper": [
+      "Kế hoạch tập luyện tạ trên cơ thể trong 3 ngày",
+      "Xây dựng cơ ngực, lưng, vai và cánh tay khỏe hơn với ba bài tập tạ hàng tuần. Nhận video bài tập, hiệp, số lần lặp, thời gian nghỉ và bản PDF miễn phí trong bốn tuần.",
+      "Bắt đầu bằng đẩy tạ vào thứ Hai và kéo tạ vào thứ Tư. Ghi riêng từng biến thể. Mỗi buổi có một bài tập thân dưới."
+    ]
+  },
+  "zh": {
+    "paths": [
+      "home-bodyweight-3-days",
+      "gym-glutes-3-days",
+      "3-day-upper-body-dumbbell-workout"
+    ],
+    "bodyweight": [
+      "每周3天居家无器械全身训练计划",
+      "四周中级自重训练，包括分腿蹲、俯卧撑和核心动作。每周练三次，附动作视频和免费PDF。",
+      "周一的停顿俯卧撑和周三的普通俯卧撑分开记录，每周对比同一动作的次数。"
+    ],
+    "glutes": [
+      "每周3天健身房臀部训练计划",
+      "四周训练包含臀推、罗马尼亚硬拉和后撤弓步，查看每天的组数、次数和休息时间。",
+      "记下周一臀推的凳子高度，周三保持相同高度。周五分别记录每条腿的弓步次数。"
+    ],
+    "upper": [
+      "3天上半身哑铃锻炼计划",
+      "每周进行三次哑铃锻炼，打造更强壮的胸部、背部、肩膀和手臂。获取锻炼视频、组数、次数、休息时间和免费的 4 周 PDF。",
+      "周一先做推举，周三先做划船。每种动作变式单独记录。每次训练包含一个下肢动作。"
+    ]
+  },
+  "ja": {
+    "paths": [
+      "home-bodyweight-3-days",
+      "gym-glutes-3-days",
+      "3-day-upper-body-dumbbell-workout"
+    ],
+    "bodyweight": [
+      "週3日の自宅全身トレーニング 器具なし",
+      "中級者向けの4週間プラン。スプリットスクワット、腕立て伏せ、体幹種目を週3日。動画と無料PDF付き。",
+      "月曜の一時停止する腕立て伏せと水曜の通常の腕立て伏せは別々に記録し、毎週同じ種類で比較します。"
+    ],
+    "glutes": [
+      "週3日ジムで行うお尻の筋トレメニュー",
+      "ヒップスラスト、ルーマニアンデッドリフト、リバースランジを含む4週間のプラン。各日のセット数、回数、休憩を確認できます。",
+      "月曜のヒップスラストでベンチの高さを記録し、水曜も同じ高さにします。金曜のランジは脚ごとに数えます。"
+    ],
+    "upper": [
+      "3日間の上半身ダンベルトレーニングプラン",
+      "毎週 3 回のダンベル トレーニングで、より強い胸、背中、肩、腕を鍛えましょう。エクササイズのビデオ、セット、回数、休憩時間、および 4 週間分の無料 PDF を入手してください。",
+      "月曜日はプレス、 水曜日はローイングから始めます。種目ごとに記録しましょう。毎回、下半身の種目を1つ取り入れています。"
+    ]
+  },
+  "ko": {
+    "paths": [
+      "home-bodyweight-3-days",
+      "gym-glutes-3-days",
+      "3-day-upper-body-dumbbell-workout"
+    ],
+    "bodyweight": [
+      "주 3일 기구 없는 전신 홈트 루틴",
+      "중급자용 4주 맨몸 운동으로 스플릿 스쿼트, 푸시업과 코어 운동을 주 3회 진행합니다. 동영상과 무료 PDF를 제공합니다.",
+      "월요일 정지 푸시업과 수요일 일반 푸시업을 따로 기록하고 매주 같은 유형끼리 비교하세요."
+    ],
+    "glutes": [
+      "주 3일 헬스장 엉덩이 운동 루틴",
+      "힙 스러스트, 루마니안 데드리프트, 리버스 런지를 포함한 4주 계획입니다. 각 운동의 세트와 횟수, 휴식 시간을 확인하세요.",
+      "월요일 힙 스러스트 벤치 높이를 기록하고 수요일에도 같은 높이를 사용하세요. 금요일 런지는 다리별로 기록하세요."
+    ],
+    "upper": [
+      "3일 상체 덤벨 운동 플랜",
+      "매주 3회 덤벨 운동을 통해 가슴, 등, 어깨, 팔을 강화하세요. 운동 비디오, 세트, ​​반복 횟수, 휴식 시간 및 무료 4주 PDF를 받아보세요.",
+      "월요일은 프레스, 수요일은 로우로 시작하세요. 동작별로 따로 기록하세요. 매회 하체 운동 한 가지가 포함됩니다."
+    ]
+  }
+}

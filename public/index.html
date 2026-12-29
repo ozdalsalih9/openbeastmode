@@ -14,20 +14,72 @@
     <meta property="og:image" content="https://openbeastmode.com/pride.webp" />
     <link
       rel="preload"
-      href="/barlow.woff2"
+      href="/manrope-latin-wght-normal.woff2"
       as="font"
       type="font/woff2"
       crossorigin
     />
     <link rel="preload" href="/claw.webp" as="image" />
-    <link rel="stylesheet" href="/style.css?v=6" />
-    <script defer src="/i18n.js?v=6"></script>
-    <script defer src="/plan.js?v=6"></script>
-    <script defer src="/export.js?v=6"></script>
-    <script defer src="/app.js?v=6"></script>
+    <link rel="stylesheet" href="/style.css?v=10" />
+    <link rel="stylesheet" href="/cardio.css?v=1" />
+    <link rel="stylesheet" href="/coach.css?v=1" />
+    <script defer src="/i18n.js?v=9"></script>
+    <script defer src="/shell.js?v=18"></script>
+    <script defer src="/plan.js?v=25"></script>
+    <link rel="stylesheet" href="/energy.css?v=16" />
+    <script defer src="/energy.js?v=16"></script>
+    <script defer src="/export.js?v=9"></script>
+    <link rel="stylesheet" href="/anatomy.css?v=11" />
+    <link rel="stylesheet" href="/live.css?v=11" />
+    <script defer src="/anatomy.js?v=12"></script>
+    <script defer src="/collection.js?v=3"></script>
+    <script defer src="/favorites.js?v=2"></script>
+    <script defer src="/library.js?v=26"></script>
+    <script defer src="/session.js?v=12"></script>
+    <link rel="stylesheet" href="/trend.css?v=12" />
+    <link rel="stylesheet" href="/progress.css?v=12" />
+    <link rel="stylesheet" href="/overview.css?v=14" />
+    <link rel="stylesheet" href="/guide.css?v=15" />
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/obm-192.png">
+    <script defer src="/rest-sound.js?v=19"></script>
+    <script defer src="/solo.js?v=2"></script>
+    <script defer src="/wake.js?v=1"></script>
+    <script defer src="/live.js?v=31"></script>
+    <script defer src="/progress-data.js?v=16"></script>
+    <script defer src="/trend.js?v=12"></script>
+    <link rel="stylesheet" href="/members.css?v=25" />
+    <script defer src="/member-sync.js?v=19"></script>
+    <script defer src="/app.js?v=29"></script>
+    <script defer src="/weekly.js?v=17"></script>
+    <script defer src="/backup.js?v=25"></script>
+    <script defer src="/story.js?v=13"></script>
+    <script defer src="/overview.js?v=27"></script>
+    <script defer src="/recommend.js?v=25"></script>
+    <script defer src="/beast-engine.js?v=2"></script>
+    <script defer src="/badges.js?v=2"></script>
+    <script defer src="/beast.js?v=6"></script>
+    <script defer src="/members.js?v=30"></script>
+    <script defer src="/social.js?v=3"></script>
+    <script defer src="/progress.js?v=19"></script>
+    <link rel="stylesheet" href="/arena.css?v=18">
+    <link rel="stylesheet" href="/planner-polish.css?v=18">
+    <link rel="stylesheet" href="/tracking-polish.css?v=18">
+    <link rel="stylesheet" href="/library-polish.css?v=18">
+    <link rel="stylesheet" href="/favorites.css?v=1">
+    <script defer src="/arena.js?v=20"></script>
+    <link rel="stylesheet" href="/alerts.css?v=20">
+    <link rel="stylesheet" href="/solo.css?v=2">
+    <script defer src="/reminder-plan.js?v=25"></script>
+    <script defer src="/alerts.js?v=26"></script>
+    <link rel="stylesheet" href="/wake.css?v=1">
+    <link rel="stylesheet" href="/quick.css?v=2">
+    <script defer src="/quick.js?v=3"></script>
+    <link rel="stylesheet" href="/beast.css?v=3">
+    <link rel="stylesheet" href="/studio.css?v=1">
   </head>
   <body id="top">
-    <div class="opening" role="status">
+    <div class="opening" role="status" data-nosnippet>
       <span class="mark" aria-hidden="true"></span>
       <span>Open Beast Mode</span>
     </div>
@@ -38,11 +90,15 @@
         >
         <nav id="links">
           <a href="#training">Training plans</a>
+          <a href="#library">Movements</a>
+          <a href="#progress" aria-haspopup="dialog" id="progressNav">Progress</a>
           <a href="#how">How it works</a>
           <a href="#faq">FAQ</a>
+          <a class="navIG" href="https://www.instagram.com/unlocktheb3ast/" target="_blank" rel="noopener noreferrer"><img width="19" height="19" src="/instagram.svg" alt="Instagram"><span>@unlocktheb3ast</span></a>
         </nav>
         <span
           id="visits"
+          data-nosnippet
           title="Estimated visitors since 13 Dec 2026, counted once per browser"
           hidden
         >
@@ -62,16 +118,6 @@
           </svg>
           <b></b><span>Visitors</span></span
         >
-        <a
-          class="ig"
-          href="https://www.instagram.com/unlocktheb3ast/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <img src="/instagram.svg" alt="Instagram" /><span
-            >@unlocktheb3ast</span
-          ><img src="/arrow-up-right.svg" alt="" />
-        </a>
         <button
           id="language"
           aria-haspopup="dialog"
@@ -105,6 +151,10 @@
             <path d="m1 4 5 5 5-5" />
           </svg>
         </button>
+        <a href="#notifications" id="bell" title="Notifications" aria-label="Notifications" aria-haspopup="dialog"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 6-3 8h18c0-2-3-1-3-8M10 20q2 3 4 0M12 2v1"/></svg></a>
+        <a href="#dashboard" id="dashboard" aria-label="Dashboard" title="Dashboard" aria-haspopup="dialog">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg><span id="memberEntry">Sign in</span>
+        </a>
         <button
           class="menu"
           aria-label="Toggle navigation"
@@ -116,58 +166,46 @@
       </div>
     </header>
     <main>
-      <section class="hero">
-        <img
-          class="art"
-          src="/pride.webp"
-          alt="Two lifters beneath a roaring lion, drawn in black ink and scarlet"
-          srcset="/pride-small.webp 800w, /pride.webp 1536w"
-          sizes="(max-width: 730px) 100vw, 72vw"
-          width="1536"
-          height="1024"
-          fetchpriority="high"
-        />
-        <div class="wrap intro">
-          <div class="wordmark">
-            <span>Unlock your</span
-            ><img
-              width="1120"
-              height="1024"
-              srcset="/title-small.webp 640w, /title.webp 1120w"
-              sizes="(max-width: 730px) 77vw, 38vw"
-              src="/title.webp"
-              alt="Beast mode"
-              fetchpriority="high"
-            />
-          </div>
+      <section class="front wrap">
+        <img class="portrait" src="/training-day.webp" alt="" width="1400" height="933" fetchpriority="high">
+        <div class="intro">
           <h1></h1>
-          <a class="cta" href="#training"
-            >Build my plan <img src="/arrow-right.svg" alt=""
-          /></a>
+          <p class="promise"></p>
+          <div class="heroActions">
+            <button id="resume" type="button" class="cta" hidden></button>
+            <a class="cta createPlan" href="#training"><span>Build my plan</span><img src="/arrow-right.svg" width="23" height="23" alt=""></a>
+          </div>
+          <div class="shortcuts"><a class="explore" href="#library">View exercises</a><a class="bcJump" href="#challenges">Beast Challenges</a></div>
           <a id="preferred" hidden></a>
-          <button id="resume" class="text-link" hidden></button>
-          <div class="note">Free to use <i></i> No sign-up</div>
+          <div class="spotlight" hidden>
+            <button type="button" class="spotOpen" aria-haspopup="dialog">
+              <span class="spotPoster"><img width="112" height="70" alt=""><i aria-hidden="true"></i></span>
+              <span class="spotTitle"><small>Exercise and technique</small><strong aria-live="polite"></strong></span>
+            </button>
+            <div class="spotControls"><button type="button" aria-label="Back"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" aria-label="Next"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+          </div>
         </div>
       </section>
       <section class="paper" id="training">
         <div class="wrap">
-          <h2>Where do you <em>train?</em></h2>
+          <div class="trainHeading"><h2>Where do you <em>train?</em></h2>
           <p class="startHint">
             Start fresh or bring your current routine. Choose your training
             space first.
           </p>
-          <div class="grid">
+          </div><div class="grid">
             <button class="place home" data-place="Home">
-              <strong>At home</strong><span>Bodyweight or dumbbells</span>
+              <i aria-hidden="true"><img src="/house.svg" width="25" height="25" alt=""></i><strong>At home</strong><span>Bodyweight or dumbbells</span>
               <img src="/arrow-up-right.svg" alt="" />
             </button>
             <button class="place gym" data-place="Gym">
-              <strong>At the gym</strong><span>Free weights and machines</span>
+              <i aria-hidden="true"><img src="/dumbbell.svg" width="25" height="25" alt=""></i><strong>At the gym</strong><span>Free weights and machines</span>
               <img src="/arrow-up-right.svg" alt="" />
             </button>
           </div>
         </div>
       </section>
+      <section id="library" class="wrap"></section>
       <section class="wrap breakdown" id="how">
         <div class="stack" aria-hidden="true">
           <img
@@ -288,15 +326,7 @@
             <details>
               <summary>Where does my information go?</summary>
               <p>
-                Saving is optional. Your answers, routine and progress stay in
-                this browser until you delete the save or clear site data. New
-                saves replace the previous plan. Avoid saving on shared devices.
-                The optional AI coach receives training settings, session
-                totals, movement category and effort on our server. Age, gender,
-                weight and lifting loads stay on your device. The visitor
-                counter stores a local flag and a server total, with no user
-                accounts. It estimates browsers since 13 December 2026. Clearing
-                storage or switching devices may count you again.
+                Guests can train without an account. Guest saves stay in this browser. Creating an account transfers the plan, profile and history to our server for sync. Sign out on shared devices. You can export your data and delete your account.
               </p>
             </details>
             <details>
@@ -341,6 +371,12 @@
         ><img src="/instagram.svg" alt="Instagram" />@unlocktheb3ast
         <img src="/arrow-up-right.svg" alt=""
       /></a>
+      <div class="pocket" role="navigation">
+        <a href="#training"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l4-4m-5 7 8-8M17 21l4-4m-7 5 8-8M5 7l12 12M7 5l12 12M1.5 5.5l4-4m13 21 4-4"/></svg><span data-tab="0"></span></a>
+        <a href="#library"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 12A9.5 9.5 0 1 1 2.5 12a9.5 9.5 0 1 1 19 0M10 8l6 4-6 4z"/></svg><span data-tab="1"></span></a>
+        <a href="#progress" aria-haspopup="dialog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v17h18M7 14l5-6 3 4 6-8"/></svg><span data-tab="2"></span></a>
+        <a href="#dashboard" aria-haspopup="dialog"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0M4 21v-2a6 6 0 0 1 6-6h4a6 6 0 0 1 6 6v2"/></svg><span data-tab="3"></span></a>
+      </div>
     </footer>
     <dialog aria-labelledby="title">
       <button id="close" aria-label="Close"><img src="/x.svg" alt="" /></button>
@@ -376,8 +412,10 @@
           />
         </label>
       </div>
-      <div id="localeList"></div>
+      <div id="localeList" data-nosnippet></div>
       <p role="status" id="localeStatus"></p>
     </dialog>
+    <dialog id="progress" aria-labelledby="pgTitle"></dialog>
+    <dialog id="notifications" aria-labelledby="alertTitle"></dialog>
   </body>
 </html>

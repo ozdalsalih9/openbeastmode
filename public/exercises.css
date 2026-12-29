@@ -1,0 +1,428 @@
+/* manrope-cyrillic-ext-wght-normal */
+@font-face {
+  font-family: 'Manrope Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url(/manrope-cyrillic-ext-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0460-052F,U+1C80-1C8A,U+20B4,U+2DE0-2DFF,U+A640-A69F,U+FE2E-FE2F;
+}
+
+/* manrope-cyrillic-wght-normal */
+@font-face {
+  font-family: 'Manrope Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url(/manrope-cyrillic-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+
+/* manrope-greek-wght-normal */
+@font-face {
+  font-family: 'Manrope Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url(/manrope-greek-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF;
+}
+
+/* manrope-vietnamese-wght-normal */
+@font-face {
+  font-family: 'Manrope Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url(/manrope-vietnamese-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB;
+}
+
+/* manrope-latin-ext-wght-normal */
+@font-face {
+  font-family: 'Manrope Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url(/manrope-latin-ext-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF;
+}
+
+/* manrope-latin-wght-normal */
+@font-face {
+  font-family: 'Manrope Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 700;
+  src: url(/manrope-latin-wght-normal.woff2) format('woff2-variations');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+/* Dedicated movement pages use their own template without studio.css. */
+body#top:has(> .mvMain){
+  --ui:"Manrope Variable",system-ui,sans-serif;
+  --night:#000;
+  --surface:#181818;
+  --line:#313131;
+  --paper:#fafafa;
+  --red:#ff4537;
+  --heading-2:600 48px/52px var(--ui);
+  --heading-3:600 36px/40px var(--ui);
+  --heading-4:600 30px/36px var(--ui);
+  --heading-5:600 24px/32px var(--ui);
+  --heading-6:600 20px/28px var(--ui);
+  --body-2:500 16px/24px var(--ui);
+  --body-5:500 14px/20px var(--ui);
+  --button-md:600 16px/24px var(--ui);
+  --button-sm:600 14px/20px var(--ui);
+  --caption-3:600 12px/16px var(--ui);
+  --ease:cubic-bezier(.22,1,.36,1);
+  background:var(--night);
+  color:var(--paper);
+  font:var(--body-2);
+}
+body#top:has(> .mvMain) :is(header,footer,.mvMain,.pocket) *:not(svg *) {
+  font-family:var(--ui)!important;
+  font-style:normal!important;
+  font-synthesis:none;
+}
+body#top:has(> .mvMain) .brand span:last-child {font:700 18px/24px var(--ui);transform:none;letter-spacing:-.045em;text-transform:none}
+body#top:has(> .mvMain) header .bar .brand .mark {width:32px}
+body#top:has(> .mvMain) header {background:var(--night)}
+body#top:has(> .mvMain) #links a:nth-child(2) {color:#ff8375}
+body#top:has(> .mvMain) :is(header .bar #language, header .bar #dashboard, header .bar .menu, header #bell) {background:none;border-color:transparent}
+body#top:has(> .mvMain) :focus-visible {outline:2px solid #ff775e;outline-offset:2px}
+#top .mvMain {
+  --lib-surface:var(--surface);
+  --lib-edge:var(--line);
+  --lib-field:#181818;
+  --lib-accent:#ff897c;
+  --lib-quiet:#bcbcbc;
+  --lib-red:var(--red);
+  --lib-radius:16px;
+  width:min(1180px,calc(100% - 48px));
+  padding-block:16px 64px;
+  overflow-wrap:anywhere;
+}
+#top .mvMain :is(h1,h2,h3) {
+  text-transform:none;
+  transform:none;
+  letter-spacing:-.035em;
+  text-wrap:balance;
+  color:var(--paper);
+  margin:0;
+}
+#top .mvMain h1 {font:var(--heading-2);letter-spacing:-.045em;max-width:680px;margin-block:12px 24px}
+#top .mvMain h2 {font:var(--heading-5)}
+#top .mvMain h3 {font:var(--heading-6)}
+#top .mvMain :is(h1,h2,h3):is(:lang(ar),:lang(fa),:lang(hi),:lang(vi),:lang(zh),:lang(ja),:lang(ko)) {letter-spacing:normal;line-height:1.35}
+#top .mvMain p {text-wrap:pretty}
+.mvTrail {display:flex;flex-wrap:wrap;align-items:center;gap:0 12px;font:var(--button-sm);color:var(--lib-quiet)}
+.mvTrail i {color:var(--red)}
+.mvTrail a {display:inline-flex;align-items:center;min-height:44px}
+.mvTrail a:hover,.mvExamples a:hover strong,.mvActions a + a:hover {color:var(--lib-accent)}
+#top .mvMain:has(.mvIntro) h1 {margin-bottom:12px}
+#top .mvMain .mvIntro {max-width:640px;font:var(--body-2);color:var(--lib-quiet);margin:0 0 24px}
+#top .mvMain .muscleNav {
+  display:flex;
+  position:static;
+  flex-wrap:wrap;
+  justify-content:flex-start;
+  gap:8px;
+  width:100%;
+  padding:0;
+  border:0;
+  margin:0 0 24px;
+  background:none;
+}
+#top .mvMain .muscleNav a:after {content:none}
+#top .mvMain :where(.muscleNav a,.musclePill,.coachLinks a) {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  padding:8px 16px;
+  border-radius:12px;
+  border:1px solid var(--line);
+  background:var(--night);
+  font:var(--button-sm);
+  color:#e0e0e0;
+  letter-spacing:normal;
+  text-transform:none;
+}
+#top .mvMain :is(.muscleNav a,.musclePill,.coachLinks a):hover {background:var(--surface);border-color:#555;color:white}
+
+/* Filtering stays in reach while scrolling long result sets on wider screens. */
+#top .mvMain #mvSearch {
+  gap:12px;
+  margin:0;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+}
+#top .mvMain #mvSearch[hidden] {display:none}
+#top #mvSearch label {font:var(--caption-3);color:var(--lib-quiet)}
+#top #mvSearch label:first-child {grid-column:1/-1}
+#top #mvSearch :is(input,select,button) {
+  min-height:48px;
+  border-radius:12px;
+  border:1px solid #414141;
+  background:var(--surface);
+  color:#fafafa;
+  font:var(--body-2);
+}
+#top #mvSearch :is(input,select) {margin-top:4px}
+#top #mvSearch button {font:var(--button-sm);justify-content:center;text-align:center;padding:8px 12px}
+#top #mvSearch :is(select:has(option:checked:not([value=""])),.favToggle[aria-pressed=true]) {border-color:var(--lib-accent);color:var(--lib-accent)}
+#top #mvSearch .favBar {gap:8px}
+#top #mvSearch .favToggle {flex:1 0 auto}
+#top #mvSearch .favSlot {flex:1 1 auto}
+#top #mvSearch .favQuick {width:100%}
+#top #mvSearch button:hover {background:#272727}
+.mvTotals {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:24px}
+#top .mvMain .mvTotals output {
+  padding:0;
+  border:none;
+  background:none;
+  font:var(--button-sm);
+  font-variant-numeric:tabular-nums;
+  color:var(--lib-quiet);
+}
+.mvGrid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+#top .mvMain .mvCard:not([hidden]) {display:flex;flex-direction:column;min-width:0}
+.mvThumb {
+  display:grid;
+  align-items:center;
+  position:relative;
+  width:100%;
+  overflow:hidden;
+  background:#202023;
+}
+.mvThumb img {width:100%;height:auto;aspect-ratio:8/5;object-fit:contain}
+.mvThumb:after {content:"";position:absolute;border-block:5px solid transparent;border-left:8px solid white}
+#top .mvMain .mvCard > span + span {padding:16px;gap:4px}
+#top .mvMain .mvCard small {font:var(--caption-3)}
+#top .mvMain .mvCard strong {font:var(--heading-6);letter-spacing:-.025em}
+#top .mvMain .mvCard span span {font:var(--body-5)}
+#top .mvMain .favMark {inset-inline-end:4px;inset-block-start:4px}
+#top .mvMain .favMark svg {border-radius:50%;width:36px;height:36px;padding:8px}
+#top .mvMain .mvCard:focus-visible {outline-offset:2px}
+#top .mvMain .favEmpty {grid-column:1/-1}
+@media(min-width:390px) and (max-width:959px) {
+  #top .mvMain #mvSearch {grid-template-columns:repeat(6,minmax(0,1fr))}
+  #top #mvSearch label:not(:first-child) {grid-column:span 2}
+  #top #mvSearch select {padding-inline:6px}
+  #top #mvSearch button[type=reset] {grid-column:span 2}
+  #top #mvSearch .favBar {grid-column:span 4}
+  #top #mvSearch:has(.favQuick:not([hidden])) .favBar {grid-column:1/-1}
+  #top #mvSearch:has(.favQuick:not([hidden])) button[type=reset] {grid-column:1/-1}
+}
+@media(min-width:960px) {
+  #top .mvMain:has(#mvSearch) {
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:0 24px;
+    align-items:start;
+  }
+  #top .mvMain:has(#mvSearch) > * {grid-column:1/-1;min-width:0}
+  #top .mvMain:has(#mvSearch) > h1 {grid-area:2/1/3/4}
+  #top .mvMain:has(#mvSearch) > .mvIntro {grid-area:3/1/4/4}
+  #top .mvMain:has(#mvSearch) > .cdEntry {grid-area:2/4/4/-1;align-self:center}
+  #top .mvMain:has(#mvSearch) > .muscleNav {grid-row:4}
+  #top .mvMain #mvSearch:not([hidden]) {
+    grid-area:5/1/7/2;
+    grid-template-columns:minmax(0,1fr);
+    gap:16px;
+    padding:16px;
+    border-radius:16px;
+    border:1px solid var(--line);
+    background:var(--surface);
+  }
+  #top #mvSearch :is(select,input) {background:var(--night)}
+  #top #mvSearch .favBar {flex-direction:column;align-items:stretch}
+  #top #mvSearch .favSlot {margin:0}
+  #top .mvMain:has(#mvSearch:not([hidden])) .mvTotals {grid-area:5/2/6/-1;margin-top:0}
+  #top #mvSearch:not([hidden]) ~ #mvResults {grid-area:6/2/7/-1}
+  #top .mvMain:has(#mvSearch) .mvActions {grid-row:7}
+  @media(min-height:680px) {
+    #top .mvMain #mvSearch:not([hidden]) {position:sticky;top:16px}
+  }
+}
+@media(min-width:960px) and (max-width:1100px) {
+  #top #mvResults .mvCard strong {font:var(--button-md)}
+  #top #mvResults .mvCard > span + span {padding:12px}
+}
+@media(hover:hover) {
+  #top .mvMain .mvCard:hover {border-color:#585858;background:#1f1f1f}
+  #top .mvMain .mvCard:hover .mvThumb:before {background:var(--red)}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  #top .mvMain .mvCard {transition:background-color .3s var(--ease),border-color .3s var(--ease)}
+  #top .mvMain .mvThumb img {transition:transform .5s var(--ease)}
+  #top .mvMain .mvCard:hover .mvThumb img {transform:scale(1.035)}
+}
+
+/* Retain video context when reading the three steps and alternatives. */
+.mvWatch {display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);align-items:start;gap:40px}
+@media(min-width:861px) and (min-height:700px) {
+  #top .mvPlayer {position:sticky;top:16px}
+}
+.mvPlayer video {display:block;width:100%;height:auto;aspect-ratio:8/5;background:#202023}
+.mvSpeed:not([hidden]) {display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;padding:12px 16px;color:var(--lib-quiet);font:var(--body-5)}
+#top .mvMain .mvSpeed button {font:var(--button-sm);min-height:44px;min-width:56px;border-radius:12px}
+#top .mvMain .mvSpeed button:hover {background:#272727}
+#top .mvMain .mvSpeed button[aria-pressed="true"] {background:#f7f7f7;color:var(--night);border:none}
+.mvPlayer p {padding:16px;color:var(--lib-accent)}
+#top .mvPlayer .favDetail {padding:12px 16px}
+#top .mvPlayer .favDetail :is(.favBrowse,.favSave) {font:var(--button-sm);min-height:48px}
+#top .mvMain .musclePill {color:var(--lib-accent);background:var(--surface);margin:0 0 16px}
+.mvMain .movementEnglish {color:var(--lib-quiet);font:var(--body-5);text-align:start;display:inline-block;margin:0 8px 16px}
+.mvInstructions ol {list-style:none;display:grid;gap:16px;margin:16px 0 24px;padding:0}
+#top .mvInstructions li {display:flex;gap:12px;padding:0;align-items:flex-start;font:var(--body-2);color:#d4d4d4;text-wrap:pretty;border:none}
+#top .mvInstructions li:before {content:none}
+#top .mvInstructions li strong {font:var(--button-md);color:white}
+.mvInstructions li bdi {display:grid;place-items:center;flex:none;width:28px;height:28px;background:var(--surface);color:var(--lib-accent);font:var(--button-sm);border-radius:50%}
+.mvEase {background:var(--surface);padding:16px;border:1px solid var(--line);border-radius:16px}
+.mvEase p {color:#d4d4d4;margin:4px 0 0}
+.mvEase a {display:inline-flex;align-items:center;min-height:44px;font:var(--button-sm);color:var(--lib-accent);text-decoration:underline;text-underline-offset:4px}
+#top .mvInstructions > p:not(.movementEnglish) {color:#ffae9f;font:var(--body-5);margin-block:16px}
+#top .mvInstructions .exerciseFacts {margin:0;background:var(--line);border-radius:16px}
+#top .mvInstructions .exerciseFacts div {padding:16px}
+#top .mvInstructions .exerciseFacts dt {font:var(--caption-3);color:var(--lib-quiet)}
+#top .mvInstructions .exerciseFacts dd {font:var(--button-sm)}
+.mvMain :is(.muscleStart,.muscleList,.mvRelated,.mvExamples,.mvActions,.coach) {margin-block:40px 0}
+.mvMain .muscleTips,.mvMain .coachPair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mvMain .muscleTips {margin:32px 0}
+.mvMain :is(.muscleTips section,.coachPair > div) {padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:16px}
+#top .mvMain :is(.muscleTips h2,.coachPair h3) {font:var(--heading-6);margin-bottom:8px}
+.mvMain :is(.muscleTips,.coach) p {max-width:64ch;margin:0;color:var(--lib-quiet)}
+.mvMain .muscleList bdi {color:var(--lib-accent)}
+.mvMain .mvExamples a,.mvActions {display:flex;align-items:center;flex-wrap:wrap;gap:8px 16px}
+.mvMain .mvExamples a {justify-content:space-between;padding-block:16px;border-bottom:1px solid var(--line);font:var(--body-2)}
+.mvExamples span {color:var(--lib-accent);font:var(--button-sm)}
+.mvActions a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  font:var(--button-md);
+  gap:12px;
+  min-height:48px;
+  padding:12px 24px;
+  border-radius:12px;
+  border:1px solid var(--line);
+  text-align:center;
+}
+.mvActions a:first-child {background:var(--red);border-color:transparent;color:var(--night)}
+.mvActions a:first-child:hover {background:#ff7769}
+.mvActions img {filter:brightness(0)}
+[dir="rtl"] .mvActions img {transform:scaleX(-1)}
+@media(max-width:959px) {
+  #top .mvMain h1 {font:var(--heading-3)}
+  #top .mvMain .muscleNav {overflow-x:auto;flex-wrap:nowrap;scrollbar-width:thin;scrollbar-color:var(--line) transparent;padding:4px 0;margin:0 0 16px;width:100%}
+  #top .mvMain .muscleNav a {flex:none;padding:8px 12px}
+  #top .mvMain .muscleNav a:focus-visible {outline-offset:-2px}
+}
+@media(max-width:860px) {
+  body#top:has(> .mvMain) .brand span:last-child {font-size:16px}
+  #top .mvMain {padding-block:8px 40px;width:calc(100% - 32px)}
+  .mvWatch {grid-template-columns:minmax(0,1fr);gap:16px}
+  .mvGrid {gap:12px}
+  .mvTrail {gap:0 8px;font:var(--caption-3)}
+  #top .mvMain h1 {margin:8px 0 16px}
+  #top .mvMain .mvIntro {font:var(--body-5);margin:0 0 16px}
+  #top .mvMain .mvCard > span + span {padding:12px}
+  #top .mvMain .mvCard strong {font:var(--button-md)}
+  #top .mvMain .mvCard span span {font:var(--caption-3)}
+  .mvMain :is(.muscleStart,.muscleList,.mvRelated,.mvExamples,.mvActions,.coach) {margin-top:24px}
+  .mvMain :is(.muscleTips section,.coachPair > div) {padding:16px}
+}
+@media(max-width:720px) {
+  .mvMain .muscleTips,.mvMain .coachPair {grid-template-columns:minmax(0,1fr)}
+  .mvGrid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #top .mvPlayer .favDetail {padding:8px}
+  #top .mvPlayer .favDetail :is(.favBrowse,.favSave) {padding:8px}
+  #top .mvMain .mvSpeed {padding:8px 12px;gap:4px}
+  #top .mvMain .mvSpeed button {min-width:48px}
+  .mvActions a {width:100%}
+}
+@media(max-width:540px) {
+  #top .mvMain h1 {font:var(--heading-4)}
+  #top .mvMain .mvGrid:not(#mvResults) {grid-template-columns:minmax(0,1fr)}
+  #top .mvGrid:not(#mvResults) .mvCard:not([hidden]) {display:grid;grid-template-columns:35% minmax(0,1fr);align-items:center}
+  #top .mvGrid:not(#mvResults) .mvThumb {height:100%}
+  #top .mvGrid:not(#mvResults) .favTile .mvCard > span + span {padding-inline-end:48px}
+  #top .mvMain .mvCard strong {letter-spacing:-.02em}
+  #top .mvMain .mvCard:not([hidden]) {border-radius:12px}
+  #top .mvMain .favMark {inset-block-start:0;inset-inline-end:0}
+  #top .mvMain .favMark svg {width:32px;height:32px;padding:6px}
+}
+@media(max-width:370px) {
+  body#top:has(> .mvMain) .brand span:last-child {font-size:14px}
+  #top .mvMain #mvResults {gap:8px}
+  #top .mvMain .mvCard > span + span {padding:8px}
+  #top .mvMain .mvSpeed button {min-width:44px}
+}
+@media(scripting:none) {
+  #language,.menu,#progressNav {display:none}
+}
+
+/* On a watch page keep the entire demonstration above its written guide. */
+#top .mvFilm {max-width:920px;padding-top:6px}
+#top .mvFilm .mvWatch {grid-template-columns:minmax(0,1fr);gap:24px}
+#top .mvFilm .mvPlayer {position:static;min-width:0}
+#top .mvFilm h1 {
+  max-width:none;margin-block:4px 18px;
+  font-size:clamp(24px,3.5vw,38px);line-height:1.16;letter-spacing:-.035em
+}
+.mvFilm .mvVideoLabel {
+  display:inline-flex;gap:6px;align-items:center;margin-inline-start:auto;
+  color:var(--lib-accent);font:var(--button-sm);white-space:nowrap
+}
+.mvFilm .mvPlayer video {max-height:max(310px,58vh);object-fit:contain;background:#16151a}
+#top .mvFilm .mvSpeed:not([hidden]) {
+  flex-wrap:nowrap;gap:12px;justify-content:flex-start;
+  padding:8px 14px;border-block-start:1px solid var(--line)
+}
+#top .mvFilm .mvSpeed .mvSteps {
+  margin-inline-start:auto;padding-inline-start:12px;border-inline-start:1px solid var(--line)
+}
+#top .mvFilm .mvSteps button {
+  display:grid;place-items:center;padding:0;min-width:44px;background:#282828;color:var(--paper)
+}
+#top .mvFilm .mvSteps button:disabled {opacity:.45}
+#top .mvFilm .mvPlayer .favDetail {padding:8px 14px}
+@media(min-width:800px) {
+  .mvFilm .mvInstructions ol {grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  #top .mvFilm .mvInstructions li {display:block}
+  .mvFilm .mvInstructions li bdi {float:inline-start;margin-inline-end:10px}
+  .mvFilm .mvInstructions li strong {display:inline-block;line-height:28px;margin-block-end:8px}
+}
+@media(max-width:639px) {
+  #top .mvFilm .mvSpeed > span {display:none}
+  #top .mvFilm .mvSpeed:not([hidden]),#top .mvFilm .mvPlayer .favDetail {padding:8px;gap:6px}
+  #top .mvFilm .mvSpeed button {padding:0 4px;min-width:44px}
+  #top .mvFilm .mvSpeed .mvSteps {padding-inline-start:6px}
+  #top .mvFilm .mvWatch {gap:16px}
+  #top .mvFilm h1 {margin-block:6px 14px;letter-spacing:-.02em}
+  .mvFilm .mvTrail {flex-wrap:nowrap}
+  .mvFilm .mvTrail a {white-space:nowrap;overflow:hidden;display:block;text-overflow:ellipsis;min-height:0;padding-block:12px}
+  .mvFilm .mvTrail a:first-child,.mvFilm .mvTrail i:first-of-type {display:none}
+  .mvFilm .mvVideoLabel {font:var(--caption-3)}
+}
+@media(max-width:315px) {
+  #top .mvFilm .mvSpeed:not([hidden]) {flex-wrap:wrap}
+}
+
+#fitCheck {background:#19191c;border:1px solid #403335;border-radius:14px;margin-block:0 20px;color:#fff;overflow:hidden;scroll-margin:85px}
+#fitCheck summary {cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;font:var(--button-md);line-height:1.32;padding:12px 16px;text-align:start}
+#fitCheck summary::-webkit-details-marker {display:none}
+#fitCheck summary:before {content:"";width:22px;height:18px;flex:none;background:linear-gradient(#ff5947 0 0) left bottom/5px 35%,linear-gradient(#ff5947 0 0) center bottom/5px 65%,linear-gradient(#ff5947 0 0) right bottom/5px 100%;background-repeat:no-repeat}
+#fitCheck summary:after {content:"+";margin-inline-start:auto;font-size:23px;color:#ff7261}
+#fitCheck[open] summary:after {content:"−"}
+#fitCheck form,#fitCheck [role=status] {padding:0 16px 16px;display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+#fitCheck [hidden] {display:none!important}
+#fitCheck label {display:grid;gap:6px;font:var(--body-2);font-weight:600;min-width:0}
+#fitCheck .fitGentle {display:flex;gap:10px;align-items:center;min-height:44px}
+#fitCheck input[type=checkbox] {flex:none;width:22px;height:22px;accent-color:#ec4030}
+#fitCheck :is(select,input[type=number]) {width:100%;min-width:0;height:48px;border-radius:8px;background:#101012;color:white;padding:0 10px;font:inherit;font-size:16px;border:1px solid #515156;color-scheme:dark}
+#fitCheck small {color:#cbcbcf;font-size:14px;line-height:1.45}
+#fitCheck [role=status] {gap:8px;scroll-margin:85px 0 92px;outline:none;line-height:1.5}
+#fitCheck :is(button,a) {cursor:pointer;display:grid;place-items:center;min-height:50px;padding:12px;border-radius:9px;font:var(--button-md);text-align:center;background:#c82f21;color:white;border:0;text-decoration:none;overflow-wrap:anywhere}
+#fitCheck a {margin-top:6px}
+@media(min-width:760px){#fitCheck form {grid-template-columns:repeat(2,minmax(0,1fr));align-items:end}#fitCheck :is(button,label:has(input[type=number])){grid-column:1/-1}}

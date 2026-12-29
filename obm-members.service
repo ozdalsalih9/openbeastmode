@@ -1,0 +1,29 @@
+[Unit]
+Description=Open Beast Mode member profiles
+After=network.target
+
+[Service]
+ExecStart=/usr/bin/python3 -I /srv/obm-members/members.py
+LoadCredential=workouts.key:/etc/obm-members/workouts.key
+DynamicUser=yes
+StateDirectory=obm-members
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+RestrictAddressFamilies=AF_INET AF_UNIX
+MemoryMax=480M
+TasksMax=20
+IPAddressDeny=any
+IPAddressAllow=localhost
+
+[Install]
+WantedBy=multi-user.target

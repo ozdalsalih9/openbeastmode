@@ -1,0 +1,182 @@
+{
+  "en": {
+    "base": "exercises",
+    "title": "Exercise video library",
+    "intro": "Find a movement by muscle group, equipment or difficulty. Watch the demonstration at half speed and follow the technique cues.",
+    "technique": "How to do it",
+    "related": "Related exercises",
+    "plans": "Workouts featuring this exercise",
+    "pattern": "@ technique, video and muscles worked"
+  },
+  "tr": {
+    "base": "hareketler",
+    "title": "Videolu hareket rehberi",
+    "intro": "Kas grubuna, ekipmana veya zorluk seviyesine göre hareket bul. Videoyu yarı hızda izle, uygulama adımlarını takip et.",
+    "technique": "Nasıl yapılır?",
+    "related": "Benzer hareketler",
+    "plans": "Bu hareketin yer aldığı programlar",
+    "pattern": "@ nasıl yapılır? Video ve çalışan kaslar"
+  },
+  "es": {
+    "base": "ejercicios",
+    "title": "Guía de ejercicios en vídeo",
+    "intro": "Busca por grupo muscular, material o dificultad. Reproduce el vídeo a media velocidad y sigue las indicaciones de técnica.",
+    "technique": "Cómo se hace",
+    "related": "Ejercicios relacionados",
+    "plans": "Rutinas con este ejercicio",
+    "pattern": "@ paso a paso · Vídeo y músculos trabajados"
+  },
+  "pt": {
+    "base": "exercicios",
+    "title": "Guia de exercícios em vídeo",
+    "intro": "Filtre por grupo muscular, equipamento ou dificuldade. Veja a demonstração na metade da velocidade e siga as orientações.",
+    "technique": "Como fazer",
+    "related": "Exercícios relacionados",
+    "plans": "Treinos com este exercício",
+    "pattern": "@ · Como fazer e quais músculos trabalha"
+  },
+  "fr": {
+    "base": "exercices",
+    "title": "Guide des exercices en vidéo",
+    "intro": "Filtrez par groupe musculaire, matériel ou difficulté. Regardez la vidéo au ralenti et suivez les consignes techniques.",
+    "technique": "Exécution du mouvement",
+    "related": "Exercices similaires",
+    "plans": "Programmes incluant cet exercice",
+    "pattern": "@ · Vidéo, technique et muscles sollicités"
+  },
+  "de": {
+    "base": "uebungen",
+    "title": "Übungen mit Videoanleitung",
+    "intro": "Filtere nach Muskelgruppe, Geräten oder Schwierigkeit. Sieh dir die Bewegung in halber Geschwindigkeit an und folge den Hinweisen.",
+    "technique": "So geht’s",
+    "related": "Ähnliche Übungen",
+    "plans": "Trainingspläne mit dieser Übung",
+    "pattern": "@ · Technik, Video und trainierte Muskeln"
+  },
+  "it": {
+    "base": "esercizi",
+    "title": "Guida agli esercizi in video",
+    "intro": "Cerca per gruppo muscolare, attrezzi o difficoltà. Guarda il video a velocità dimezzata e segui le indicazioni tecniche.",
+    "technique": "Come si esegue",
+    "related": "Esercizi simili",
+    "plans": "Schede con questo esercizio",
+    "pattern": "@ · Video, esecuzione e muscoli coinvolti"
+  },
+  "nl": {
+    "base": "oefeningen",
+    "title": "Oefeningen met video",
+    "intro": "Zoek op spiergroep, materiaal of moeilijkheidsgraad. Bekijk de video op halve snelheid en volg de aanwijzingen.",
+    "technique": "Uitvoering",
+    "related": "Vergelijkbare oefeningen",
+    "plans": "Schema’s met deze oefening",
+    "pattern": "@ · Video, uitvoering en getrainde spieren"
+  },
+  "pl": {
+    "base": "cwiczenia",
+    "title": "Atlas ćwiczeń z wideo",
+    "intro": "Wybierz grupę mięśniową, sprzęt lub poziom trudności. Obejrzyj film w zwolnionym tempie i postępuj zgodnie ze wskazówkami.",
+    "technique": "Jak wykonać ćwiczenie",
+    "related": "Podobne ćwiczenia",
+    "plans": "Plany z tym ćwiczeniem",
+    "pattern": "@ · Film, technika i zaangażowane mięśnie"
+  },
+  "ro": {
+    "base": "exercitii",
+    "title": "Ghid video de exerciții",
+    "intro": "Caută după grupa musculară, echipament sau dificultate. Urmărește clipul la jumătate de viteză și respectă indicațiile.",
+    "technique": "Cum se execută",
+    "related": "Exerciții similare",
+    "plans": "Antrenamente cu acest exercițiu",
+    "pattern": "@ · Video, tehnică și mușchi lucrați"
+  },
+  "ru": {
+    "base": "uprazhneniya",
+    "title": "Видеоатлас упражнений",
+    "intro": "Выберите группу мышц, оборудование или уровень сложности. Посмотрите видео на половинной скорости и следуйте подсказкам.",
+    "technique": "Техника выполнения",
+    "related": "Похожие упражнения",
+    "plans": "Программы с этим упражнением",
+    "pattern": "@ · Видео, техника и работающие мышцы"
+  },
+  "uk": {
+    "base": "vpravy",
+    "title": "Відеодовідник вправ",
+    "intro": "Виберіть групу м’язів, обладнання або рівень складності. Перегляньте відео на половинній швидкості й дотримуйтесь підказок.",
+    "technique": "Як виконувати",
+    "related": "Схожі вправи",
+    "plans": "Програми з цією вправою",
+    "pattern": "@ · Відео, техніка та задіяні м’язи"
+  },
+  "ar": {
+    "base": "exercises",
+    "title": "دليل التمارين بالفيديو",
+    "intro": "ابحث حسب مجموعة العضلات أو المعدات أو مستوى الصعوبة. شاهد الحركة بنصف السرعة واتبع إرشادات الأداء.",
+    "technique": "طريقة الأداء",
+    "related": "تمارين مشابهة",
+    "plans": "برامج تتضمن هذا التمرين",
+    "pattern": "@ · فيديو يوضح طريقة الأداء والعضلات المستهدفة"
+  },
+  "fa": {
+    "base": "exercises",
+    "title": "راهنمای ویدیویی تمرین‌ها",
+    "intro": "بر اساس گروه عضلانی، تجهیزات یا سطح دشواری جست‌وجو کنید. ویدیو را با نصف سرعت ببینید و مراحل اجرا را دنبال کنید.",
+    "technique": "روش اجرا",
+    "related": "حرکت‌های مشابه",
+    "plans": "برنامه‌های شامل این حرکت",
+    "pattern": "@ · ویدیو، نحوه اجرا و عضلات درگیر"
+  },
+  "hi": {
+    "base": "exercises",
+    "title": "एक्सरसाइज़ वीडियो गाइड",
+    "intro": "मांसपेशियों, उपकरण या कठिनाई के स्तर के अनुसार खोजें। आधी गति पर वीडियो देखें और निर्देशों का पालन करें।",
+    "technique": "कैसे करें",
+    "related": "मिलती-जुलती एक्सरसाइज़",
+    "plans": "इस एक्सरसाइज़ वाले वर्कआउट",
+    "pattern": "@ कैसे करें? वीडियो और काम करने वाली मांसपेशियाँ"
+  },
+  "id": {
+    "base": "latihan",
+    "title": "Panduan video latihan",
+    "intro": "Cari berdasarkan kelompok otot, peralatan, atau tingkat kesulitan. Tonton video dengan setengah kecepatan dan ikuti petunjuk gerakannya.",
+    "technique": "Cara melakukan",
+    "related": "Latihan serupa",
+    "plans": "Program yang memuat latihan ini",
+    "pattern": "@ · Video, teknik dan otot yang dilatih"
+  },
+  "vi": {
+    "base": "bai-tap",
+    "title": "Thư viện video bài tập",
+    "intro": "Tìm theo nhóm cơ, dụng cụ hoặc độ khó. Xem video ở nửa tốc độ và làm theo từng hướng dẫn.",
+    "technique": "Cách thực hiện",
+    "related": "Bài tập tương tự",
+    "plans": "Lịch tập có bài này",
+    "pattern": "@ · Video hướng dẫn và nhóm cơ tác động"
+  },
+  "zh": {
+    "base": "exercises",
+    "title": "动作视频库",
+    "intro": "按肌群、器械或难度筛选动作。用半速播放示范视频，跟着要领逐步练习。",
+    "technique": "动作要领",
+    "related": "相似动作",
+    "plans": "包含此动作的训练计划",
+    "pattern": "@怎么做？视频示范与目标肌群"
+  },
+  "ja": {
+    "base": "exercises",
+    "title": "筋トレ動画図鑑",
+    "intro": "鍛えたい筋肉、器具、難易度から種目を検索。動画を半分の速度で再生し、動作のポイントを確認できます。",
+    "technique": "動作のポイント",
+    "related": "関連する種目",
+    "plans": "この種目を含むメニュー",
+    "pattern": "@のやり方と鍛えられる筋肉【動画付き】"
+  },
+  "ko": {
+    "base": "exercises",
+    "title": "운동 동영상 가이드",
+    "intro": "근육 부위, 장비, 난이도로 운동을 찾아보세요. 영상을 절반 속도로 보며 동작을 따라 해 보세요.",
+    "technique": "운동 방법",
+    "related": "비슷한 운동",
+    "plans": "이 운동이 포함된 프로그램",
+    "pattern": "@ 운동 방법과 자극 부위 · 시범 영상"
+  }
+}

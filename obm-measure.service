@@ -1,0 +1,20 @@
+[Unit]
+Description=OBM aggregate metrics
+After=network.target
+[Service]
+ExecStart=/usr/bin/python3 -I /srv/obm-measure/measure.py
+DynamicUser=yes
+StateDirectory=obm-measure
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+PrivateDevices=true
+MemoryMax=128M
+IPAddressDeny=any
+IPAddressAllow=localhost
+[Install]
+WantedBy=multi-user.target

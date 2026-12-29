@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "Open Beast Mode",
+  "short_name": "Beast Mode",
+  "display": "standalone",
+  "scope": "/",
+  "start_url": "/",
+  "theme_color": "#0b0b0d",
+  "background_color": "#0b0b0d",
+  "icons": [
+    { "src": "/obm-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/obm-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

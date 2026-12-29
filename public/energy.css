@@ -1,0 +1,215 @@
+/* The red accent marks a completed session. Estimates stay on this device. */
+.obmExplain {
+  display: block;
+  color: #dacbc3;
+  font-size: 13px;
+  line-height: 1.45;
+  margin-block: 8px 4px;
+}
+.obmSaveNotice:empty {
+  display: none;
+}
+.obmSaveNotice {
+  font-size: 14px;
+  color: #ff9184;
+}
+.obmRecap {
+  background: linear-gradient(110deg, #251714, #19191b 65%);
+  border: 1px solid #43302e;
+  border-inline-start: 3px solid #ff4638;
+  margin-block: 16px;
+  padding: 14px 16px 6px;
+  overflow-wrap: anywhere;
+}
+.obmRecapHead,
+.obmRecapActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+.obmRecapHead strong {
+  font: var(--compact);
+  font-size: 20px;
+  text-transform: uppercase;
+}
+.obmRecapHead span {
+  font-size: 12px;
+  color: #d9cec8;
+}
+.obmBurn,
+.obmWeekEnergy {
+  width: 100%;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  align-items: center;
+  justify-content: flex-start;
+  text-align: start;
+  margin-block: 8px;
+  padding-block: 12px;
+  border-block: 1px solid #ffffff21;
+  font-size: 14px;
+  color: var(--paper);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.obmBurn > span:nth-child(2),
+.obmWeekEnergy > span {
+  flex: 1 1 118px;
+}
+.obmFire,
+.obmWeekEnergy > svg {
+  display: flex;
+  color: #ff594b;
+  flex-shrink: 0;
+}
+.obmBurn small,
+.obmWeekEnergy small {
+  display: block;
+  font-size: 12px;
+  color: #ccc2be;
+  margin-top: 3px;
+}
+.obmBurn .obmKcal,
+.obmWeekEnergy > bdi {
+  margin-inline-start: auto;
+  font:
+    700 25px/1.1 Barlow,
+    sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: #ff8171;
+}
+.obmWeekEnergy {
+  padding-inline: 10px;
+  background: #1a1717;
+  margin-block: 0 14px;
+  font-weight: 600;
+}
+.obmWeekEnergy small {
+  font-weight: 400;
+}
+.pgWorkout .obmBurn {
+  margin-block: 8px 0;
+  padding: 10px 2px;
+  border-bottom: 0;
+}
+.pgWorkout .obmKcal {
+  font-size: 21px;
+}
+.obmRecapActions button,
+#obmEnergyEdit button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 44px;
+  padding: 5px 0;
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 650;
+  text-align: start;
+}
+.obmRecapActions svg {
+  flex: none;
+  width: 19px;
+}
+.obmRecapActions #obmStory {
+  color: #ff8a7b;
+}
+.obmRecapActions button:hover,
+.obmRecapActions button[aria-expanded="true"] {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+#obmEnergyEdit:not([hidden]) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 94px;
+  gap: 10px 12px;
+  align-items: center;
+  padding: 12px 0;
+  margin: 0;
+  border-top: 1px solid #ffffff21;
+}
+#obmEnergyEdit > * {
+  grid-column: 1/-1;
+  min-width: 0;
+  margin: 0;
+}
+#obmEnergyEdit label {
+  font-size: 14px;
+  line-height: 1.45;
+}
+#obmEnergyEdit label[for="obmMin"],
+#obmEnergyEdit #obmMin {
+  grid-column: auto;
+}
+#obmEnergyEdit #obmMin {
+  color: var(--paper);
+  background: #0d0d0e;
+  border: 1px solid #615c5a;
+  font-size: 16px;
+  padding: 8px;
+  height: 44px;
+  width: 100%;
+}
+#obmEnergyEdit .obmVig {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+#obmEnergyEdit #obmEffort {
+  flex: none;
+  appearance: auto;
+  width: 22px;
+  height: 22px;
+  accent-color: #ef392d;
+  margin: 0;
+}
+#obmEnergyEdit p {
+  font-size: 13px;
+  color: #d3c8c2;
+  line-height: 1.5;
+}
+#obmEnergyEdit a {
+  color: #ff9485;
+  text-decoration: underline;
+}
+#obmEnergyEdit button {
+  background: #f6f2eb;
+  color: #121212;
+  padding: 10px;
+  text-align: center;
+}
+@media (max-width: 400px) {
+  .obmRecap {
+    padding-inline: 12px;
+  }
+  .obmBurn,
+  .obmWeekEnergy {
+    column-gap: 8px;
+  }
+  .obmBurn .obmKcal,
+  .obmWeekEnergy > bdi {
+    font-size: 22px;
+  }
+  .obmRecapActions {
+    column-gap: 12px;
+  }
+  .obmRecapActions button {
+    font-size: 13px;
+  }
+  .pgWorkout .obmFire {
+    display: none;
+  }
+}
+@media print {
+  .obmRecap,
+  .obmBurn,
+  .obmWeekEnergy {
+    display: none;
+  }
+}

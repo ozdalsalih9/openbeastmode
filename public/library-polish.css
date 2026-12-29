@@ -1,0 +1,423 @@
+/* Shared controls across the interactive atlas and standalone video directory.
+   Keep the week map in the planner independent of this layout. */
+@media screen {
+  #library, .mvMain, #formLink {
+    --lib-surface: #161618;
+    --lib-edge: #ffffff21;
+    --lib-field: #202023;
+    --lib-accent: #ff7669;
+    --lib-quiet: #bebcb9;
+    --lib-red: #ff382d;
+    --lib-radius: 15px;
+  }
+
+  :is(#library, .mvMain, #formLink) :is(button, summary, a) {
+    touch-action: manipulation;
+  }
+
+  :is(#library, .mvMain, #formLink) :focus-visible {
+    outline: 3px solid #ff9386;
+    outline-offset: 3px;
+  }
+
+  /* The map remains open as the result set changes. */
+  #library .libTop {
+    margin-bottom: clamp(18px, 2vw, 30px);
+    flex-wrap: wrap;
+  }
+  #library .libTop output, .mvMain .mvTotals output {
+    border: 1px solid #ff685340;
+    border-radius: 100px;
+    color: #ffa397;
+    background: #ff473510;
+    padding: 7px 14px;
+    font: 700 14px/1.3 Inter, Arial, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+  #library #anatomy {
+    border: 1px solid var(--lib-edge);
+    border-radius: var(--lib-radius);
+    margin: 0 0 20px;
+    background: linear-gradient(145deg,#1d1d20,#121214 68%);
+  }
+  #library #anatomy summary {
+    gap: 6px;
+    padding: 12px 15px;
+    font-size: 22px;
+  }
+  #library #anatomy summary:after {
+    display: grid;
+    place-items: center;
+    width: 31px;
+    height: 31px;
+    flex: none;
+    border-radius: 50%;
+    background: #ffffff0c;
+    color: var(--lib-accent);
+    font: 22px/1 Inter, sans-serif;
+  }
+  #library .am-bar {
+    border: none;
+    padding-bottom: 0;
+  }
+  #library .am-switch {
+    padding: 3px;
+    border-radius: 12px;
+    border-color: var(--lib-edge);
+    background: #0b0b0d;
+  }
+  #library .am-switch button {
+    color: #c3c0bd;
+    border-radius: 9px;
+  }
+  #library .am-switch [aria-pressed="true"] {
+    background: var(--paper);
+    color: #111113;
+    box-shadow: 0 2px 8px #0005;
+  }
+  #library .am-figure {
+    background:
+      radial-gradient(ellipse closest-side, #92392f54, transparent),
+      repeating-linear-gradient(#ffffff0b 0 1px, transparent 1px 12.5%),
+      repeating-linear-gradient(90deg, #ffffff09 0 1px, transparent 1px 25%),
+      #101012;
+    border: 1px solid #ffffff09;
+    border-radius: 12px;
+  }
+  #library .am-rows {
+    row-gap: 5px;
+  }
+  #library .am-rows button {
+    border: 1px solid transparent;
+    padding-inline: 7px;
+    border-radius: 9px;
+    background: #ffffff08;
+    margin-block: 3px;
+  }
+  #library .am-rows button::before {
+    width: 6px;
+    height: 6px;
+    background-color: #86858f;
+  }
+  #library .am-rows button.am-preview {
+    background: #ffffff13;
+  }
+  #library .am-rows [aria-pressed="true"] {
+    box-shadow: none;
+    background: #ff483123;
+    color: #fff7ed;
+    border-color: #ff65557d;
+  }
+  #library .am-rows [aria-pressed="true"]::before {
+    background: var(--lib-red);
+  }
+  #library .am-title {
+    color: #d5d2cf;
+    padding-block-end: 6px;
+  }
+  #library .mapSee {
+    background: #ffffff03;
+    border-radius: 0 0 var(--lib-radius) var(--lib-radius);
+    border-color: var(--lib-edge);
+  }
+  #library .mapSee b {
+    color: var(--lib-accent);
+  }
+
+  /* Filters have the same footprint before and after a selection. */
+  :is(#library, .mvMain) .libFilters {
+    gap: 12px;
+    margin-block: 0 18px;
+  }
+  :is(#library, .mvMain) .libFilters label {
+    position: relative;
+    font: 600 13px/1.4 Inter, sans-serif;
+    color: var(--lib-quiet);
+    overflow-wrap: anywhere;
+  }
+  :is(#library, .mvMain) .libFilters :is(input,select,button) {
+    border: 1px solid #ffffff2e;
+    min-height: 46px;
+    border-radius: 10px;
+    background-color: var(--lib-field);
+    padding-inline: 10px;
+    font-size: 16px;
+  }
+  :is(#library, .mvMain) .libFilters :is(button, select:has(option:checked:not([value=""]))) {
+    background-color: #241714;
+    color: #ff9186;
+    border-color: #ff7b6b5c;
+  }
+  :is(#library, .mvMain) .libFilters button {
+    font: 700 14px/1.2 Inter, sans-serif;
+    text-align: center;
+    height: auto;
+    padding: 8px 14px;
+    overflow-wrap: anywhere;
+  }
+  :is(#library, .mvMain) .libFilters input {
+    padding-inline-start: 39px;
+  }
+  :is(#library, .mvMain) .libFilters input::placeholder {
+    color: #aba8a5;
+  }
+  :is(#library, .mvMain) .libFilters label:first-child::before,
+  :is(#library, .mvMain) .libFilters label:first-child::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    inset-inline-start: 13px;
+    bottom: 17px;
+    box-sizing: border-box;
+    width: 15px;
+    height: 15px;
+    border-radius: 100%;
+    border: 2px solid var(--lib-quiet);
+  }
+  :is(#library, .mvMain) .libFilters label:first-child::after {
+    width: 8px;
+    height: 2px;
+    background: var(--lib-quiet);
+    border: none;
+    border-radius: 3px;
+    transform: rotate(45deg);
+    inset-inline-start: 24px;
+    bottom: 15px;
+  }
+  [dir="rtl"] :is(#library, .mvMain) .libFilters label:first-child::after {
+    transform: rotate(-45deg);
+  }
+
+  /* Equal-height tiles with stable, uncropped media and large tap targets. */
+  #library .libCard, .mvMain .mvCard:not([hidden]) {
+    border: 1px solid var(--lib-edge);
+    border-radius: var(--lib-radius);
+    background-color: var(--lib-surface);
+    overflow: hidden;
+    text-align: start;
+    -webkit-tap-highlight-color: transparent;
+  }
+  #library .libImage, .mvThumb {
+    background: #1c1c20;
+    overflow: hidden;
+  }
+  #library .libImage i, .mvThumb:before {
+    content: "";
+    position: absolute;
+    inset: auto;
+    inset-inline-end: 7px;
+    inset-block-end: 7px;
+    width: 26px;
+    height: 26px;
+    background: #0c0c0eae;
+    border: 1px solid #ffffff52;
+    box-sizing: border-box;
+    border-radius: 50%;
+    z-index: 1;
+  }
+  .mvThumb:after {
+    z-index: 2;
+    inset-inline: auto;
+    inset-inline-end: 15px;
+    bottom: 15px;
+    border-block-width: 5px;
+    border-left-width: 8px;
+  }
+  [dir="rtl"] .mvThumb:after { inset-inline-end: 17px; }
+  #library .libCopy, .mvMain .mvCard > span + span {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 14px;
+    text-wrap: pretty;
+  }
+  .mvMain .mvCard > span + span { padding-inline-start: 0; }
+  #library .libCopy strong, .mvMain .mvCard strong {
+    font: 700 clamp(19px,1.5vw,23px)/1.16 Barlow, Inter, sans-serif;
+    margin: 0;
+    color: var(--paper);
+  }
+  #library .libCopy small, .mvMain .mvCard small {
+    color: var(--lib-accent);
+    font: 650 12px/1.35 Inter, sans-serif;
+  }
+  #library .libCopy span, .mvMain .mvCard span span {
+    margin: 0;
+    padding: 0;
+    font-size: 13px;
+    line-height: 1.4;
+    color: var(--lib-quiet);
+  }
+  #library .libPages:not(:empty) {
+    margin-block-start: 18px;
+    gap: 18px;
+  }
+  #library .libPages button {
+    width: 48px;
+    height: 48px;
+    border: 1px solid var(--lib-edge);
+    background: var(--lib-surface);
+    border-radius: 50%;
+  }
+  #library .libGrid > p {
+    grid-column: 1/-1;
+    text-align: center;
+    font-weight: 600;
+    padding-block: 36px;
+    background-color: #ffffff05;
+    border-radius: var(--lib-radius);
+  }
+
+  /* The front and rear views stay available as tabs in this split layout. */
+  @media (min-width: 1120px) {
+    #library:has(#anatomy[open]) {
+      display: grid;
+      grid-template-columns: minmax(0, 38fr) minmax(0, 62fr);
+      align-content: start;
+      grid-template-rows: auto auto auto auto 1fr;
+      column-gap: clamp(24px,2vw,36px);
+    }
+    #library .libTop { grid-column: 1/-1; }
+    #library #anatomy[open] {
+      grid-area: 2 / 1 / 6 / 2;
+      align-self: start;
+      margin: 0;
+    }
+    #library:has(#anatomy[open]) .libFilters {
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 12px;
+    }
+    #library:has(#anatomy[open]) .libFilters label:first-child {
+      grid-column: span 2;
+    }
+    #library:has(#anatomy[open]) .libFilters button {
+      grid-column: 3;
+      grid-row: 1;
+    }
+    #library:has(#anatomy[open]) .libGrid {
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 12px;
+    }
+    #library:has(#anatomy[open]) .libCard {
+      display: grid;
+      grid-template-columns: 36% minmax(0,1fr);
+      align-items: center;
+      gap: 12px;
+    }
+    #library:has(#anatomy[open]) .libCopy { padding: 12px 0; padding-inline-end: 10px; }
+    #library:has(#anatomy[open]) .libImage {
+      height: 100%;
+      display: grid;
+      align-items: center;
+    }
+  }
+
+  @media (max-width: 950px) {
+    :is(#library, .mvMain) .libFilters {
+      grid-template-columns: repeat(2,minmax(0,1fr));
+      gap: 11px;
+    }
+    :is(#library, .mvMain) .libFilters label:first-child {
+      grid-column: 1/-1;
+    }
+  }
+  @media (min-width: 700px) and (max-width: 950px) {
+    :is(#library, .mvMain) .libFilters {
+      grid-template-columns: repeat(3,minmax(0,1fr));
+    }
+    :is(#library, .mvMain) .libFilters label:first-child {
+      grid-column: span 2;
+    }
+    :is(#library, .mvMain) .libFilters button {
+      grid-row: 1;
+      grid-column: 3;
+    }
+  }
+  @media (max-width: 700px) {
+    #library .libCopy { padding: 11px; }
+    #library .libCopy span { font-size: 12px; }
+    #library .libCard { border-radius: 12px; }
+    #library .libGrid { gap: 10px; }
+    #library .am-switch button { padding-inline: 7px; }
+  }
+
+  /* Shared video controls. */
+  .mvMain .mvPlayer, #formLink .demo {
+    border-radius: var(--lib-radius);
+    border: 1px solid var(--lib-edge);
+    overflow: hidden;
+    background: var(--lib-surface);
+  }
+  .mvMain .mvSpeed > div {
+    display: flex;
+    gap: 4px;
+  }
+  .mvMain .mvSpeed button,
+  #formLink .demo button {
+    color: #dad7d4;
+    border-radius: 9px;
+  }
+  .mvMain .mvSpeed button[aria-pressed="true"],
+  #formLink .demo button[aria-pressed="true"] {
+    box-shadow: none;
+    background: #ff483122;
+    color: #ff9487;
+    border: 1px solid #ff685367;
+  }
+  #formLink .demo .transport {
+    padding-block: 6px;
+  }
+  #formLink > p {
+    font-size: 16px;
+    line-height: 1.55;
+    color: #dedbd7;
+    text-wrap: pretty;
+  }
+  #formLink a.videoLink {
+    text-decoration: none;
+    justify-content: center;
+    border-radius: 11px;
+    background: #292321;
+    color: #ff998c;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    text-align: center;
+  }
+  :is(.mvInstructions, #formLink) .exerciseFacts {
+    border-radius: 13px;
+    gap: 1px;
+    overflow: hidden;
+    background: #343436;
+    border: 1px solid var(--lib-edge);
+  }
+  :is(.mvInstructions, #formLink) .exerciseFacts div {
+    border: none;
+    background-color: var(--lib-surface);
+    padding: 14px;
+  }
+  :is(.mvInstructions, #formLink) .exerciseFacts div:last-child:nth-child(odd) { grid-column: 1/-1; }
+  :is(.mvInstructions, #formLink) .exerciseFacts dd {
+    font-size: 15px;
+    font-weight: 600;
+  }
+  @media (hover:hover) {
+    #library .libCard:hover, .mvMain .mvCard:hover {
+      background: #211f20;
+      border-color: #ff705ea3;
+    }
+    #library .libCard:hover i, .mvCard:hover .mvThumb:before {
+      background: #dc2e22;
+    }
+    #library .libPages button:not(:disabled):hover, #library .mapSee:hover,
+    :is(#library,.mvMain) .libFilters button:hover, #formLink .videoLink:hover {
+      background-color: #442420;
+      color: #fff;
+    }
+  }
+  @media (prefers-reduced-motion:no-preference) {
+    #library .libCard, .mvMain .mvCard, #library .mapSee {
+      transition: border-color .18s, background-color .18s;
+    }
+  }
+}
